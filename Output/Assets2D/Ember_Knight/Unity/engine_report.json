@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Ember_Knight",
+  "project_folder": "Assets/ArtStudio/Ember_Knight",
+  "notes": [],
+  "checks": [
+    {
+      "name": "sprites",
+      "ok": true,
+      "detail": "24 sprites, pivot (32.00, 4.00) px, 32 pixels per unit"
+    },
+    {
+      "name": "sprite_textures",
+      "ok": true,
+      "detail": "3 sheets: Point, RGBA32, no mipmaps, original size"
+    },
+    {
+      "name": "sprite_clips",
+      "ok": true,
+      "detail": "3 clips"
+    },
+    {
+      "name": "atlas",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Ember_Knight/Sprites/1Direction/Ember_Knight_1Direction.spriteatlasv2 packs 24 of 24 sprites (packer mode SpriteAtlasV2)"
+    },
+    {
+      "name": "sprite_controller",
+      "ok": true,
+      "detail": "3 states, played Idle > Walk > Idle > Attack > Idle"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 15.5,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Ember_Knight.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Ember_Knight.report.json"
+}

@@ -1,0 +1,197 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Grim_Reaper",
+  "project_folder": "Assets/ArtStudio/Grim_Reaper",
+  "notes": [],
+  "clips": [
+    {
+      "name": "Idle",
+      "length": 2,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Walk",
+      "length": 1.06667,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Run",
+      "length": 0.66667,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Attack",
+      "length": 1.2,
+      "loop": false,
+      "root_motion": false,
+      "events": [
+        "swing@0.53",
+        "hit@0.62"
+      ]
+    },
+    {
+      "name": "Dash",
+      "length": 0.73333,
+      "loop": false,
+      "root_motion": true,
+      "events": [
+        "dash_start@0.11",
+        "dash_end@0.59"
+      ]
+    },
+    {
+      "name": "Death",
+      "length": 1.8,
+      "loop": false,
+      "root_motion": false,
+      "events": [
+        "knees@0.65",
+        "fall@1.37"
+      ]
+    }
+  ],
+  "animated_extra_bones": [
+    "Cloak1",
+    "Cloak2",
+    "Cloak3",
+    "LeftCloak1",
+    "LeftCloak2",
+    "LeftCloak3",
+    "LeftSkirt",
+    "RightCloak1",
+    "RightCloak2",
+    "RightCloak3",
+    "RightSkirt",
+    "RightWeapon"
+  ],
+  "preview": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Output\\Assets3D\\Grim_Reaper\\Unity\\unity_view.png",
+  "preview_order": [
+    "Grim_Reaper",
+    "Attack",
+    "Dash",
+    "Death",
+    "Idle",
+    "Run",
+    "Walk"
+  ],
+  "checks": [
+    {
+      "name": "avatar",
+      "ok": true,
+      "detail": "isValid=True, isHuman=True, expected humanoid=True, 21 human bones mapped"
+    },
+    {
+      "name": "prefab",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Grim_Reaper/Prefabs/Grim_Reaper.prefab instantiates"
+    },
+    {
+      "name": "facing",
+      "ok": true,
+      "detail": "up (0.00, 1.00, 0.00), forward (0.00, 0.00, 1.00), toes point +Z"
+    },
+    {
+      "name": "lod_group",
+      "ok": true,
+      "detail": "3 levels (manifest: LOD0 + 2), triangles 3578 > 1788 > 892"
+    },
+    {
+      "name": "materials",
+      "ok": true,
+      "detail": "Grim_Reaper (Standard); _MainTex=Grim_Reaper_basecolor 1024x1024; _MetallicGlossMap=Grim_Reaper_metallic_smoothness 1024x1024"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "1.905 m in Unity, 1.905 m in the manifest"
+    },
+    {
+      "name": "clips",
+      "ok": true,
+      "detail": "Idle 2.00s loop, Walk 1.07s loop, Run 0.67s loop, Attack 1.20s, Dash 0.73s, Death 1.80s"
+    },
+    {
+      "name": "clip_motion",
+      "ok": true,
+      "detail": "largest bone travel: Idle 0.16m, Walk 0.41m, Run 0.75m, Attack 0.63m, Dash 3.56m (root 4.59 m/s), Death 1.01m"
+    },
+    {
+      "name": "controller",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Dash > Idle > Death > Death"
+    },
+    {
+      "name": "sprites 4Direction",
+      "ok": true,
+      "detail": "192 sprites, pivot (32.00, 17.00) px, 32 pixels per unit"
+    },
+    {
+      "name": "sprite_textures 4Direction",
+      "ok": true,
+      "detail": "6 sheets: Point, RGBA32, no mipmaps, original size"
+    },
+    {
+      "name": "sprite_clips 4Direction",
+      "ok": true,
+      "detail": "24 clips"
+    },
+    {
+      "name": "atlas 4Direction",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Grim_Reaper/Sprites/4Direction/Grim_Reaper_4Direction.spriteatlasv2 packs 192 of 192 sprites (packer mode SpriteAtlasV2)"
+    },
+    {
+      "name": "sprite_controller 4Direction",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Dash > Idle > Death > Death"
+    },
+    {
+      "name": "sprite_directions 4Direction",
+      "ok": true,
+      "detail": "MoveX/MoveY shows the right sprite for S, W, N, E"
+    },
+    {
+      "name": "sprites 8Direction",
+      "ok": true,
+      "detail": "384 sprites, pivot (32.00, 17.00) px, 32 pixels per unit"
+    },
+    {
+      "name": "sprite_textures 8Direction",
+      "ok": true,
+      "detail": "6 sheets: Point, RGBA32, no mipmaps, original size"
+    },
+    {
+      "name": "sprite_clips 8Direction",
+      "ok": true,
+      "detail": "48 clips"
+    },
+    {
+      "name": "atlas 8Direction",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Grim_Reaper/Sprites/8Direction/Grim_Reaper_8Direction.spriteatlasv2 packs 384 of 384 sprites (packer mode SpriteAtlasV2)"
+    },
+    {
+      "name": "sprite_controller 8Direction",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Dash > Idle > Death > Death"
+    },
+    {
+      "name": "sprite_directions 8Direction",
+      "ok": true,
+      "detail": "MoveX/MoveY shows the right sprite for S, SW, W, NW, N, NE, E, SE"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 27.6,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Grim_Reaper.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Grim_Reaper.report.json"
+}

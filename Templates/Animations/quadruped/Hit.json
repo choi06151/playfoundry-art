@@ -1,0 +1,18 @@
+{
+ "frames": 18,
+ "loop": false,
+ "keys": [
+  {"t": 0,
+   "hips": [0, 0, -0.04],
+   "rot": {"Hips": [0, 0, 0], "Spine": [2, 0, 0], "Chest": [-2, 0, 0], "Neck": [2, 0, 0], "Head": [6, 0, 0], "Jaw": [7, 0, 0], "Tail1": [-8, 0, -6], "Tail2": [-4, 0, -6], "Tail3": [8, 0, -6], "LeftFrontShoulder": [0, 0, 0], "RightFrontShoulder": [0, 0, 0]}},
+  {"t": 0.18,
+   "hips": [-0.07, 0.17, -0.13],
+   "rot": {"Hips": [-3, -4, -4], "Spine": [-3, -3, -7], "Chest": [-4, -4, -8], "Neck": [-14, 0, -18], "Head": [-6, -14, -14], "Jaw": [38, 0, 0], "Tail1": [-20, 0, 16], "Tail2": [-10, 0, 14], "Tail3": [-4, 0, 10], "LeftFrontShoulder": [-8, 0, 0], "RightFrontShoulder": [-4, 0, 0]}},
+  {"t": 0.42,
+   "hips": [-0.05, 0.11, -0.17],
+   "rot": {"Hips": [3, -3, -3], "Spine": [4, -2, -4], "Chest": [2, -2, -5], "Neck": [4, 0, -8], "Head": [8, -6, -6], "Jaw": [16, 0, 0], "Tail1": [-14, 0, 4], "Tail2": [-8, 0, 0], "Tail3": [2, 0, 0], "LeftFrontShoulder": [-4, 0, 0], "RightFrontShoulder": [-2, 0, 0]}},
+  {"t": 1,
+   "hips": [0, 0, -0.04],
+   "rot": {"Hips": [0, 0, 0], "Spine": [2, 0, 0], "Chest": [-2, 0, 0], "Neck": [2, 0, 0], "Head": [6, 0, 0], "Jaw": [7, 0, 0], "Tail1": [-8, 0, -6], "Tail2": [-4, 0, -6], "Tail3": [8, 0, -6], "LeftFrontShoulder": [0, 0, 0], "RightFrontShoulder": [0, 0, 0]}}
+ ]
+}

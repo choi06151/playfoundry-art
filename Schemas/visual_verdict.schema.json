@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/visual_verdict",
+  "title": "Visual QA verdict",
+  "type": "object",
+  "required": [
+    "verdict",
+    "summary",
+    "scores",
+    "issues"
+  ],
+  "properties": {
+    "verdict": {
+      "enum": [
+        "PASS",
+        "WARNING",
+        "FAIL"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "silhouette",
+        "style_match",
+        "readability",
+        "animation"
+      ],
+      "properties": {
+        "silhouette": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "style_match": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "readability": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "animation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      },
+      "additionalProperties": false
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "owner",
+          "message"
+        ],
+        "properties": {
+          "severity": {
+            "enum": [
+              "error",
+              "warning",
+              "info"
+            ]
+          },
+          "owner": {
+            "enum": [
+              "art-director",
+              "artist-3d",
+              "rigging-animator",
+              "pixel-artist"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

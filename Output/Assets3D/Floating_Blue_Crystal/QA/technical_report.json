@@ -1,0 +1,86 @@
+{
+  "verdict": "PASS",
+  "issues": [
+    {
+      "code": "MESH_OPEN_EDGES",
+      "severity": "info",
+      "area": "mesh",
+      "owner": "artist-3d",
+      "message": "118 open boundary edges (fine for planes and cards)",
+      "data": {
+        "count": 118
+      }
+    }
+  ],
+  "metrics": {
+    "validate": {
+      "triangles": 394,
+      "vertices": 284,
+      "objects": 1,
+      "mesh": {
+        "loose": 0,
+        "degenerate": 0,
+        "nonmanifold": 0,
+        "open": 118,
+        "flipped_edges": 0,
+        "duplicate_faces": 0,
+        "inverted_islands": 0
+      },
+      "uv": {
+        "coverage": 0.506,
+        "overlap": 0.0
+      },
+      "textures": {
+        "Floating_Blue_Crystal_basecolor": [
+          512,
+          512
+        ],
+        "Floating_Blue_Crystal_emission": [
+          512,
+          512
+        ],
+        "Floating_Blue_Crystal_orm": [
+          512,
+          512
+        ]
+      },
+      "lods": [
+        394,
+        196
+      ]
+    }
+  },
+  "repairs": [],
+  "export_roundtrip": [
+    {
+      "file": "Floating_Blue_Crystal.fbx",
+      "bytes": 207356,
+      "objects": 2,
+      "triangles": 590,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.813,
+        0.815,
+        1.46
+      ],
+      "problems": []
+    },
+    {
+      "file": "Floating_Blue_Crystal.glb",
+      "bytes": 240848,
+      "objects": 2,
+      "triangles": 590,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.813,
+        0.815,
+        1.46
+      ],
+      "problems": []
+    }
+  ],
+  "job_id": "20261224-152010-Floating_Blue_Crystal-fbb2",
+  "created": "2026-12-24T06:28:25+00:00"
+}

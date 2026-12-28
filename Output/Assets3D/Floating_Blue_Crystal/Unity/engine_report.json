@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Floating_Blue_Crystal",
+  "project_folder": "Assets/ArtStudio/Floating_Blue_Crystal",
+  "notes": [
+    "the front is not measurable without a humanoid skeleton; look at the preview"
+  ],
+  "preview": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Output\\Assets3D\\Floating_Blue_Crystal\\Unity\\unity_view.png",
+  "preview_order": [
+    "Floating_Blue_Crystal"
+  ],
+  "checks": [
+    {
+      "name": "prefab",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Floating_Blue_Crystal/Prefabs/Floating_Blue_Crystal.prefab instantiates"
+    },
+    {
+      "name": "lod_group",
+      "ok": true,
+      "detail": "2 levels (manifest: LOD0 + 1), triangles 394 > 196"
+    },
+    {
+      "name": "materials",
+      "ok": true,
+      "detail": "Floating_Blue_Crystal (Standard); _MainTex=Floating_Blue_Crystal_basecolor 512x512; _MetallicGlossMap=Floating_Blue_Crystal_metallic_smoothness 512x512; _EmissionMap=Floating_Blue_Crystal_emission 512x512"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "1.460 m in Unity, 1.460 m in the manifest"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 14.7,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Floating_Blue_Crystal.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Floating_Blue_Crystal.report.json"
+}

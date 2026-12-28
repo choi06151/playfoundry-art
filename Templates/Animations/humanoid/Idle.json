@@ -1,0 +1,18 @@
+{
+ "frames": 60,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "hips": [0, 0, -0.07],
+   "rot": {"Hips": [0, 0, 0], "Spine": [4, 0, 0], "Chest": [6, 0, 0], "Neck": [4, 0, 0], "Head": [4, 0, 0], "LeftUpperArm": [10, 64, 0], "LeftLowerArm": [0, 0, -38], "LeftHand": [0, 0, -8], "RightUpperArm": [10, 64, 0], "RightLowerArm": [0, 0, -38], "RightHand": [0, 0, -8]},
+   "feet": {"L_foot": [0.06, -0.1, 0, 0, 8], "R_foot": [-0.08, 0.14, 0, 0, -14]}
+  },
+  {
+   "t": 0.5,
+   "hips": [0.01, 0, -0.1],
+   "rot": {"Hips": [0, 0, 0], "Spine": [6, 0, 0], "Chest": [9, 0, 2], "Neck": [2, 0, 0], "Head": [6, 0, -3], "LeftUpperArm": [8, 60, 0], "LeftLowerArm": [0, 0, -44], "LeftHand": [0, 0, -8], "RightUpperArm": [8, 60, 0], "RightLowerArm": [0, 0, -44], "RightHand": [0, 0, -8]},
+   "feet": {"L_foot": [0.06, -0.1, 0, 0, 8], "R_foot": [-0.08, 0.14, 0, 0, -14]}
+  }
+ ]
+}

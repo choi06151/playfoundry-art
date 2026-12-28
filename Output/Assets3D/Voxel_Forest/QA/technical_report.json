@@ -1,0 +1,1473 @@
+{
+  "verdict": "PASS",
+  "issues": [
+    {
+      "code": "MESH_OPEN_EDGES",
+      "severity": "info",
+      "area": "mesh",
+      "owner": "artist-3d",
+      "message": "24986 open boundary edges (fine for planes and cards)",
+      "data": {
+        "count": 24986
+      }
+    }
+  ],
+  "metrics": {
+    "validate": {
+      "triangles": 35642,
+      "vertices": 23712,
+      "objects": 51,
+      "mesh": {
+        "loose": 0,
+        "degenerate": 0,
+        "nonmanifold": 0,
+        "open": 24986,
+        "flipped_edges": 0,
+        "duplicate_faces": 0,
+        "inverted_islands": 0
+      },
+      "textures": {
+        "Voxel_Forest_basecolor": [
+          64,
+          64
+        ]
+      },
+      "lods": [
+        35642
+      ]
+    }
+  },
+  "repairs": [],
+  "export_roundtrip": [
+    {
+      "file": "Tree_Oak_A.fbx",
+      "bytes": 45628,
+      "objects": 1,
+      "triangles": 2054,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.1,
+        3.2
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Oak_B.fbx",
+      "bytes": 50364,
+      "objects": 1,
+      "triangles": 2436,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.2,
+        3.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Oak_C.fbx",
+      "bytes": 37516,
+      "objects": 1,
+      "triangles": 1428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.9,
+        1.4,
+        2.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Maple_A.fbx",
+      "bytes": 46188,
+      "objects": 1,
+      "triangles": 2106,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        3.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Maple_B.fbx",
+      "bytes": 45772,
+      "objects": 1,
+      "triangles": 2080,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.1,
+        2.0,
+        3.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Cherry_A.fbx",
+      "bytes": 45372,
+      "objects": 1,
+      "triangles": 2056,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.4,
+        2.4,
+        2.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Birch_A.fbx",
+      "bytes": 35644,
+      "objects": 1,
+      "triangles": 1274,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.4,
+        1.4,
+        4.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Birch_B.fbx",
+      "bytes": 39532,
+      "objects": 1,
+      "triangles": 1590,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.6,
+        1.5,
+        4.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_A.fbx",
+      "bytes": 47612,
+      "objects": 1,
+      "triangles": 2254,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.2,
+        3.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_B.fbx",
+      "bytes": 50892,
+      "objects": 1,
+      "triangles": 2482,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.3,
+        2.3,
+        4.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_C.fbx",
+      "bytes": 35228,
+      "objects": 1,
+      "triangles": 1298,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.9,
+        1.7,
+        2.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Dead_A.fbx",
+      "bytes": 29116,
+      "objects": 1,
+      "triangles": 738,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.4,
+        1.5,
+        3.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Dead_B.fbx",
+      "bytes": 29740,
+      "objects": 1,
+      "triangles": 796,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.7,
+        1.1,
+        2.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_A.fbx",
+      "bytes": 25804,
+      "objects": 1,
+      "triangles": 488,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.1,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_B.fbx",
+      "bytes": 26492,
+      "objects": 1,
+      "triangles": 536,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.0,
+        0.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_C.fbx",
+      "bytes": 24044,
+      "objects": 1,
+      "triangles": 348,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.8,
+        0.6
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Boulder_A.fbx",
+      "bytes": 24636,
+      "objects": 1,
+      "triangles": 380,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.2,
+        1.0,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Boulder_B.fbx",
+      "bytes": 24892,
+      "objects": 1,
+      "triangles": 396,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.0,
+        0.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Small_A.fbx",
+      "bytes": 21084,
+      "objects": 1,
+      "triangles": 94,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Small_B.fbx",
+      "bytes": 20940,
+      "objects": 1,
+      "triangles": 82,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Pillar_A.fbx",
+      "bytes": 24524,
+      "objects": 1,
+      "triangles": 366,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.9,
+        1.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Log_Fallen_A.fbx",
+      "bytes": 24716,
+      "objects": 1,
+      "triangles": 384,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.5,
+        0.6,
+        1.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Log_Stump_A.fbx",
+      "bytes": 22364,
+      "objects": 1,
+      "triangles": 198,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.0,
+        1.0,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Fence_Wood_A.fbx",
+      "bytes": 21868,
+      "objects": 1,
+      "triangles": 152,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        0.2,
+        0.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Fence_Wood_B.fbx",
+      "bytes": 21804,
+      "objects": 1,
+      "triangles": 148,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        0.2,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bridge_Wood_A.fbx",
+      "bytes": 25244,
+      "objects": 1,
+      "triangles": 428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        1.2,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Stairs_Stone_A.fbx",
+      "bytes": 24380,
+      "objects": 1,
+      "triangles": 346,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.2,
+        1.5,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Grass_A.fbx",
+      "bytes": 25340,
+      "objects": 1,
+      "triangles": 412,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Grass_B.fbx",
+      "bytes": 25596,
+      "objects": 1,
+      "triangles": 428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Rock_A.fbx",
+      "bytes": 23420,
+      "objects": 1,
+      "triangles": 270,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Straight_A.fbx",
+      "bytes": 26636,
+      "objects": 1,
+      "triangles": 512,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Bend_A.fbx",
+      "bytes": 26476,
+      "objects": 1,
+      "triangles": 502,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Tee_A.fbx",
+      "bytes": 25916,
+      "objects": 1,
+      "triangles": 464,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_End_A.fbx",
+      "bytes": 26364,
+      "objects": 1,
+      "triangles": 486,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_Straight_A.fbx",
+      "bytes": 26492,
+      "objects": 1,
+      "triangles": 516,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_Bend_A.fbx",
+      "bytes": 26892,
+      "objects": 1,
+      "triangles": 560,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_End_A.fbx",
+      "bytes": 27276,
+      "objects": 1,
+      "triangles": 586,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Edge_A.fbx",
+      "bytes": 26060,
+      "objects": 1,
+      "triangles": 470,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Corner_A.fbx",
+      "bytes": 26412,
+      "objects": 1,
+      "triangles": 506,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Inner_A.fbx",
+      "bytes": 26476,
+      "objects": 1,
+      "triangles": 500,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Slope_A.fbx",
+      "bytes": 26060,
+      "objects": 1,
+      "triangles": 494,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Slope_B.fbx",
+      "bytes": 26940,
+      "objects": 1,
+      "triangles": 576,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_A.fbx",
+      "bytes": 21100,
+      "objects": 1,
+      "triangles": 104,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_B.fbx",
+      "bytes": 21724,
+      "objects": 1,
+      "triangles": 148,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.6,
+        0.4,
+        1.2
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_C.fbx",
+      "bytes": 21500,
+      "objects": 1,
+      "triangles": 132,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_A.fbx",
+      "bytes": 22092,
+      "objects": 1,
+      "triangles": 190,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_B.fbx",
+      "bytes": 21404,
+      "objects": 1,
+      "triangles": 130,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_C.fbx",
+      "bytes": 22108,
+      "objects": 1,
+      "triangles": 190,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_D.fbx",
+      "bytes": 20780,
+      "objects": 1,
+      "triangles": 72,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.3,
+        0.3,
+        0.6
+      ],
+      "problems": []
+    },
+    {
+      "file": "Mushroom_Toadstool_A.fbx",
+      "bytes": 23004,
+      "objects": 1,
+      "triangles": 244,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        0.7,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Mushroom_Toadstool_B.fbx",
+      "bytes": 22540,
+      "objects": 1,
+      "triangles": 212,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.0,
+        0.6,
+        0.6
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Oak_A.glb",
+      "bytes": 138216,
+      "objects": 1,
+      "triangles": 2054,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.1,
+        3.2
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Oak_B.glb",
+      "bytes": 162972,
+      "objects": 1,
+      "triangles": 2436,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.2,
+        3.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Oak_C.glb",
+      "bytes": 97228,
+      "objects": 1,
+      "triangles": 1428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.9,
+        1.4,
+        2.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Maple_A.glb",
+      "bytes": 141988,
+      "objects": 1,
+      "triangles": 2106,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        3.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Maple_B.glb",
+      "bytes": 140440,
+      "objects": 1,
+      "triangles": 2080,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.1,
+        2.0,
+        3.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Cherry_A.glb",
+      "bytes": 137848,
+      "objects": 1,
+      "triangles": 2056,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.4,
+        2.4,
+        2.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Birch_A.glb",
+      "bytes": 87116,
+      "objects": 1,
+      "triangles": 1274,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.4,
+        1.4,
+        4.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Birch_B.glb",
+      "bytes": 107480,
+      "objects": 1,
+      "triangles": 1590,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.6,
+        1.5,
+        4.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_A.glb",
+      "bytes": 152284,
+      "objects": 1,
+      "triangles": 2254,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.2,
+        2.2,
+        3.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_B.glb",
+      "bytes": 167168,
+      "objects": 1,
+      "triangles": 2482,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.3,
+        2.3,
+        4.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Pine_C.glb",
+      "bytes": 87516,
+      "objects": 1,
+      "triangles": 1298,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.9,
+        1.7,
+        2.3
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Dead_A.glb",
+      "bytes": 51872,
+      "objects": 1,
+      "triangles": 738,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.4,
+        1.5,
+        3.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tree_Dead_B.glb",
+      "bytes": 55832,
+      "objects": 1,
+      "triangles": 796,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.7,
+        1.1,
+        2.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_A.glb",
+      "bytes": 34812,
+      "objects": 1,
+      "triangles": 488,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.1,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_B.glb",
+      "bytes": 38308,
+      "objects": 1,
+      "triangles": 536,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.0,
+        0.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bush_Round_C.glb",
+      "bytes": 25624,
+      "objects": 1,
+      "triangles": 348,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.8,
+        0.6
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Boulder_A.glb",
+      "bytes": 27772,
+      "objects": 1,
+      "triangles": 380,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.2,
+        1.0,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Boulder_B.glb",
+      "bytes": 28920,
+      "objects": 1,
+      "triangles": 396,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        1.0,
+        0.8
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Small_A.glb",
+      "bytes": 8608,
+      "objects": 1,
+      "triangles": 94,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Small_B.glb",
+      "bytes": 7800,
+      "objects": 1,
+      "triangles": 82,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Rock_Pillar_A.glb",
+      "bytes": 26712,
+      "objects": 1,
+      "triangles": 366,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.9,
+        1.5
+      ],
+      "problems": []
+    },
+    {
+      "file": "Log_Fallen_A.glb",
+      "bytes": 27444,
+      "objects": 1,
+      "triangles": 384,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.5,
+        0.6,
+        1.1
+      ],
+      "problems": []
+    },
+    {
+      "file": "Log_Stump_A.glb",
+      "bytes": 15248,
+      "objects": 1,
+      "triangles": 198,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.0,
+        1.0,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Fence_Wood_A.glb",
+      "bytes": 12728,
+      "objects": 1,
+      "triangles": 152,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        0.2,
+        0.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Fence_Wood_B.glb",
+      "bytes": 12432,
+      "objects": 1,
+      "triangles": 148,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        0.2,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Bridge_Wood_A.glb",
+      "bytes": 31912,
+      "objects": 1,
+      "triangles": 428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        1.2,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Stairs_Stone_A.glb",
+      "bytes": 25312,
+      "objects": 1,
+      "triangles": 346,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.2,
+        1.5,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Grass_A.glb",
+      "bytes": 28384,
+      "objects": 1,
+      "triangles": 412,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Grass_B.glb",
+      "bytes": 29216,
+      "objects": 1,
+      "triangles": 428,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Rock_A.glb",
+      "bytes": 19980,
+      "objects": 1,
+      "triangles": 270,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Straight_A.glb",
+      "bytes": 35436,
+      "objects": 1,
+      "triangles": 512,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Bend_A.glb",
+      "bytes": 34824,
+      "objects": 1,
+      "triangles": 502,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_Tee_A.glb",
+      "bytes": 32420,
+      "objects": 1,
+      "triangles": 464,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Path_End_A.glb",
+      "bytes": 33448,
+      "objects": 1,
+      "triangles": 486,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_Straight_A.glb",
+      "bytes": 36328,
+      "objects": 1,
+      "triangles": 516,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_Bend_A.glb",
+      "bytes": 39112,
+      "objects": 1,
+      "triangles": 560,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Water_End_A.glb",
+      "bytes": 40740,
+      "objects": 1,
+      "triangles": 586,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Edge_A.glb",
+      "bytes": 33036,
+      "objects": 1,
+      "triangles": 470,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Corner_A.glb",
+      "bytes": 35592,
+      "objects": 1,
+      "triangles": 506,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Cliff_Inner_A.glb",
+      "bytes": 34400,
+      "objects": 1,
+      "triangles": 500,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Slope_A.glb",
+      "bytes": 34720,
+      "objects": 1,
+      "triangles": 494,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Tile_Slope_B.glb",
+      "bytes": 40048,
+      "objects": 1,
+      "triangles": 576,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        2.0,
+        2.0,
+        1.9
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_A.glb",
+      "bytes": 9628,
+      "objects": 1,
+      "triangles": 104,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_B.glb",
+      "bytes": 12484,
+      "objects": 1,
+      "triangles": 148,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.6,
+        0.4,
+        1.2
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grass_Tuft_C.glb",
+      "bytes": 11368,
+      "objects": 1,
+      "triangles": 132,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_A.glb",
+      "bytes": 14920,
+      "objects": 1,
+      "triangles": 190,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_B.glb",
+      "bytes": 10972,
+      "objects": 1,
+      "triangles": 130,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.7,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_C.glb",
+      "bytes": 14920,
+      "objects": 1,
+      "triangles": 190,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.9,
+        0.6,
+        0.4
+      ],
+      "problems": []
+    },
+    {
+      "file": "Flower_Meadow_D.glb",
+      "bytes": 7168,
+      "objects": 1,
+      "triangles": 72,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        0.3,
+        0.3,
+        0.6
+      ],
+      "problems": []
+    },
+    {
+      "file": "Mushroom_Toadstool_A.glb",
+      "bytes": 18864,
+      "objects": 1,
+      "triangles": 244,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.1,
+        0.7,
+        0.7
+      ],
+      "problems": []
+    },
+    {
+      "file": "Mushroom_Toadstool_B.glb",
+      "bytes": 16824,
+      "objects": 1,
+      "triangles": 212,
+      "bones": 0,
+      "actions": [],
+      "size": [
+        1.0,
+        0.6,
+        0.6
+      ],
+      "problems": []
+    }
+  ],
+  "job_id": "20261224-150831-Voxel_Forest-f2f6",
+  "created": "2026-12-24T06:10:24+00:00"
+}

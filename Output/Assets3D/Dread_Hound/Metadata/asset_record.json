@@ -1,0 +1,816 @@
+{
+  "schema": "artstudio/asset_record@1",
+  "asset_id": "b232faee-e930-42d3-b587-590ba343f988",
+  "asset_name": "Dread_Hound",
+  "version": 2,
+  "job_id": "20261224-160937-Dread_Hound-20ed",
+  "created": "2026-12-24T07:14:05+00:00",
+  "studio": {
+    "name": "AI Game Art Studio",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "blender": "Blender 5.2"
+  },
+  "spec": {
+    "asset_name": "Dread_Hound",
+    "asset_type": "creature",
+    "pipeline": "3D+2D",
+    "target_engine": "Unity",
+    "art_style": "stylized dark fantasy",
+    "style_profile": "dark_fantasy",
+    "description": "A horned, bone-ribbed hell hound with glowing eyes",
+    "model": {
+      "polygon_budget": 8000,
+      "texture_resolution": 1024,
+      "lod_count": 2
+    },
+    "rig": {
+      "type": "quadruped",
+      "ik_enabled": true,
+      "max_influences": 4
+    },
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Attack",
+      "Hit",
+      "Death"
+    ],
+    "animation": {
+      "fps": 30
+    },
+    "pixel_art": {
+      "resolution": [
+        64,
+        64
+      ],
+      "directions": [
+        4,
+        8
+      ],
+      "view": "quarter",
+      "palette_limit": 12,
+      "outline_width": 1,
+      "frames_per_clip": 8,
+      "enabled": true,
+      "anti_aliasing": false,
+      "pixels_per_unit": 32
+    },
+    "export_formats": [
+      "FBX",
+      "GLB",
+      "PNG"
+    ],
+    "decisions": [
+      {
+        "field": "target_platform",
+        "value": "PC",
+        "reason": "default"
+      },
+      {
+        "field": "references",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "seed",
+        "value": 1,
+        "reason": "default"
+      },
+      {
+        "field": "rig.max_influences",
+        "value": 4,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.enabled",
+        "value": true,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.anti_aliasing",
+        "value": false,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.pixels_per_unit",
+        "value": 32,
+        "reason": "default"
+      },
+      {
+        "field": "source.method",
+        "value": "blueprint",
+        "reason": "default for creature/3D+2D"
+      },
+      {
+        "field": "source.blueprint",
+        "value": "Templates/Creatures/Dread_Hound.json",
+        "reason": "matched by asset name"
+      }
+    ],
+    "target_platform": "PC",
+    "references": [],
+    "seed": 1,
+    "source": {
+      "method": "blueprint",
+      "blueprint": "Templates/Creatures/Dread_Hound.json"
+    }
+  },
+  "spec_hash": "015b4df884e9aae4",
+  "files": [
+    {
+      "path": "Animations/Attack/clip.json",
+      "sha256": "3b286fd70e68505bbff4c5bda3c69c08ddcf24bd5a3ac92be76611cf3e7f8ef8",
+      "bytes": 203
+    },
+    {
+      "path": "Animations/Attack/Dread_Hound@Attack.fbx",
+      "sha256": "80ebb2214d4a079b3dfec852eb6a823bd7be1ec1460933016ec50f09166ca684",
+      "bytes": 266844
+    },
+    {
+      "path": "Animations/Attack/preview.gif",
+      "sha256": "bd80eac62762b2a100661e2cf8c25590c9b5116bcaa194e98fe3e91efc6165ce",
+      "bytes": 137846
+    },
+    {
+      "path": "Animations/Death/clip.json",
+      "sha256": "e871524f64b0e798b4c64599c2b76b2c3614c520ef73ff93a9e20541150728bb",
+      "bytes": 203
+    },
+    {
+      "path": "Animations/Death/Dread_Hound@Death.fbx",
+      "sha256": "5b3216a2b539661c3f5729073ec8fbda2702f7a60216b198c631cecec4cd53ff",
+      "bytes": 278188
+    },
+    {
+      "path": "Animations/Death/preview.gif",
+      "sha256": "2f4798ca75658027ece4012f65f8fe391f322368b19e71dcc79e0c76c79a1f7a",
+      "bytes": 129440
+    },
+    {
+      "path": "Animations/Hit/clip.json",
+      "sha256": "298b146e681e5f915ad3ac518d05bfdff6efdf469369b8ebd9e20b5f69044e83",
+      "bytes": 148
+    },
+    {
+      "path": "Animations/Hit/Dread_Hound@Hit.fbx",
+      "sha256": "311f0bc3fcda361db39228639f39d9bc1fdf4a1a3740a1017adcd32394a57d5b",
+      "bytes": 223996
+    },
+    {
+      "path": "Animations/Hit/preview.gif",
+      "sha256": "6958220974f271fb609a0bb7d3b7009b922f4038d3873e5871ec0b71c96de977",
+      "bytes": 150756
+    },
+    {
+      "path": "Animations/Idle/clip.json",
+      "sha256": "ebf3d751485d4a0b694624d13039494f2df5a059ea7c859974d0a1799c78d680",
+      "bytes": 148
+    },
+    {
+      "path": "Animations/Idle/Dread_Hound@Idle.fbx",
+      "sha256": "071eca243091c1cbb1c77548cb0879316c990a2b3f486550afabbcd19b417481",
+      "bytes": 323340
+    },
+    {
+      "path": "Animations/Idle/preview.gif",
+      "sha256": "3685749b9e11ef76ea9046b1837f456b555e86985689bd451e1ae3658e387373",
+      "bytes": 178499
+    },
+    {
+      "path": "Animations/Run/clip.json",
+      "sha256": "8e17d47e786d67b7db68d3a5cac148cb106cd0ccc840bc4d5dd8e07efdfbf2f8",
+      "bytes": 151
+    },
+    {
+      "path": "Animations/Run/Dread_Hound@Run.fbx",
+      "sha256": "c6be1abba4f228f5551f1ba3a04679206932cb8a54f566ae19960fe61da34780",
+      "bytes": 218508
+    },
+    {
+      "path": "Animations/Run/preview.gif",
+      "sha256": "e0c8524c455fa2a481628904d86df969a9542e950816018ba02a78c2576ba5c3",
+      "bytes": 162509
+    },
+    {
+      "path": "Animations/Walk/clip.json",
+      "sha256": "efab345aa31131981ff652c0b8bf4784c0eac9e7a2c6344d264936c407c4d01b",
+      "bytes": 152
+    },
+    {
+      "path": "Animations/Walk/Dread_Hound@Walk.fbx",
+      "sha256": "688aa917f4182469f13c554c9d07089fec153487343e6f7ac06f65d1af95e722",
+      "bytes": 250860
+    },
+    {
+      "path": "Animations/Walk/preview.gif",
+      "sha256": "75d6f99f8af3d78a18f700e761db68306f3e1240744a7b1c7dc8ee05031de892",
+      "bytes": 166918
+    },
+    {
+      "path": "asset_spec.json",
+      "sha256": "dec5071b3b1c8c54236ef89080d966a5df6ec3f8bb5e6c0971ec326eed76d36e",
+      "bytes": 2019
+    },
+    {
+      "path": "Metadata/import.json",
+      "sha256": "110e36aead4ea8e326a009cd0120e2dec1be94ac61ba8c53df9fec114763be26",
+      "bytes": 2152
+    },
+    {
+      "path": "Models/Dread_Hound.fbx",
+      "sha256": "87df84d5f8f93273aea4df74636efb1d276540ce2bef8fd1ad97a9d93c14e63c",
+      "bytes": 2764668
+    },
+    {
+      "path": "Models/Dread_Hound.glb",
+      "sha256": "286f604198c4b21d446440b49808ada8bc70d8eb91d2b8ae1ba96e9b09f8e33c",
+      "bytes": 2681736
+    },
+    {
+      "path": "Preview/animation/Attack.gif",
+      "sha256": "bd80eac62762b2a100661e2cf8c25590c9b5116bcaa194e98fe3e91efc6165ce",
+      "bytes": 137846
+    },
+    {
+      "path": "Preview/animation/Death.gif",
+      "sha256": "2f4798ca75658027ece4012f65f8fe391f322368b19e71dcc79e0c76c79a1f7a",
+      "bytes": 129440
+    },
+    {
+      "path": "Preview/animation/Hit.gif",
+      "sha256": "6958220974f271fb609a0bb7d3b7009b922f4038d3873e5871ec0b71c96de977",
+      "bytes": 150756
+    },
+    {
+      "path": "Preview/animation/Idle.gif",
+      "sha256": "3685749b9e11ef76ea9046b1837f456b555e86985689bd451e1ae3658e387373",
+      "bytes": 178499
+    },
+    {
+      "path": "Preview/animation/Run.gif",
+      "sha256": "e0c8524c455fa2a481628904d86df969a9542e950816018ba02a78c2576ba5c3",
+      "bytes": 162509
+    },
+    {
+      "path": "Preview/animation/Walk.gif",
+      "sha256": "75d6f99f8af3d78a18f700e761db68306f3e1240744a7b1c7dc8ee05031de892",
+      "bytes": 166918
+    },
+    {
+      "path": "Preview/animation_sheet.png",
+      "sha256": "0d9e80dd87ad2e1066fa776d2fc06fcfeeb75d2f705d240ef5b5159b59897358",
+      "bytes": 1590122
+    },
+    {
+      "path": "Preview/model_sheet.png",
+      "sha256": "b4e1e8da0bf2b42e0944715782543d8787d9a5626b9e98d494af12d75b1f3e27",
+      "bytes": 216234
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_E.gif",
+      "sha256": "3bee01b762b237b47e37fecdfa3bbae2c8e8c241e52487d9545fdcb32652d67f",
+      "bytes": 15451
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_N.gif",
+      "sha256": "b18bf9ff60393d4165941d2ddcdf72497fe81ddb29134f60d4725bebaae64539",
+      "bytes": 12857
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_S.gif",
+      "sha256": "679191da2ee5a2289f57261ef6edb0acf9ab8c4a4f1a7b96d86620b2f3e93312",
+      "bytes": 11458
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_W.gif",
+      "sha256": "32a517e1e0c9b0b317bd0a900e1bfac23a42696af306e45b5baf02b243e8f70b",
+      "bytes": 15648
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_E.gif",
+      "sha256": "12b9c7910ae2b4946bfb05f1b0704d42e6058b206331400d85abd3a08b113a3f",
+      "bytes": 13663
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_N.gif",
+      "sha256": "9a0ea44b329859e916a97e1d6b08d9cf9d0687c745268ed3d7435c7fa1d3f094",
+      "bytes": 12723
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_S.gif",
+      "sha256": "01cfefa6243b1757becf50c70b4b882e9e58855ee66629344b164590d5803165",
+      "bytes": 12718
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_W.gif",
+      "sha256": "f1628c8c69c4986ec8639c275cbdeb388ef021e27d051fd1a84b53551ee2dccc",
+      "bytes": 14883
+    },
+    {
+      "path": "Preview/sprites/4Direction/Hit_E.gif",
+      "sha256": "2ae267fb82fc96b8c92c49884f081ecc42ae90bf4cbea37876f71cd8470309c4",
+      "bytes": 15523
+    },
+    {
+      "path": "Preview/sprites/4Direction/Hit_N.gif",
+      "sha256": "6b5144c0b4f3f93c385984b229ceab20d30789768066f5ee89e06924b3a3494c",
+      "bytes": 13046
+    },
+    {
+      "path": "Preview/sprites/4Direction/Hit_S.gif",
+      "sha256": "5392f28e85ba28b0f9f85e85e91cedd9ca9e9bf1754f09e279fa33477b4e4fcd",
+      "bytes": 11745
+    },
+    {
+      "path": "Preview/sprites/4Direction/Hit_W.gif",
+      "sha256": "71c6c97eb951972a6646aa3cd6fb3844a621a16b2ef35a2a6c0e504550dc6543",
+      "bytes": 15763
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_E.gif",
+      "sha256": "0b71f5fae737ea19e63a8c44a899a5285b95c65960f3ea12d511c9967370c070",
+      "bytes": 15489
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_N.gif",
+      "sha256": "f284e1a86bcda6240a9889f2ce0bd5135cf15fc27f951263d56947f0b6183049",
+      "bytes": 13191
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_S.gif",
+      "sha256": "8b3b6647320c57f27bb2165ae6ae5f35f4bdb8419d6b1cb151aeadb7c656b51b",
+      "bytes": 11264
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_W.gif",
+      "sha256": "590a9777a5efdbb920fc2cf46dc12e5d56d53fcb6ecbea07f8fe6acdf8981f35",
+      "bytes": 15412
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_E.gif",
+      "sha256": "c6b4aba5cfc91dd13da255b185ef30e322ca76499aabdc21a48a6a2d94175728",
+      "bytes": 14779
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_N.gif",
+      "sha256": "37bc724d7bbf11070b3096f86ed79dad69de8140ff1e9e1bd53685bf83016a6f",
+      "bytes": 11951
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_S.gif",
+      "sha256": "a85d8c7fe5dba6cd5aba6d768cffee80d62b08e6abec2fb9d0358a0fde70067e",
+      "bytes": 11162
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_W.gif",
+      "sha256": "71e4bef76d255bbfb2cc1513630245bcc5ff0f33be8446c41cd10923aa2e56cc",
+      "bytes": 14681
+    },
+    {
+      "path": "Preview/sprites/4Direction/sprite_sheet.png",
+      "sha256": "5d1afc453fb1b7fe8bbd2751ad8d6048dc39d2d2ceedf0ddf0f496937042b2ba",
+      "bytes": 143376
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_E.gif",
+      "sha256": "796ff031b9c1f46020bd9ec7a64014802d49d1d9814d902fe4e1fb82a237b3a4",
+      "bytes": 15619
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_N.gif",
+      "sha256": "bdc495e01a38da2d01d6714d13c74560c729bee885a7bc996c3e79cd1c0da746",
+      "bytes": 13256
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_S.gif",
+      "sha256": "3ccd53f0cb3964e3a371a0d74f7863e23bb5ac70efda9607d0346807dcc9487f",
+      "bytes": 11358
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_W.gif",
+      "sha256": "ace8db7f4c6b414026cf54cd8f3e7e7b76a69a5c2a2b217eef55999cb1e7a16f",
+      "bytes": 15701
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_E.gif",
+      "sha256": "3bee01b762b237b47e37fecdfa3bbae2c8e8c241e52487d9545fdcb32652d67f",
+      "bytes": 15451
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_N.gif",
+      "sha256": "b18bf9ff60393d4165941d2ddcdf72497fe81ddb29134f60d4725bebaae64539",
+      "bytes": 12857
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_NE.gif",
+      "sha256": "fe373b9213cca820b4dbca7ec976cf906c788d2bb2fe08933d83add688a9a2f6",
+      "bytes": 14614
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_NW.gif",
+      "sha256": "267c610f3f4c3cc7e2567ac16de3b590ba089450a8e4058b71cd6d1e13bdac96",
+      "bytes": 14920
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_S.gif",
+      "sha256": "679191da2ee5a2289f57261ef6edb0acf9ab8c4a4f1a7b96d86620b2f3e93312",
+      "bytes": 11458
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_SE.gif",
+      "sha256": "cbba9450b85a0b812e389edbc903a84810fc85c040d350a7b1b52102bbfcd2f9",
+      "bytes": 14635
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_SW.gif",
+      "sha256": "c40ea0c6c3fd6bd295c2e1cc98ec89e8c3f339bdf7eaca00feb5c3c81836ac9f",
+      "bytes": 14455
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_W.gif",
+      "sha256": "32a517e1e0c9b0b317bd0a900e1bfac23a42696af306e45b5baf02b243e8f70b",
+      "bytes": 15648
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_E.gif",
+      "sha256": "12b9c7910ae2b4946bfb05f1b0704d42e6058b206331400d85abd3a08b113a3f",
+      "bytes": 13663
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_N.gif",
+      "sha256": "9a0ea44b329859e916a97e1d6b08d9cf9d0687c745268ed3d7435c7fa1d3f094",
+      "bytes": 12723
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_NE.gif",
+      "sha256": "5ce43707b3bbc04a4dc018d5645d1127759ed38ed655b920b423b0f1221fb90c",
+      "bytes": 12913
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_NW.gif",
+      "sha256": "1a7c2bcb29d468a61c4fa7870e9e988bcc632f1a620babe2cf4541b76eebf135",
+      "bytes": 14607
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_S.gif",
+      "sha256": "01cfefa6243b1757becf50c70b4b882e9e58855ee66629344b164590d5803165",
+      "bytes": 12718
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_SE.gif",
+      "sha256": "e063386fac08cf12ea6a5af4a0688ab16903be90cfeffc7a41a542e3c530f83e",
+      "bytes": 13680
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_SW.gif",
+      "sha256": "a0ecbebaace712e9ff99dd0aabaf8c096321498a7852de5ae937051cf9e2f206",
+      "bytes": 14270
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_W.gif",
+      "sha256": "f1628c8c69c4986ec8639c275cbdeb388ef021e27d051fd1a84b53551ee2dccc",
+      "bytes": 14883
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_E.gif",
+      "sha256": "2ae267fb82fc96b8c92c49884f081ecc42ae90bf4cbea37876f71cd8470309c4",
+      "bytes": 15523
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_N.gif",
+      "sha256": "6b5144c0b4f3f93c385984b229ceab20d30789768066f5ee89e06924b3a3494c",
+      "bytes": 13046
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_NE.gif",
+      "sha256": "9aa25e145696ff1af61f5fc06667875f219e98b0fc5c93a342f864e79026484b",
+      "bytes": 14547
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_NW.gif",
+      "sha256": "75f312b98c6fa3139faee87b1ca0eb7a0bb5180b8901fa32eda192f1647e50fd",
+      "bytes": 14815
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_S.gif",
+      "sha256": "5392f28e85ba28b0f9f85e85e91cedd9ca9e9bf1754f09e279fa33477b4e4fcd",
+      "bytes": 11745
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_SE.gif",
+      "sha256": "a20054117af76683650bbe177365382b8623809cece03af9401daa210394cc92",
+      "bytes": 14145
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_SW.gif",
+      "sha256": "80a4f6cc78a96f0e671e14790ed93c01d8724a0b64230163979ddae9a1639c8a",
+      "bytes": 15195
+    },
+    {
+      "path": "Preview/sprites/8Direction/Hit_W.gif",
+      "sha256": "71c6c97eb951972a6646aa3cd6fb3844a621a16b2ef35a2a6c0e504550dc6543",
+      "bytes": 15763
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_E.gif",
+      "sha256": "0b71f5fae737ea19e63a8c44a899a5285b95c65960f3ea12d511c9967370c070",
+      "bytes": 15489
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_N.gif",
+      "sha256": "f284e1a86bcda6240a9889f2ce0bd5135cf15fc27f951263d56947f0b6183049",
+      "bytes": 13191
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_NE.gif",
+      "sha256": "715de339aa6919a69e5eae6dd9f9eb5e3921fe791a78fe6cc690ed1b30357bd0",
+      "bytes": 14737
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_NW.gif",
+      "sha256": "7a6e5b6f6a476adf40027c93ffec1734bca4f4336b8b38569da58b1e9280896b",
+      "bytes": 15375
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_S.gif",
+      "sha256": "8b3b6647320c57f27bb2165ae6ae5f35f4bdb8419d6b1cb151aeadb7c656b51b",
+      "bytes": 11264
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_SE.gif",
+      "sha256": "7c11a52bfd21daef51c16c4cee393b328905c6ba2c4460c706446d37d3af4297",
+      "bytes": 15105
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_SW.gif",
+      "sha256": "31b42ac47cb0057808f0f8e08f0a55a24feef2822cb92a5b7b2d3e252efb62fd",
+      "bytes": 14871
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_W.gif",
+      "sha256": "590a9777a5efdbb920fc2cf46dc12e5d56d53fcb6ecbea07f8fe6acdf8981f35",
+      "bytes": 15412
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_E.gif",
+      "sha256": "c6b4aba5cfc91dd13da255b185ef30e322ca76499aabdc21a48a6a2d94175728",
+      "bytes": 14779
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_N.gif",
+      "sha256": "37bc724d7bbf11070b3096f86ed79dad69de8140ff1e9e1bd53685bf83016a6f",
+      "bytes": 11951
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_NE.gif",
+      "sha256": "54cccca36fd5f3339a25ae03148e5806d4294aa939a9900e0a01c58c036782b9",
+      "bytes": 13823
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_NW.gif",
+      "sha256": "3e597b7aaee9ef0e69a2ca54ad33e885bf3799c53cb77a4a18a9b64e5b6ea421",
+      "bytes": 13984
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_S.gif",
+      "sha256": "a85d8c7fe5dba6cd5aba6d768cffee80d62b08e6abec2fb9d0358a0fde70067e",
+      "bytes": 11162
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_SE.gif",
+      "sha256": "601706081f0622d845ad906c0467550669384e50932bbed1754b42d4e16b086e",
+      "bytes": 14578
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_SW.gif",
+      "sha256": "99141a03156f0acffbee59902ab823d4b1d15dc619cb6dd0fcee1a29e922bd7b",
+      "bytes": 14572
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_W.gif",
+      "sha256": "71e4bef76d255bbfb2cc1513630245bcc5ff0f33be8446c41cd10923aa2e56cc",
+      "bytes": 14681
+    },
+    {
+      "path": "Preview/sprites/8Direction/sprite_sheet.png",
+      "sha256": "e708fe5091aa2846539080489010ed7e51fefbdf2352214360730a966d34b2d5",
+      "bytes": 300838
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_E.gif",
+      "sha256": "796ff031b9c1f46020bd9ec7a64014802d49d1d9814d902fe4e1fb82a237b3a4",
+      "bytes": 15619
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_N.gif",
+      "sha256": "bdc495e01a38da2d01d6714d13c74560c729bee885a7bc996c3e79cd1c0da746",
+      "bytes": 13256
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_NE.gif",
+      "sha256": "0b90cb89de96dc21d609953414f1fa1adaacfd0a8b0be9045c012b68b293028e",
+      "bytes": 14732
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_NW.gif",
+      "sha256": "afa38551f1b96f6abcb9b3705ba83ea894b6628a5b7cb77831748c2bd2d082a8",
+      "bytes": 14869
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_S.gif",
+      "sha256": "3ccd53f0cb3964e3a371a0d74f7863e23bb5ac70efda9607d0346807dcc9487f",
+      "bytes": 11358
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_SE.gif",
+      "sha256": "fba2e4946259c19c1548eb58c101bcbb8260791bcc0eb6ea58318ac8b2a23dc5",
+      "bytes": 14737
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_SW.gif",
+      "sha256": "023abb57eb7b94f141b537d9c6ced8f8f112242c823ef3223b1df4f11eaa95ac",
+      "bytes": 14667
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_W.gif",
+      "sha256": "ace8db7f4c6b414026cf54cd8f3e7e7b76a69a5c2a2b217eef55999cb1e7a16f",
+      "bytes": 15701
+    },
+    {
+      "path": "Preview/views/back.png",
+      "sha256": "2902ca5a687f4a85254c77ad422319dd006e6ccd74d4e8eb23775a73d846fbea",
+      "bytes": 126557
+    },
+    {
+      "path": "Preview/views/front.png",
+      "sha256": "2424e63c204a3c65a40c2b2a0b5079b32d85743413a7fb04c7b8b8900d14b376",
+      "bytes": 122451
+    },
+    {
+      "path": "Preview/views/rig.png",
+      "sha256": "347d728f1f267eef6240946dbf3b3bba2e45fefedf44d151bc154a19d984c84d",
+      "bytes": 90508
+    },
+    {
+      "path": "Preview/views/side.png",
+      "sha256": "ca1a0ea829e8ec67e3a3309c82a6a3e45a0f69f68ac0216e5c96725f4cae295b",
+      "bytes": 150853
+    },
+    {
+      "path": "Preview/views/three_quarter.png",
+      "sha256": "5c508768447dee953e14db9da0f1ac35db099a852cc67229eb3c8b6e825b9b8c",
+      "bytes": 148787
+    },
+    {
+      "path": "Preview/views/wireframe.png",
+      "sha256": "93602604eea85de2a6d462c666af53cedee75baf0a2e1666ca2d517fbd8e1195",
+      "bytes": 163151
+    },
+    {
+      "path": "QA/technical_report.json",
+      "sha256": "656cdbbad1527a94bcc0196d37af7a13f6b1b287d7190f79c37530849c316b02",
+      "bytes": 5817
+    },
+    {
+      "path": "README.md",
+      "sha256": "bafd881333fd6e6cf01e3b479bc4f4a5eab14e834055ced195c75c6e5c2cc2b6",
+      "bytes": 778
+    },
+    {
+      "path": "Source/blueprint.json",
+      "sha256": "d3a9f9f67d79af496ffc7a834863109f373ff709bc2b8c5b2eaba8827f4c4756",
+      "bytes": 25879
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_atlas.png",
+      "sha256": "aa97f9d64c9b3e2e2538e4807ff2622b4889914d1ca74c5373e6167b8295ef3b",
+      "bytes": 83119
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Attack.png",
+      "sha256": "502e3597efc495bc8b73099a74ce05294fa41a438afa3fd5a75912950b9c397f",
+      "bytes": 16880
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Death.png",
+      "sha256": "784e40555d75ae72cae2329ff78df1369930f96b66290aab017e12087868bec0",
+      "bytes": 17490
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Hit.png",
+      "sha256": "8223a268f6c7afdb039c33c2c936e04ab25d1ddd6996bef45634ddbcaabb1fe8",
+      "bytes": 15079
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Idle.png",
+      "sha256": "2b748f9e4a785e3bbedea92dfff0b18fb12ebf69a16844754f5fb37157a4907f",
+      "bytes": 11831
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Run.png",
+      "sha256": "beae56130ff98ae1ebd919a7c026ab2563758d7505786d620b90a7915a226e79",
+      "bytes": 15999
+    },
+    {
+      "path": "Sprites/4Direction/Dread_Hound_Walk.png",
+      "sha256": "e840eccfb85c52e1c3001c0c1390c6fef42d0d628da0024391c52efc9a896edf",
+      "bytes": 15412
+    },
+    {
+      "path": "Sprites/4Direction/sprites.json",
+      "sha256": "79e86eb9e0ea0435479d2f105ab2684f7223879ea0f6aa3a7ee81fb45d02354b",
+      "bytes": 68990
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_atlas.png",
+      "sha256": "c425620393a08f623862caa0d44a6b8aacdadd4e6880af23f4393ebd83e8cb60",
+      "bytes": 172973
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Attack.png",
+      "sha256": "9dd3bd23c819e5a46d70f795dbed406e1ff07c7847def384ce0f473ce966a08a",
+      "bytes": 35178
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Death.png",
+      "sha256": "c95ec91b71aa5b1ea49d032caf48ea9c2d8f9a0156991441546bf8d0a1016748",
+      "bytes": 35807
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Hit.png",
+      "sha256": "3d64269bc3ffb76f426c6f3a85ac466561cadc9074b5e0650fc8bd7740f9b8bb",
+      "bytes": 31635
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Idle.png",
+      "sha256": "b14aad2bcc49795f545476c647d345fa55b3bcc190da38a9ec389b37fcecb4b1",
+      "bytes": 25508
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Run.png",
+      "sha256": "f922973ea1719bdbe883c349a4a0860487ed7edd264d0b0fd3d46afd4afecf4d",
+      "bytes": 34319
+    },
+    {
+      "path": "Sprites/8Direction/Dread_Hound_Walk.png",
+      "sha256": "57795bee1625933a53a6aedec7a3df67c04f5bdf621cbaeeea28f312f11d73aa",
+      "bytes": 33266
+    },
+    {
+      "path": "Sprites/8Direction/sprites.json",
+      "sha256": "69219bd0d786ea55da52519ad101967e73c58b6d778a609c21f7fbcad1dddba6",
+      "bytes": 137315
+    },
+    {
+      "path": "Textures/Dread_Hound_basecolor.png",
+      "sha256": "d85562bf713a9b53c7824ac22997dd045f3b4de16ae7815c660535c0e5d3739d",
+      "bytes": 900741
+    },
+    {
+      "path": "Textures/Dread_Hound_emission.png",
+      "sha256": "57b11b8c3487b5011641f071d6e55fd0458911084b99b11eb5b40b1c225128d9",
+      "bytes": 23128
+    },
+    {
+      "path": "Textures/Dread_Hound_metallic_smoothness.png",
+      "sha256": "6ec92d448c21d17ee18adf35926a01b1f176d5f0752d01d65da3b0b3b74426bb",
+      "bytes": 144038
+    },
+    {
+      "path": "Textures/Dread_Hound_orm.png",
+      "sha256": "792693eacb44c8c2c190fa0decde29e931d914ecfaaf900b0163fbb06ad3eba5",
+      "bytes": 212309
+    },
+    {
+      "path": "QA/visual_report.md",
+      "sha256": "0de0c26dd83d7e4e0d0d3acf3f8cbf0bd6350127342b5de314a54bafbe368522",
+      "bytes": 2100
+    },
+    {
+      "path": "QA/visual_verdict.json",
+      "sha256": "2153bc997e26451ae04a5a83b896bf7044952feb03d65d0a94909e4f29c98199",
+      "bytes": 2343
+    }
+  ],
+  "qa": {
+    "technical": "WARNING",
+    "visual": "WARNING",
+    "visual_by": "visual-qa agent",
+    "warnings": [
+      "SPRITE_FOOT_JITTER: Walk: the lowest row moves by 5 pixels"
+    ]
+  },
+  "state": "Completed",
+  "cost": {
+    "api_usd": 0.0,
+    "agent_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "license": "Generated by this studio from its own templates; no third-party assets",
+  "seconds": 266.7
+}

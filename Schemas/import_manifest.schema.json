@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/import",
+  "title": "Engine import manifest (Metadata/import.json)",
+  "description": "Everything an engine importer needs. Paths are relative to the asset package root. Units are metres, Y-up in FBX, facing +Z in Unity.",
+  "type": "object",
+  "required": [
+    "schema",
+    "asset",
+    "asset_type"
+  ],
+  "properties": {
+    "schema": {
+      "const": "artstudio/import@1"
+    },
+    "asset": {
+      "type": "string"
+    },
+    "asset_type": {
+      "type": "string"
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "files"
+      ],
+      "properties": {
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "humanoid": {
+          "type": "boolean"
+        },
+        "human_bones": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Unity human bone name to skeleton bone name."
+        },
+        "root_bone": {
+          "type": "string"
+        },
+        "lod_count": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "textures": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "basecolor": {
+          "type": "string"
+        },
+        "orm": {
+          "type": "string"
+        },
+        "metallic_smoothness": {
+          "type": "string"
+        },
+        "emission": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "emission_strength": {
+      "type": "number"
+    },
+    "texture_point_filter": {
+      "type": "boolean"
+    },
+    "clips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "take",
+          "frames",
+          "fps",
+          "loop"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "take": {
+            "type": "string"
+          },
+          "frames": {
+            "type": "integer"
+          },
+          "fps": {
+            "type": "number"
+          },
+          "loop": {
+            "type": "boolean"
+          },
+          "root_motion": {
+            "type": "boolean"
+          },
+          "speed": {
+            "type": "number"
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "time",
+                "name"
+              ],
+              "properties": {
+                "time": {
+                  "type": "number"
+                },
+                "name": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sprites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "set",
+          "metadata"
+        ],
+        "properties": {
+          "set": {
+            "type": "string"
+          },
+          "metadata": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

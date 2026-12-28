@@ -1,0 +1,111 @@
+{
+  "asset_name": "Grim_Reaper",
+  "asset_type": "character",
+  "pipeline": "3D+2D",
+  "target_engine": "Unity",
+  "art_style": "stylized dark fantasy",
+  "style_profile": "dark_fantasy",
+  "description": "A faceless reaper in a gray hood and cloak, carrying a scythe",
+  "model": {
+    "polygon_budget": 10000,
+    "texture_resolution": 1024,
+    "lod_count": 2,
+    "height": 1.9
+  },
+  "rig": {
+    "type": "humanoid",
+    "ik_enabled": true,
+    "max_influences": 4
+  },
+  "animations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Attack",
+    "Dash",
+    "Death"
+  ],
+  "animation": {
+    "preset": "humanoid_polearm",
+    "fps": 30,
+    "root_motion": [
+      "Dash"
+    ]
+  },
+  "pixel_art": {
+    "resolution": [
+      64,
+      64
+    ],
+    "directions": [
+      4,
+      8
+    ],
+    "view": "quarter",
+    "palette_limit": 12,
+    "outline_width": 1,
+    "frames_per_clip": 8,
+    "enabled": true,
+    "anti_aliasing": false,
+    "pixels_per_unit": 32
+  },
+  "export_formats": [
+    "FBX",
+    "GLB",
+    "PNG"
+  ],
+  "decisions": [
+    {
+      "field": "target_platform",
+      "value": "PC",
+      "reason": "default"
+    },
+    {
+      "field": "references",
+      "value": [],
+      "reason": "default"
+    },
+    {
+      "field": "seed",
+      "value": 1,
+      "reason": "default"
+    },
+    {
+      "field": "rig.max_influences",
+      "value": 4,
+      "reason": "default"
+    },
+    {
+      "field": "pixel_art.enabled",
+      "value": true,
+      "reason": "default"
+    },
+    {
+      "field": "pixel_art.anti_aliasing",
+      "value": false,
+      "reason": "default"
+    },
+    {
+      "field": "pixel_art.pixels_per_unit",
+      "value": 32,
+      "reason": "default"
+    },
+    {
+      "field": "source.method",
+      "value": "blueprint",
+      "reason": "default for character/3D+2D"
+    },
+    {
+      "field": "source.blueprint",
+      "value": "Templates/Characters/Grim_Reaper.json",
+      "reason": "matched by asset name"
+    }
+  ],
+  "target_platform": "PC",
+  "references": [],
+  "seed": 1,
+  "source": {
+    "method": "blueprint",
+    "blueprint": "Templates/Characters/Grim_Reaper.json"
+  }
+}

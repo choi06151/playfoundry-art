@@ -1,0 +1,60 @@
+{
+  "verdict": "WARNING",
+  "summary": "v2 is a clear improvement: the shoulder/rib tangle is gone, S sprites show two horns and orange eyes, Death in E and NE no longer reads as a crouch, Attack shows an open jaw from the front. Still noticeable: the final Death pose holds stiff legs in the air, and the N Attack strike frames turn the head into a cone hat. Judged from sampled frames, not playback.",
+  "scores": {
+    "silhouette": 4,
+    "style_match": 4,
+    "readability": 4,
+    "animation": 4
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "owner": "rigging-animator",
+      "message": "Death f27-f48: legs stay stiff and the upper pair hangs in the air; W and SW sprites show paws sticking up like a toppled toy.",
+      "image": "Preview/animation_sheet.png"
+    },
+    {
+      "severity": "warning",
+      "owner": "rigging-animator",
+      "message": "Attack N frames 4-5: raised head and swept horns merge into a flat triangle, like a cone hat.",
+      "image": "Sprites/8Direction/Dread_Hound_Attack.png"
+    },
+    {
+      "severity": "info",
+      "owner": "rigging-animator",
+      "message": "Attack S: the lunge is still weak from the front.",
+      "image": "Sprites/8Direction/Dread_Hound_Attack.png"
+    },
+    {
+      "severity": "info",
+      "owner": "rigging-animator",
+      "message": "Death E frames 5-8: dark low-contrast mass with an upright horn; reads as lying prone. Acceptable.",
+      "image": "Sprites/8Direction/Dread_Hound_Death.png"
+    },
+    {
+      "severity": "info",
+      "owner": "rigging-animator",
+      "message": "Death f27-f48: eyes and tongue stay lit on the corpse.",
+      "image": "Preview/animation_sheet.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Three-quarter rest view: the glowing tongue is cut into orange blocks by the teeth.",
+      "image": "Preview/views/three_quarter.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Back view: rib ends stand out beside the hips like small prongs.",
+      "image": "Preview/views/back.png"
+    },
+    {
+      "severity": "info",
+      "owner": "pixel-artist",
+      "message": "Walk SPRITE_FOOT_JITTER comes from paws stepping toward the camera; unlikely to be noticed.",
+      "image": "Sprites/8Direction/Dread_Hound_Walk.png"
+    }
+  ]
+}

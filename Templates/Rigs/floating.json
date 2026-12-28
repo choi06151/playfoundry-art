@@ -1,0 +1,12 @@
+{
+  "type": "floating", "height": 1.2, "unity_humanoid": false,
+  "bones": [
+    {"name": "Root", "parent": null, "head": [0, 0, 0], "tail": [0, 0.2, 0], "deform": false},
+    {"name": "Body", "parent": "Root", "head": [0, 0, 0.75], "tail": [0, 0, 1.0]},
+    {"name": "Head", "parent": "Body", "head": [0, 0, 1.0], "tail": [0, 0, 1.2]},
+    {"name": "LeftArm", "parent": "Body", "head": [0.2, 0, 0.9], "tail": [0.5, 0, 0.8], "mirror": true, "secondary": {"stiffness": 80, "damping": 10, "gain": 0.6}},
+    {"name": "Tail1", "parent": "Body", "head": [0, 0, 0.75], "tail": [0, 0.04, 0.5], "secondary": {"stiffness": 80, "damping": 10, "gain": 0.8}},
+    {"name": "Tail2", "parent": "Tail1", "head": [0, 0.04, 0.5], "tail": [0, 0.10, 0.3], "secondary": {"stiffness": 60, "damping": 8, "gain": 1.0}}
+  ],
+  "limbs": [], "body": "Body", "joint_limits": {}
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "artstudio/import@1",
+  "asset": "Grim_Reaper",
+  "asset_type": "character",
+  "model": {
+    "files": [
+      "Models/Grim_Reaper.fbx",
+      "Models/Grim_Reaper.glb"
+    ],
+    "humanoid": true,
+    "lod_count": 2,
+    "height": 1.905,
+    "root_bone": "Root",
+    "human_bones": {
+      "Hips": "Hips",
+      "Spine": "Spine",
+      "Chest": "Chest",
+      "Neck": "Neck",
+      "Head": "Head",
+      "LeftShoulder": "LeftShoulder",
+      "LeftUpperArm": "LeftUpperArm",
+      "LeftLowerArm": "LeftLowerArm",
+      "LeftHand": "LeftHand",
+      "LeftUpperLeg": "LeftUpperLeg",
+      "LeftLowerLeg": "LeftLowerLeg",
+      "LeftFoot": "LeftFoot",
+      "LeftToes": "LeftToes",
+      "RightShoulder": "RightShoulder",
+      "RightUpperArm": "RightUpperArm",
+      "RightLowerArm": "RightLowerArm",
+      "RightHand": "RightHand",
+      "RightUpperLeg": "RightUpperLeg",
+      "RightLowerLeg": "RightLowerLeg",
+      "RightFoot": "RightFoot",
+      "RightToes": "RightToes"
+    }
+  },
+  "textures": {
+    "basecolor": "Textures/Grim_Reaper_basecolor.png",
+    "orm": "Textures/Grim_Reaper_orm.png",
+    "metallic_smoothness": "Textures/Grim_Reaper_metallic_smoothness.png"
+  },
+  "emission_strength": 0,
+  "texture_point_filter": false,
+  "clips": [
+    {
+      "name": "Idle",
+      "take": "Grim_Reaper_Rig|Idle",
+      "frames": 60,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": []
+    },
+    {
+      "name": "Walk",
+      "take": "Grim_Reaper_Rig|Walk",
+      "frames": 32,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 0.653,
+      "events": []
+    },
+    {
+      "name": "Run",
+      "take": "Grim_Reaper_Rig|Run",
+      "frames": 20,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 3.229,
+      "events": []
+    },
+    {
+      "name": "Attack",
+      "take": "Grim_Reaper_Rig|Attack",
+      "frames": 36,
+      "fps": 30,
+      "loop": false,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": [
+        {
+          "time": 0.528,
+          "name": "swing"
+        },
+        {
+          "time": 0.624,
+          "name": "hit"
+        }
+      ]
+    },
+    {
+      "name": "Dash",
+      "take": "Grim_Reaper_Rig|Dash",
+      "frames": 22,
+      "fps": 30,
+      "loop": false,
+      "root_motion": true,
+      "speed": 0.0,
+      "events": [
+        {
+          "time": 0.1099,
+          "name": "dash_start"
+        },
+        {
+          "time": 0.5864,
+          "name": "dash_end"
+        }
+      ]
+    },
+    {
+      "name": "Death",
+      "take": "Grim_Reaper_Rig|Death",
+      "frames": 54,
+      "fps": 30,
+      "loop": false,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": [
+        {
+          "time": 0.648,
+          "name": "knees"
+        },
+        {
+          "time": 1.368,
+          "name": "fall"
+        }
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "set": "4Direction",
+      "metadata": "Sprites/4Direction/sprites.json"
+    },
+    {
+      "set": "8Direction",
+      "metadata": "Sprites/8Direction/sprites.json"
+    }
+  ]
+}

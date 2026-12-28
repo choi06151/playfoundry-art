@@ -1,0 +1,28 @@
+# AI Game Art Studio settings. Secrets never go here: use environment variables.
+
+[tools]
+# Empty = auto-detect. Override per machine with ARTSTUDIO_BLENDER / _UNITY / _UNREAL / _ASEPRITE / _CLAUDE.
+blender = ""
+unity = ""
+unreal = ""
+aseprite = ""
+claude = ""
+
+[limits]
+max_repair_attempts = 3        # repair rounds per QA gate
+stage_retries = 1              # plain retries when a stage crashes
+stage_timeout_sec = 900
+job_timeout_sec = 5400
+max_api_cost_usd = 0.0         # paid APIs stay off until this is raised AND --allow-paid is passed
+max_agent_cost_usd = 2.0       # ceiling per headless sub-agent call
+blender_parallel = 1           # simultaneous Blender processes
+
+[agents]
+visual_qa = "manual"           # manual = Needs Review until a visual verdict is recorded; auto = call the headless agent
+model = ""                     # empty = CLI default
+
+[render]
+preview_size = 512
+
+[integration]
+event_hook = ""                # "module:function" called with every job event (dict); the extension point for a shared Studio Core

@@ -1,0 +1,15 @@
+{
+  "clip": "Death",
+  "frames": 48,
+  "seconds": 1.6,
+  "loop": false,
+  "speed": 0.0,
+  "root_motion": false,
+  "ground_lift": 0.0,
+  "events": [
+    {
+      "t": 0.58,
+      "name": "fall"
+    }
+  ]
+}

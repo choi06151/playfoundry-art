@@ -1,0 +1,88 @@
+{
+ "frames": 54,
+ "loop": false,
+ "events": [
+  {"t": 0.36, "name": "knees"},
+  {"t": 0.76, "name": "fall"}
+ ],
+ "keys": [
+  {
+   "t": 0,
+   "hips": [0, 0, -0.07],
+   "rot": {"Hips": [0, 0, 0], "Spine": [4, 0, 0], "Chest": [6, 0, 0], "Neck": [4, 0, 0], "Head": [4, 0, 0], "LeftUpperArm": [10, 64, 0], "LeftLowerArm": [0, 0, -38], "LeftHand": [0, 0, -8]},
+   "feet": {"L_foot": [0.06, -0.1, 0, 0, 8], "R_foot": [-0.08, 0.14, 0, 0, -14]},
+   "hands": {"R": [-0.42, -0.5, -0.52]},
+   "weapon": {"dir": [-0.1, -0.12, 1], "edge": [-0.75, -0.65, 0]}
+  },
+  {
+   "t": 0.12,
+   "hips": [0, 0.14, -0.12],
+   "rot": {"Hips": [-10, 0, 6], "Spine": [-14, 0, 4], "Chest": [-16, 0, 6], "Neck": [-8, 0, 0], "Head": [-14, 0, -6], "LeftUpperArm": [-30, 34, 0], "LeftLowerArm": [0, 0, -50], "LeftHand": [0, 0, -8]},
+   "feet": {"L_foot": [0.06, -0.1, 0, -6, 8], "R_foot": [-0.08, 0.28, 0, 16, -14]},
+   "hands": {"R": [-0.62, -0.4, -0.25]},
+   "weapon": {"dir": [-0.35, 0.0, 0.94], "edge": [-0.75, -0.6, -0.2]}
+  },
+  {
+   "t": 0.36,
+   "hips": [0, 0.1, -0.6],
+   "rot": {"Hips": [6, 0, 0], "Spine": [16, 0, 0], "Chest": [18, 0, 0], "Neck": [14, 0, 0], "Head": [18, 0, 0], "LeftUpperArm": [4, 76, 0], "LeftLowerArm": [0, 0, -16], "LeftHand": [0, 0, -8], "Cloak1": [0, 0, 0], "LeftCloak1": [0, 0, 0], "RightCloak1": [0, 0, 0], "Cloak2": [0, 0, 0], "LeftCloak2": [0, 0, 0], "RightCloak2": [0, 0, 0], "Cloak3": [0, 0, 0], "LeftCloak3": [0, 0, 0], "RightCloak3": [0, 0, 0]},
+   "feet": {"L_foot": [0.08, 0.48, 0.02, 82, 6], "R_foot": [-0.1, 0.58, 0.02, 84, -8]},
+   "hands": {"R": [-0.4, -0.52, -0.42], "L": [0.4, -0.3, -0.7, 0]},
+   "weapon": {"dir": [-0.25, -0.22, 0.94], "edge": [-0.75, -0.62, -0.3]}
+  },
+  {
+   "t": 0.5,
+   "hips": [0, 0.12, -0.64],
+   "rot": {"Hips": [8, 0, 0], "Spine": [20, 0, 0], "Chest": [22, 0, 0], "Neck": [16, 0, 0], "Head": [20, 0, 0], "LeftUpperArm": [2, 80, 0], "LeftLowerArm": [0, 0, -10], "LeftHand": [0, 0, -8], "Cloak1": [0, 0, 0], "LeftCloak1": [0, 0, 0], "RightCloak1": [0, 0, 0], "Cloak2": [0, 0, 0], "LeftCloak2": [0, 0, 0], "RightCloak2": [0, 0, 0], "Cloak3": [0, 0, 0], "LeftCloak3": [0, 0, 0], "RightCloak3": [0, 0, 0]},
+   "feet": {"L_foot": [0.08, 0.48, 0.02, 82, 6], "R_foot": [-0.1, 0.58, 0.02, 84, -8]},
+   "hands": {"R": [-0.42, -0.56, -0.46], "L": [0.45, -0.4, -0.6, 0.3]},
+   "weapon": {"dir": [-0.4, -0.3, 0.86], "edge": [-0.75, -0.58, -0.4], "free": 0},
+   "leg_ik": 1
+  },
+  {
+   "t": 0.63,
+   "hips": [0, 0.22, -0.66],
+   "rot": {"Hips": [42, 0, 4], "Spine": [14, 0, 2], "Chest": [14, 0, 2], "Neck": [4, 0, 0], "Head": [-10, 0, 14], "LeftUpperArm": [-30, 58, 0], "LeftLowerArm": [0, 0, -46], "LeftHand": [0, 0, -8], "LeftCloak1": [-2, 2, 0], "LeftCloak2": [-1.6, 5.6, 0.0], "LeftCloak3": [-2.4, 4.0, 0.0], "RightCloak1": [-2, 2, 0], "RightCloak2": [-1.6, 5.6, 0.0], "RightCloak3": [-2.4, 4.0, 0.0], "Cloak1": [-0.8, 0.0, 0.0], "Cloak2": [-6.4, 0.0, 0.0], "Cloak3": [-14.4, 0.0, 0.0], "LeftUpperLeg": [-19.2, 1.2, 46.8], "RightUpperLeg": [-19.2, 3.6, 46.8], "LeftLowerLeg": [57.6, 0.0, 0.0], "RightLowerLeg": [57.6, 0.0, 0.0], "LeftFoot": [28.8, 0.0, 0.0], "RightFoot": [28.8, 0.0, 0.0]},
+   "feet": {"L_foot": [0.08, 1.28, 0.02, 86, 6], "R_foot": [-0.1, 1.32, 0.02, 86, -8]},
+   "hands": {"R": [-0.5, -0.75, -0.3], "L": [0.5, -0.6, -0.35, 0.9]},
+   "weapon": {"dir": [-0.52, -0.5, 0.68], "edge": [-0.3, 0.1, -0.95], "free": 0.4, "pos": [-0.62, -0.76, 0]},
+   "leg_ik": 0.45
+  },
+  {
+   "t": 0.76,
+   "hips": [0, 0.36, -0.84],
+   "rot": {"Hips": [84, 0, 8], "Spine": [4, 0, 3], "Chest": [2, 0, 4], "Neck": [-6, 0, 0], "Head": [-4, 0, 24], "LeftUpperArm": [-64, 40, 0], "LeftLowerArm": [0, 0, -46], "LeftHand": [0, 0, -8], "LeftCloak1": [-2, 2, 0], "LeftCloak2": [-4, 14, 0], "LeftCloak3": [-6, 10, 0], "RightCloak1": [-2, 2, 0], "RightCloak2": [-4, 14, 0], "RightCloak3": [-6, 10, 0], "Cloak1": [-2, 0, 0], "Cloak2": [-16, 0, 0], "Cloak3": [-36, 0, 0], "LeftUpperLeg": [-32, 2, 78], "RightUpperLeg": [-32, 6, 78], "LeftLowerLeg": [96, 0, 0], "RightLowerLeg": [96, 0, 0], "LeftFoot": [48, 0, 0], "RightFoot": [48, 0, 0]},
+   "feet": {"L_foot": [0.08, 1.28, 0.02, 86, 6], "R_foot": [-0.1, 1.32, 0.02, 86, -8]},
+   "hands": {"R": [-0.45, -0.75, -0.1], "L": [0.6, -0.3, -0.1, 1]},
+   "weapon": {"dir": [-0.55, -0.83, 0.12], "edge": [-0.83, 0.55, 0], "free": 1, "pos": [-0.62, -0.76, 0]},
+   "leg_ik": 0
+  },
+  {
+   "t": 0.84,
+   "hips": [0, 0.38, -0.86],
+   "rot": {"Hips": [85, 0, 8], "Spine": [2, 0, 3], "Chest": [0, 0, 4], "Neck": [-10, 0, 0], "Head": [-8, 0, 30], "LeftUpperArm": [-64, 40, 0], "LeftLowerArm": [0, 0, -46], "LeftHand": [0, 0, -8], "LeftCloak1": [-2, 2, 0], "LeftCloak2": [-4, 14, 0], "LeftCloak3": [-6, 10, 0], "RightCloak1": [-2, 2, 0], "RightCloak2": [-4, 14, 0], "RightCloak3": [-6, 10, 0], "Cloak1": [-2, 0, 0], "Cloak2": [-16, 0, 0], "Cloak3": [-36, 0, 0], "LeftUpperLeg": [-32, 2, 78], "RightUpperLeg": [-32, 6, 78], "LeftLowerLeg": [96, 0, 0], "RightLowerLeg": [96, 0, 0], "LeftFoot": [48, 0, 0], "RightFoot": [48, 0, 0]},
+   "feet": {"L_foot": [0.08, 1.28, 0.02, 86, 6], "R_foot": [-0.1, 1.32, 0.02, 86, -8]},
+   "hands": {"R": [-0.45, -0.75, -0.02], "L": [0.6, -0.3, -0.05, 1]},
+   "weapon": {"dir": [-0.55, -0.83, 0.05], "edge": [-0.83, 0.55, 0], "free": 1, "pos": [-0.62, -0.76, 0]},
+   "leg_ik": 0
+  },
+  {
+   "t": 0.91,
+   "hips": [0, 0.38, -0.87],
+   "rot": {"Hips": [87, 0, 8], "Spine": [3, 0, 3], "Chest": [1, 0, 4], "Neck": [-6, 0, 0], "Head": [-4, 0, 36], "LeftUpperArm": [-64, 40, 0], "LeftLowerArm": [0, 0, -46], "LeftHand": [0, 0, -8], "LeftCloak1": [-2, 12, 0], "LeftCloak2": [-4, 14, 0], "LeftCloak3": [-6, 10, 0], "RightCloak1": [-2, 12, 0], "RightCloak2": [-4, 14, 0], "RightCloak3": [-6, 10, 0], "Cloak1": [-2, 0, 0], "Cloak2": [-16, 0, 0], "Cloak3": [-36, 0, 0], "LeftUpperLeg": [-32, 2, 78], "RightUpperLeg": [-32, 6, 78], "LeftLowerLeg": [96, 0, 0], "RightLowerLeg": [96, 0, 0], "LeftFoot": [48, 0, 0], "RightFoot": [48, 0, 0]},
+   "feet": {"L_foot": [0.08, 1.28, 0.02, 86, 6], "R_foot": [-0.1, 1.32, 0.02, 86, -8]},
+   "hands": {"R": [-0.45, -0.75, -0.12], "L": [0.6, -0.3, -0.12, 1]},
+   "weapon": {"dir": [-0.55, -0.83, 0], "edge": [-0.83, 0.55, 0], "free": 1, "pos": [-0.62, -0.76, 0]},
+   "leg_ik": 0
+  },
+  {
+   "t": 1.0,
+   "hips": [0, 0.38, -0.87],
+   "rot": {"Hips": [87, 0, 8], "Spine": [3, 0, 3], "Chest": [1, 0, 4], "Neck": [-6, 0, 0], "Head": [-4, 0, 36], "LeftUpperArm": [-64, 40, 0], "LeftLowerArm": [0, 0, -46], "LeftHand": [0, 0, -8], "LeftCloak1": [-2, 12, 0], "LeftCloak2": [-4, 14, 0], "LeftCloak3": [-6, 10, 0], "RightCloak1": [-2, 12, 0], "RightCloak2": [-4, 14, 0], "RightCloak3": [-6, 10, 0], "Cloak1": [-2, 0, 0], "Cloak2": [-16, 0, 0], "Cloak3": [-36, 0, 0], "LeftUpperLeg": [-32, 2, 78], "RightUpperLeg": [-32, 6, 78], "LeftLowerLeg": [96, 0, 0], "RightLowerLeg": [96, 0, 0], "LeftFoot": [48, 0, 0], "RightFoot": [48, 0, 0]},
+   "feet": {"L_foot": [0.08, 1.28, 0.02, 86, 6], "R_foot": [-0.1, 1.32, 0.02, 86, -8]},
+   "hands": {"R": [-0.45, -0.75, -0.12], "L": [0.6, -0.3, -0.12, 1]},
+   "weapon": {"dir": [-0.55, -0.83, 0], "edge": [-0.83, 0.55, 0], "free": 1, "pos": [-0.62, -0.76, 0]},
+   "leg_ik": 0
+  }
+ ]
+}

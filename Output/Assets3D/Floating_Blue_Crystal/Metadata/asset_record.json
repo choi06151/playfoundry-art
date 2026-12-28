@@ -1,0 +1,225 @@
+{
+  "schema": "artstudio/asset_record@1",
+  "asset_id": "cbe802fb-5a39-4d3e-9133-75efc764100e",
+  "asset_name": "Floating_Blue_Crystal",
+  "version": 4,
+  "job_id": "20261224-152010-Floating_Blue_Crystal-fbb2",
+  "created": "2026-12-24T06:28:25+00:00",
+  "studio": {
+    "name": "AI Game Art Studio",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "blender": "Blender 5.2"
+  },
+  "spec": {
+    "asset_name": "Floating_Blue_Crystal",
+    "asset_type": "prop",
+    "pipeline": "3D",
+    "target_platform": "PC",
+    "description": "이끼 낀 돌 받침대 위에 떠 있는 푸른 수정 소품. 돌 받침대에는 초록 이끼가 끼어 있고, 푸른 수정은 받침대에 닿지 않고 그 위에 간격을 두고 떠 있다.",
+    "decisions": [
+      {
+        "field": "target_engine",
+        "value": "Unity",
+        "reason": "default"
+      },
+      {
+        "field": "art_style",
+        "value": "stylized",
+        "reason": "default"
+      },
+      {
+        "field": "style_profile",
+        "value": "default_3tone",
+        "reason": "default"
+      },
+      {
+        "field": "references",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "seed",
+        "value": 1,
+        "reason": "default"
+      },
+      {
+        "field": "model",
+        "value": {
+          "polygon_budget": 1500,
+          "texture_resolution": 512,
+          "lod_count": 1
+        },
+        "reason": "default"
+      },
+      {
+        "field": "rig",
+        "value": {
+          "type": "none"
+        },
+        "reason": "default"
+      },
+      {
+        "field": "animations",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "export_formats",
+        "value": [
+          "FBX",
+          "GLB",
+          "PNG"
+        ],
+        "reason": "default"
+      },
+      {
+        "field": "source.method",
+        "value": "blueprint",
+        "reason": "default for prop/3D"
+      },
+      {
+        "field": "source.blueprint",
+        "value": "Templates/Props/Floating_Blue_Crystal.json",
+        "reason": "matched by asset name"
+      }
+    ],
+    "target_engine": "Unity",
+    "art_style": "stylized",
+    "style_profile": "default_3tone",
+    "references": [],
+    "seed": 1,
+    "model": {
+      "polygon_budget": 1500,
+      "texture_resolution": 512,
+      "lod_count": 1
+    },
+    "rig": {
+      "type": "none"
+    },
+    "animations": [],
+    "export_formats": [
+      "FBX",
+      "GLB",
+      "PNG"
+    ],
+    "source": {
+      "method": "blueprint",
+      "blueprint": "Templates/Props/Floating_Blue_Crystal.json"
+    }
+  },
+  "spec_hash": "51c07145ff8957b8",
+  "files": [
+    {
+      "path": "asset_spec.json",
+      "sha256": "1b236cea0ab4719320629972659beed2ff4296da52c06134ac14a319bccff22d",
+      "bytes": 2035
+    },
+    {
+      "path": "Metadata/import.json",
+      "sha256": "70e813f6c69f4bc06ae25fea07bc8608ec49817c56b7ffd966dbd7808939f82d",
+      "bytes": 644
+    },
+    {
+      "path": "Models/Floating_Blue_Crystal.fbx",
+      "sha256": "60baeaf33acd438457df8f34897882d5b324d8ae4a1f1a41fe5fd6b5b46a9eb4",
+      "bytes": 207356
+    },
+    {
+      "path": "Models/Floating_Blue_Crystal.glb",
+      "sha256": "58fa54254adbc602baa3b5f2cb53b9ed101fc44c3ea0a6cfd0875be4a2518668",
+      "bytes": 240848
+    },
+    {
+      "path": "Preview/model_sheet.png",
+      "sha256": "d3356dbf5c843d7a8d9e5c71390677df760a249583707416460416f737dd1140",
+      "bytes": 213705
+    },
+    {
+      "path": "Preview/views/back.png",
+      "sha256": "de28de36dd432c04d61233d651e73a693b75b09d939182f66535ed816e811572",
+      "bytes": 138593
+    },
+    {
+      "path": "Preview/views/front.png",
+      "sha256": "d2b477963cf420b44052e9f379daa394b0f0ee9508798908c7ff2b2faeb83e1f",
+      "bytes": 141959
+    },
+    {
+      "path": "Preview/views/side.png",
+      "sha256": "02fdaa5035ddf1468fe798895fad7f4315fa06ed780593b4372ea7ba708bbe3c",
+      "bytes": 141810
+    },
+    {
+      "path": "Preview/views/three_quarter.png",
+      "sha256": "d064409720826facda71b21461c09afa5d8a6f41cc688e74b85c0c4ed3d2590c",
+      "bytes": 154163
+    },
+    {
+      "path": "Preview/views/wireframe.png",
+      "sha256": "e3fa5273e38c9050d753e9f09c892510b1f18b7cbcc81c976284f597a14c1c61",
+      "bytes": 165956
+    },
+    {
+      "path": "QA/technical_report.json",
+      "sha256": "08527bc95e64ad112bd0d4f9f60dcc7b067f5e9a017004a212b3a96027db7f4b",
+      "bytes": 1641
+    },
+    {
+      "path": "README.md",
+      "sha256": "4c7e295e0fb02ddd1013bc025dc1a71ca11adb3a00414aebbb34d91664850b4f",
+      "bytes": 815
+    },
+    {
+      "path": "Source/blueprint.json",
+      "sha256": "c1967120eae605af20682def215cf1a0d5452adbc7bc32c4c30cf30eb2d49446",
+      "bytes": 7332
+    },
+    {
+      "path": "Textures/Floating_Blue_Crystal_basecolor.png",
+      "sha256": "9505c5b67a1232e0055901bc7dc26a6b9978149a61f6d29b1db58be81488fb98",
+      "bytes": 144694
+    },
+    {
+      "path": "Textures/Floating_Blue_Crystal_emission.png",
+      "sha256": "232710ea9fe9179177c54d979efa3c3a111a8b95fdec716e1d220546229f111a",
+      "bytes": 18595
+    },
+    {
+      "path": "Textures/Floating_Blue_Crystal_metallic_smoothness.png",
+      "sha256": "ff9a5ff0f9f8bb8c8efd107cdb0785c1a12ce0ababfe6a598d98db5dc218edcc",
+      "bytes": 20108
+    },
+    {
+      "path": "Textures/Floating_Blue_Crystal_orm.png",
+      "sha256": "b23f786bf38fbb08422c35edfc5f9e953daa40914861a595d4c4636a8fe7171c",
+      "bytes": 30752
+    },
+    {
+      "path": "QA/visual_report.md",
+      "sha256": "1b6339d331b5ea5ddb5dcfc4a9d118c3c057b51e8f889237223596dd36d17c2c",
+      "bytes": 1302
+    },
+    {
+      "path": "QA/visual_verdict.json",
+      "sha256": "a71f59fbb3fc8e3d3521333e4414b370da00980d1cd0dde951646cc5840e3832",
+      "bytes": 1305
+    }
+  ],
+  "qa": {
+    "technical": "PASS",
+    "visual": "WARNING",
+    "visual_by": "visual-qa agent",
+    "warnings": []
+  },
+  "state": "Completed",
+  "cost": {
+    "api_usd": 0.0,
+    "agent_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "license": "Generated by this studio from its own templates; no third-party assets",
+  "seconds": 494.5
+}

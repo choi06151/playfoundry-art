@@ -1,0 +1,19 @@
+{
+  "clip": "Dash",
+  "frames": 22,
+  "seconds": 0.733,
+  "loop": false,
+  "speed": 0.0,
+  "root_motion": true,
+  "ground_lift": 0.0,
+  "events": [
+    {
+      "t": 0.15,
+      "name": "dash_start"
+    },
+    {
+      "t": 0.8,
+      "name": "dash_end"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "verdict": "PASS",
+  "summary": "All three previous Walk complaints are solved. Knight, flame crest, scarf and longsword are recognisable and he keeps one identity across Idle, Walk and Attack. Judged from sheets; GIF playback timing was not judged.",
+  "scores": {
+    "silhouette": 4,
+    "style_match": 4,
+    "readability": 4,
+    "animation": 4
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "owner": "pixel-artist",
+      "message": "Walk frames 3 and 7: the legs merge into one narrow column in the passing poses.",
+      "image": "Preview/sprites/1Direction/sprite_sheet.png"
+    },
+    {
+      "severity": "info",
+      "owner": "pixel-artist",
+      "message": "Attack frame 6: the leftover slash trail reads more like a separate flame than a fading arc.",
+      "image": "Preview/sprites/1Direction/sprite_sheet.png"
+    }
+  ]
+}

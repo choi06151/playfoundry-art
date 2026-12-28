@@ -1,0 +1,15 @@
+{
+  "clip": "Attack",
+  "frames": 42,
+  "seconds": 1.4,
+  "loop": false,
+  "speed": 0.0,
+  "root_motion": false,
+  "ground_lift": 0.0,
+  "events": [
+    {
+      "t": 0.6,
+      "name": "bite"
+    }
+  ]
+}

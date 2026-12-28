@@ -1,0 +1,8 @@
+{
+  "type": "simple", "height": 1.0, "unity_humanoid": false,
+  "bones": [
+    {"name": "Root", "parent": null, "head": [0, 0, 0], "tail": [0, 0.2, 0], "deform": false},
+    {"name": "Body", "parent": "Root", "head": [0, 0, 0], "tail": [0, 0, 1.0]}
+  ],
+  "limbs": [], "body": "Body", "joint_limits": {}
+}

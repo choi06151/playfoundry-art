@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/pixel_blueprint",
+  "title": "Pixel blueprint (2D cut-out rig for artstudio/pixel/direct.py)",
+  "description": "X right, Y up, pixels, (0,0) is the pivot pixel. Angles are degrees counter-clockwise. A bone's own axis is +X at angle 0. Tone 0 is the darkest.",
+  "type": "object",
+  "required": ["schema", "name", "size", "pivot", "materials", "bones", "parts", "clips"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "artstudio/pixel_blueprint@1"},
+    "name": {"type": "string", "pattern": "^[A-Za-z0-9]+(_[A-Za-z0-9]+)*$"},
+    "description": {"type": "string"},
+    "size": {"$ref": "#/$defs/size"},
+    "pivot": {"description": "Pixel column from the left, row from the bottom. Soles stand on this row.", "type": "array", "items": {"type": "integer", "minimum": 0}, "minItems": 2, "maxItems": 2},
+    "directions": {"description": "Drawn facing E. Add W for a mirrored copy.", "enum": [["E"], ["E", "W"]]},
+    "materials": {
+      "type": "object", "minProperties": 1,
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "oneOf": [{"required": ["color"]}, {"required": ["ramp"]}],
+        "properties": {
+          "color": {"$ref": "#/$defs/hex"},
+          "tones": {"type": "integer", "minimum": 1, "maximum": 6},
+          "ramp": {"description": "Dark to light. Ramps may share colours to save palette slots.", "type": "array", "items": {"$ref": "#/$defs/hex"}, "minItems": 1, "maxItems": 6}
+        }
+      }
+    },
+    "key": {
+      "description": "Stamp letters: [material, tone] or \"outline\". A dot is always empty.",
+      "type": "object", "propertyNames": {"pattern": "^[^.]$"},
+      "additionalProperties": {"oneOf": [{"const": "outline"}, {"type": "array", "prefixItems": [{"type": "string"}, {"type": "integer", "minimum": 0}], "items": false, "minItems": 2}]}
+    },
+    "stamps": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object", "required": ["rows", "anchor"], "additionalProperties": false,
+        "properties": {
+          "rows": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+          "anchor": {"description": "[column, row from the top] placed on the bone", "type": "array", "items": {"type": "integer"}, "minItems": 2, "maxItems": 2}
+        }
+      }
+    },
+    "bones": {
+      "type": "object", "minProperties": 1,
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "properties": {
+          "parent": {"type": ["string", "null"]},
+          "at": {"description": "Position in the parent's frame", "$ref": "#/$defs/point"},
+          "angle": {"type": "number"},
+          "inherit_angle": {"description": "false: the angle is a world angle", "type": "boolean"}
+        }
+      }
+    },
+    "ik": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["chain", "target", "length"], "additionalProperties": false,
+        "properties": {
+          "chain": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2},
+          "target": {"type": "string"},
+          "length": {"description": "Length of the second bone", "type": "number", "exclusiveMinimum": 0},
+          "bend": {"enum": [1, -1]}
+        }
+      }
+    },
+    "parts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/part"}},
+    "clips": {
+      "type": "object", "minProperties": 1, "propertyNames": {"pattern": "^[A-Za-z0-9]+$"},
+      "additionalProperties": {
+        "type": "object", "required": ["frames", "fps", "loop"], "additionalProperties": false,
+        "properties": {
+          "frames": {"type": "integer", "minimum": 1, "maximum": 64},
+          "fps": {"type": "number", "exclusiveMinimum": 0, "maximum": 60},
+          "loop": {"type": "boolean"},
+          "duration_ms": {"description": "Optional hold per frame", "type": "array", "items": {"type": "integer", "minimum": 10}},
+          "keys": {
+            "description": "\"bone.x|y|angle\": [[frame, value], ...] added to the rest pose, monotone-cubic",
+            "type": "object", "propertyNames": {"pattern": "^.+\\.(x|y|angle)$"},
+            "additionalProperties": {"type": "array", "minItems": 1, "items": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2}}
+          },
+          "swaps": {
+            "description": "part id: [[frame, stamp or null], ...], held until the next entry",
+            "type": "object",
+            "additionalProperties": {"type": "array", "minItems": 1, "items": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 0}, {"type": ["string", "null"]}], "items": false, "minItems": 2}}
+          },
+          "events": {"type": "array", "items": {"type": "object", "required": ["frame", "name"], "additionalProperties": false, "properties": {"frame": {"type": "integer", "minimum": 0}, "name": {"type": "string"}}}},
+          "fx": {
+            "description": "Smear arcs, drawn without an outline, behind the body unless front is true",
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["frame", "at", "r", "from", "to", "material", "tones"], "additionalProperties": false,
+              "properties": {
+                "frame": {"type": "integer", "minimum": 0}, "bone": {"type": "string"}, "at": {"$ref": "#/$defs/point"},
+                "r": {"$ref": "#/$defs/point"}, "from": {"type": "number"}, "to": {"type": "number"},
+                "material": {"type": "string"}, "tones": {"description": "Rim to tail", "$ref": "#/$defs/tones"},
+                "taper": {"type": "number", "exclusiveMinimum": 0}, "gaps": {"type": "integer", "minimum": 0}, "front": {"type": "boolean"}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "hex": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
+    "point": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+    "size": {"type": "array", "items": {"type": "integer", "minimum": 8, "maximum": 512}, "minItems": 2, "maxItems": 2},
+    "tones": {"type": "array", "items": {"type": "integer", "minimum": 0}, "minItems": 1},
+    "part": {
+      "type": "object", "required": ["shape"], "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string"},
+        "shape": {"enum": ["stamp", "capsule", "ellipse", "polygon", "strip", "ribbon"]},
+        "bone": {"type": "string"}, "to": {"type": "string"}, "bones": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+        "z": {"type": "number"}, "material": {"type": "string"},
+        "stamp": {"type": "string"}, "lean": {"type": "boolean"}, "at": {"$ref": "#/$defs/point"}, "shift": {"$ref": "#/$defs/point"},
+        "r": {"description": "capsule: start and end radius; ellipse: x and y radius", "$ref": "#/$defs/point"},
+        "points": {"type": "array", "items": {"$ref": "#/$defs/point"}, "minItems": 3},
+        "span": {"$ref": "#/$defs/point"}, "half": {"type": "number", "minimum": 0}, "tip": {"type": "number", "minimum": 0}, "clean": {"type": "boolean"},
+        "widths": {"type": "array", "items": {"type": "number", "minimum": 0}}, "folds": {"$ref": "#/$defs/tones"}, "hem": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1}, "minItems": 1},
+        "tones": {"description": "Tones to use, dark to light", "$ref": "#/$defs/tones"},
+        "shade": {"description": "Tone offset, -1 for limbs on the far side", "type": "integer"},
+        "bias": {"description": "Light offset, -1..1", "type": "number"},
+        "group": {"description": "Parts of one group draw no contour on each other", "type": "string"},
+        "contour": {"description": "Line drawn on what this part covers", "enum": ["dark", "soft", "line", "none"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"shape": {"const": "stamp"}}}, "then": {"required": ["bone", "stamp"]}},
+        {"if": {"properties": {"shape": {"const": "capsule"}}}, "then": {"required": ["bone", "r", "material"]}},
+        {"if": {"properties": {"shape": {"const": "ellipse"}}}, "then": {"required": ["bone", "r", "material"]}},
+        {"if": {"properties": {"shape": {"const": "polygon"}}}, "then": {"required": ["bone", "points", "material"]}},
+        {"if": {"properties": {"shape": {"const": "strip"}}}, "then": {"required": ["bone", "span", "half", "material"]}},
+        {"if": {"properties": {"shape": {"const": "ribbon"}}}, "then": {"required": ["bones", "widths", "folds", "material"]}}
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema": "artstudio/asset_record@1",
+  "asset_id": "1d87cd72-fa45-4ac5-88f5-0616f07e7d7c",
+  "asset_name": "Stylized_Sword",
+  "version": 5,
+  "job_id": "20261224-145817-Stylized_Sword-8c6e",
+  "created": "2026-12-24T05:59:55+00:00",
+  "studio": {
+    "name": "AI Game Art Studio",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "blender": "Blender 5.2"
+  },
+  "spec": {
+    "asset_name": "Stylized_Sword",
+    "asset_type": "weapon",
+    "pipeline": "3D",
+    "art_style": "stylized fantasy",
+    "description": "A stylized longsword with a gem in the guard and a leather grip",
+    "model": {
+      "polygon_budget": 1500,
+      "texture_resolution": 512,
+      "lod_count": 1
+    },
+    "export_formats": [
+      "FBX",
+      "GLB"
+    ],
+    "decisions": [
+      {
+        "field": "target_engine",
+        "value": "Unity",
+        "reason": "default"
+      },
+      {
+        "field": "target_platform",
+        "value": "PC",
+        "reason": "default"
+      },
+      {
+        "field": "style_profile",
+        "value": "default_3tone",
+        "reason": "default"
+      },
+      {
+        "field": "references",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "seed",
+        "value": 1,
+        "reason": "default"
+      },
+      {
+        "field": "rig",
+        "value": {
+          "type": "none"
+        },
+        "reason": "default"
+      },
+      {
+        "field": "animations",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "source.method",
+        "value": "blueprint",
+        "reason": "default for weapon/3D"
+      },
+      {
+        "field": "source.blueprint",
+        "value": "Templates/Weapons/Stylized_Sword.json",
+        "reason": "matched by asset name"
+      }
+    ],
+    "target_engine": "Unity",
+    "target_platform": "PC",
+    "style_profile": "default_3tone",
+    "references": [],
+    "seed": 1,
+    "rig": {
+      "type": "none"
+    },
+    "animations": [],
+    "source": {
+      "method": "blueprint",
+      "blueprint": "Templates/Weapons/Stylized_Sword.json"
+    }
+  },
+  "spec_hash": "b89b6cc0da2a4289",
+  "files": [
+    {
+      "path": "asset_spec.json",
+      "sha256": "7f7cc97d0bf11e797d3d90c8f6a69a296f4ae682fac6f9dabe3233cc4d6644d2",
+      "bytes": 1561
+    },
+    {
+      "path": "Metadata/import.json",
+      "sha256": "cf7175875779675104f30c6382c8d4510f5ec26e283fd3902ae1bdc889112ab5",
+      "bytes": 595
+    },
+    {
+      "path": "Models/Stylized_Sword.fbx",
+      "sha256": "e9d573ac489095049cfe51b00893d3b2628938b001307baaa8ef2bf136b4d3aa",
+      "bytes": 247468
+    },
+    {
+      "path": "Models/Stylized_Sword.glb",
+      "sha256": "af39740f4cc1a8c3a2beced4cca7ac57be521c884044f5a14f5a88ceb70f205d",
+      "bytes": 352028
+    },
+    {
+      "path": "Preview/model_sheet.png",
+      "sha256": "3ca932fa265b0c3cb224f05a5f7d8d47824f4b1688740c57828faaf0a33f6275",
+      "bytes": 70736
+    },
+    {
+      "path": "Preview/views/back.png",
+      "sha256": "71e7e483ec5de876ee1d42c7e8b2a657f98054d64c4ca6450292d6be91daf6d6",
+      "bytes": 110195
+    },
+    {
+      "path": "Preview/views/front.png",
+      "sha256": "f1e7026cdbf7c62eb1e489c2f1e9a9e5561035cf8d4cd5611da3af6974b5a45e",
+      "bytes": 109979
+    },
+    {
+      "path": "Preview/views/side.png",
+      "sha256": "f45ab6da993b6be354f39ae1521af6b0e667a9365c8f3633c27a5c262cfc030a",
+      "bytes": 99148
+    },
+    {
+      "path": "Preview/views/three_quarter.png",
+      "sha256": "f92ea92d2a5f460b393c652e9be30ddc40e7cb4bb80a75dbddea3ed4ba45a955",
+      "bytes": 105682
+    },
+    {
+      "path": "Preview/views/wireframe.png",
+      "sha256": "bf7913ee5a1fe8f32197e3a48e7d90976766f4e2acf5d8794dc165a49be9064d",
+      "bytes": 113232
+    },
+    {
+      "path": "QA/technical_report.json",
+      "sha256": "bb7dd18ea0158ca91c16a6e6f576c654ed94d23b734b6b04b1913b095be5d08f",
+      "bytes": 1361
+    },
+    {
+      "path": "README.md",
+      "sha256": "b099f2d3d1d0d369437bcdb957ed3450bdca8b18a8bd0670fa82510d54d29a12",
+      "bytes": 653
+    },
+    {
+      "path": "Source/blueprint.json",
+      "sha256": "fd57b500196b653592f229be244a115e44b52ef599cd435ff26bbd403bc078fe",
+      "bytes": 6217
+    },
+    {
+      "path": "Textures/Stylized_Sword_basecolor.png",
+      "sha256": "6c4ccc8d6251d24cfe58a9d654962429a4529a9ae85af9fee16f91ba388210fe",
+      "bytes": 151497
+    },
+    {
+      "path": "Textures/Stylized_Sword_emission.png",
+      "sha256": "0d3fbcee1d1137ba0c69b051a10aba0a07dc91b78b22bd97761ef385c48c4bba",
+      "bytes": 9974
+    },
+    {
+      "path": "Textures/Stylized_Sword_metallic_smoothness.png",
+      "sha256": "e8e6c12fdceaa546896fac82f22dee66d4a680cdad931fcf941713cc798be1a1",
+      "bytes": 26985
+    },
+    {
+      "path": "Textures/Stylized_Sword_orm.png",
+      "sha256": "3569eb5c63833729c7e36e1740c06123ee14dd4e4780fc2d7e4572bee6e7f639",
+      "bytes": 32090
+    },
+    {
+      "path": "QA/visual_report.md",
+      "sha256": "b26586b08ec380ef7c372deb02c7aa43b985dca1b40e49856437c24322dc3fdd",
+      "bytes": 880
+    },
+    {
+      "path": "QA/visual_verdict.json",
+      "sha256": "ebaf578e38e309f971178fdae88137c02604a166fbaf4ccb324970ca02e3c056",
+      "bytes": 804
+    }
+  ],
+  "qa": {
+    "technical": "PASS",
+    "visual": "PASS",
+    "visual_by": "visual-qa agent",
+    "warnings": []
+  },
+  "state": "Completed",
+  "cost": {
+    "api_usd": 0.0,
+    "agent_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "license": "Generated by this studio from its own templates; no third-party assets",
+  "seconds": 98.2
+}

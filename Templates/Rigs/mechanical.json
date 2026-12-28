@@ -1,0 +1,10 @@
+{
+  "type": "mechanical", "height": 1.0, "unity_humanoid": false, "rigid": true,
+  "bones": [
+    {"name": "Root", "parent": null, "head": [0, 0, 0], "tail": [0, 0.2, 0], "deform": false},
+    {"name": "Base", "parent": "Root", "head": [0, 0, 0], "tail": [0, 0, 0.3]},
+    {"name": "Turret", "parent": "Base", "head": [0, 0, 0.3], "tail": [0, 0, 0.6]},
+    {"name": "Barrel", "parent": "Turret", "head": [0, 0, 0.6], "tail": [0, -0.4, 0.6]}
+  ],
+  "limbs": [], "body": "Base", "joint_limits": {}
+}

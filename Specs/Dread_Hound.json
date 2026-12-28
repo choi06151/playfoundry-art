@@ -1,0 +1,11 @@
+{
+  "asset_name": "Dread_Hound", "asset_type": "creature", "pipeline": "3D+2D", "target_engine": "Unity",
+  "art_style": "stylized dark fantasy", "style_profile": "dark_fantasy",
+  "description": "A horned, bone-ribbed hell hound with glowing eyes",
+  "model": {"polygon_budget": 8000, "texture_resolution": 1024, "lod_count": 2},
+  "rig": {"type": "quadruped", "ik_enabled": true},
+  "animations": ["Idle", "Walk", "Run", "Attack", "Hit", "Death"],
+  "animation": {"fps": 30},
+  "pixel_art": {"resolution": [64, 64], "directions": [4, 8], "view": "quarter", "palette_limit": 12, "outline_width": 1, "frames_per_clip": 8},
+  "export_formats": ["FBX", "GLB", "PNG"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "dark_fantasy",
+  "description": "Cold shadows, strong light-dark split, near-black outline",
+  "tones": 3, "contrast": 0.13, "hue_shift": 0.013, "light_range": [0.34, 0.86],
+  "outline_width": 1, "outline_color": "#0c0a14", "palette_limit": 12,
+  "coverage": 0.45, "thin_coverage": 0.22, "depth_line": 0.08, "supersample": 6,
+  "texture": {"ao": 0.55, "gradient": true}
+}

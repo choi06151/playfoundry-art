@@ -1,0 +1,249 @@
+{
+  "verdict": "PASS",
+  "issues": [],
+  "metrics": {
+    "validate": {
+      "triangles": 3578,
+      "vertices": 1841,
+      "objects": 1,
+      "mesh": {
+        "loose": 0,
+        "degenerate": 0,
+        "nonmanifold": 0,
+        "open": 0,
+        "flipped_edges": 0,
+        "duplicate_faces": 0,
+        "inverted_islands": 0
+      },
+      "uv": {
+        "coverage": 0.45,
+        "overlap": 7e-05
+      },
+      "textures": {
+        "Grim_Reaper_basecolor": [
+          1024,
+          1024
+        ],
+        "Grim_Reaper_orm": [
+          1024,
+          1024
+        ]
+      },
+      "lods": [
+        3578,
+        1788,
+        892
+      ],
+      "rig": {
+        "deform_bones": 33,
+        "roots": [
+          "Root"
+        ],
+        "max_influences": 4
+      },
+      "clips": {
+        "Idle": {
+          "frames": 60,
+          "seconds": 2.0,
+          "lowest_z": 0.0,
+          "stretch_p99": 1.21,
+          "max_step_deg": 2.0,
+          "loop_gap": 0.0
+        },
+        "Walk": {
+          "frames": 32,
+          "seconds": 1.067,
+          "lowest_z": 0.0,
+          "stretch_p99": 1.36,
+          "max_step_deg": 11.6,
+          "loop_gap": 0.0,
+          "foot_slide_mps": 0.0
+        },
+        "Run": {
+          "frames": 20,
+          "seconds": 0.667,
+          "lowest_z": 0.0,
+          "stretch_p99": 1.58,
+          "max_step_deg": 38.8,
+          "loop_gap": 0.0,
+          "foot_slide_mps": 0.34
+        },
+        "Attack": {
+          "frames": 36,
+          "seconds": 1.2,
+          "lowest_z": -0.0021,
+          "stretch_p99": 2.03,
+          "max_step_deg": 58.1
+        },
+        "Dash": {
+          "frames": 22,
+          "seconds": 0.733,
+          "lowest_z": -0.0072,
+          "stretch_p99": 1.53,
+          "max_step_deg": 36.7
+        },
+        "Death": {
+          "frames": 54,
+          "seconds": 1.8,
+          "lowest_z": -0.016,
+          "stretch_p99": 2.07,
+          "max_step_deg": 58.1
+        }
+      }
+    },
+    "validate_sprites": {
+      "4Direction": {
+        "frames": 192,
+        "colors": 12,
+        "outline": {
+          "color": "#0c0a14",
+          "coverage": 1.0
+        },
+        "clips": {
+          "Idle": {
+            "foot_row_range": 1,
+            "loop_close_ratio": 1.02,
+            "largest_step_px": 241,
+            "height_px": {
+              "S": 32,
+              "W": 39,
+              "N": 41,
+              "E": 33
+            }
+          },
+          "Walk": {
+            "foot_row_range": 3,
+            "loop_close_ratio": 1.1,
+            "largest_step_px": 219
+          },
+          "Run": {
+            "foot_row_range": 4,
+            "loop_close_ratio": 0.6,
+            "largest_step_px": 324
+          },
+          "Attack": {
+            "foot_row_range": 3,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 568
+          },
+          "Dash": {
+            "foot_row_range": 3,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 490
+          },
+          "Death": {
+            "foot_row_range": 12,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 601
+          }
+        }
+      },
+      "8Direction": {
+        "frames": 384,
+        "colors": 12,
+        "outline": {
+          "color": "#0c0a14",
+          "coverage": 1.0
+        },
+        "clips": {
+          "Idle": {
+            "foot_row_range": 2,
+            "loop_close_ratio": 1.02,
+            "largest_step_px": 254,
+            "height_px": {
+              "S": 32,
+              "SW": 35,
+              "W": 39,
+              "NW": 43,
+              "N": 41,
+              "NE": 36,
+              "E": 33,
+              "SE": 33
+            }
+          },
+          "Walk": {
+            "foot_row_range": 3,
+            "loop_close_ratio": 1.1,
+            "largest_step_px": 228
+          },
+          "Run": {
+            "foot_row_range": 4,
+            "loop_close_ratio": 0.72,
+            "largest_step_px": 336
+          },
+          "Attack": {
+            "foot_row_range": 4,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 607
+          },
+          "Dash": {
+            "foot_row_range": 5,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 523
+          },
+          "Death": {
+            "foot_row_range": 13,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 626
+          }
+        }
+      }
+    }
+  },
+  "repairs": [
+    {
+      "code": "ANIM_GROUND_PENETRATION",
+      "agent": "rigging-animator",
+      "stage": "animate",
+      "action": "lift 'Death' to the floor",
+      "round": 1,
+      "time": "2026-12-28T00:48:01+00:00"
+    }
+  ],
+  "export_roundtrip": [
+    {
+      "file": "Grim_Reaper.fbx",
+      "bytes": 2732636,
+      "objects": 3,
+      "triangles": 6258,
+      "bones": 34,
+      "actions": [
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Attack",
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Dash",
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Death",
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Idle",
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Run",
+        "Grim_Reaper_Rig|Grim_Reaper_Rig|Walk"
+      ],
+      "size": [
+        1.632,
+        1.748,
+        1.905
+      ],
+      "problems": []
+    },
+    {
+      "file": "Grim_Reaper.glb",
+      "bytes": 2082356,
+      "objects": 3,
+      "triangles": 6258,
+      "bones": 34,
+      "actions": [
+        "Attack",
+        "Dash",
+        "Death",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "size": [
+        1.632,
+        1.748,
+        1.905
+      ],
+      "problems": []
+    }
+  ],
+  "job_id": "20261228-094519-Grim_Reaper-2fab",
+  "created": "2026-12-28T00:51:12+00:00"
+}

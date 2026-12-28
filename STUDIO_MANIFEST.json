@@ -1,0 +1,313 @@
+{
+  "schema": "artstudio/manifest@1",
+  "id": "ai-game-art-studio",
+  "name": "AI Game Art Studio",
+  "version": "0.1.0",
+  "api_version": "1",
+  "description": "Turns natural-language or JSON asset requests into QA-checked, game-ready 3D models, rigs, animations, pixel sprites and voxel sets.",
+  "standalone": true,
+  "interfaces": {
+    "cli": {
+      "command": "uv run artstudio",
+      "json_flag": "--json",
+      "exit_codes": {
+        "0": "ok",
+        "1": "failed",
+        "2": "bad input",
+        "3": "package made, visual QA open",
+        "4": "technical QA failed, no package"
+      },
+      "commands": [
+        "doctor",
+        "plan",
+        "generate",
+        "request",
+        "jobs",
+        "status",
+        "cancel",
+        "resume",
+        "retry",
+        "review",
+        "repair",
+        "assets",
+        "rig",
+        "animate",
+        "pixelize",
+        "validate",
+        "export",
+        "clean",
+        "manifest",
+        "schemas",
+        "mcp"
+      ]
+    },
+    "python": {
+      "module": "artstudio.api"
+    },
+    "mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "artstudio",
+        "mcp"
+      ],
+      "transport": "stdio",
+      "tools": [
+        "doctor",
+        "manifest",
+        "schemas",
+        "plan_asset",
+        "generate_asset",
+        "job_status",
+        "list_jobs",
+        "cancel_job",
+        "resume_job",
+        "retry_job",
+        "review_asset",
+        "list_assets",
+        "validate_asset",
+        "rig_model",
+        "animate_model",
+        "pixelize_model",
+        "export_model",
+        "verify_in_engine"
+      ]
+    }
+  },
+  "schemas": {
+    "asset_record": "Schemas/asset_record.schema.json",
+    "asset_spec": "Schemas/asset_spec.schema.json",
+    "import_manifest": "Schemas/import_manifest.schema.json",
+    "pixel_blueprint": "Schemas/pixel_blueprint.schema.json",
+    "qa_report": "Schemas/qa_report.schema.json",
+    "sprites": "Schemas/sprites.schema.json",
+    "visual_verdict": "Schemas/visual_verdict.schema.json",
+    "voxel_blueprint": "Schemas/voxel_blueprint.schema.json"
+  },
+  "jobs": {
+    "id_format": "YYYYMMDD-HHMMSS-<Asset_Name>-<hex>",
+    "states": [
+      "Pending",
+      "Planning",
+      "Generating",
+      "Validating",
+      "Repairing",
+      "Completed",
+      "Failed",
+      "Needs Review",
+      "Cancelled"
+    ],
+    "operations": [
+      "status",
+      "cancel",
+      "resume",
+      "retry"
+    ],
+    "state_file": "Workspace/Jobs/<job_id>/job.json",
+    "event_log": "Workspace/Jobs/<job_id>/events.jsonl"
+  },
+  "outputs": {
+    "packages": "Output/Assets3D|Assets2D/<Asset_Name>",
+    "previous_versions": "Output/Versions/<Asset_Name>/vN",
+    "record": "Metadata/asset_record.json",
+    "engine_manifest": "Metadata/import.json"
+  },
+  "extension_points": {
+    "event_hook": {
+      "setting": "Config/studio.toml [integration] event_hook",
+      "signature": "module:function(event: dict) -> None",
+      "purpose": "Attach a shared Studio Core, dashboard or message bus. Off by default; errors are logged and never stop a job."
+    },
+    "environment": [
+      "ARTSTUDIO_ROOT",
+      "ARTSTUDIO_OUTPUT",
+      "ARTSTUDIO_WORKSPACE",
+      "ARTSTUDIO_BLENDER",
+      "ARTSTUDIO_UNITY",
+      "ARTSTUDIO_UNREAL",
+      "ARTSTUDIO_ASEPRITE",
+      "ARTSTUDIO_CLAUDE"
+    ],
+    "tool_adapters": "artstudio/adapters/<tool>.py"
+  },
+  "dependencies": {
+    "required": [
+      {
+        "name": "Python",
+        "version": ">=3.11"
+      },
+      {
+        "name": "uv",
+        "version": "any"
+      },
+      {
+        "name": "Blender",
+        "version": ">=5.0",
+        "for": "3D and 3D-to-pixel work"
+      }
+    ],
+    "optional": [
+      {
+        "name": "Aseprite",
+        "for": "editable .aseprite files"
+      },
+      {
+        "name": "Unity",
+        "version": "6000.x",
+        "for": "engine verification"
+      },
+      {
+        "name": "Unreal Engine",
+        "version": "5.x",
+        "for": "engine verification"
+      },
+      {
+        "name": "Claude CLI",
+        "for": "headless sub-agents (request, review --auto, repair)"
+      },
+      {
+        "name": "ComfyUI",
+        "for": "reference images"
+      },
+      {
+        "name": "Meshy or Tripo API key",
+        "for": "AI 3D models; paid"
+      }
+    ],
+    "other_studios": []
+  },
+  "capabilities": [
+    {
+      "id": "asset3d.generate",
+      "description": "Modelled, textured, rigged, animated asset with LODs, FBX and GLB",
+      "input": "asset_spec",
+      "output": "asset_record",
+      "status": "verified",
+      "requires": [
+        "Blender"
+      ],
+      "call": "generate"
+    },
+    {
+      "id": "asset3d.import",
+      "description": "Clean, rig, animate, pixelize or export a model made in another tool",
+      "input": "path",
+      "output": "path",
+      "status": "verified",
+      "requires": [
+        "Blender"
+      ],
+      "call": "rig, animate, pixelize, export"
+    },
+    {
+      "id": "sprite.from3d",
+      "description": "Multi-directional pixel sprites from a 3D asset",
+      "input": "asset_spec",
+      "output": "sprites",
+      "status": "verified",
+      "requires": [
+        "Blender"
+      ],
+      "call": "generate"
+    },
+    {
+      "id": "sprite.direct",
+      "description": "Pixel character drawn from a pixel blueprint",
+      "input": "asset_spec",
+      "output": "sprites",
+      "status": "verified",
+      "requires": [],
+      "call": "generate"
+    },
+    {
+      "id": "voxel.environment",
+      "description": "Modular voxel environment set",
+      "input": "asset_spec",
+      "output": "asset_record",
+      "status": "verified",
+      "requires": [
+        "Blender"
+      ],
+      "call": "generate"
+    },
+    {
+      "id": "qa.technical",
+      "description": "Mesh, UV, texture, rig, animation, sprite and package checks",
+      "input": "path",
+      "output": "qa_report",
+      "status": "verified",
+      "requires": [
+        "Blender"
+      ],
+      "call": "validate"
+    },
+    {
+      "id": "qa.visual",
+      "description": "Verdict of the visual-qa agent or a person",
+      "input": "job_id",
+      "output": "visual_verdict",
+      "status": "verified",
+      "requires": [
+        "Claude CLI (automatic mode only)"
+      ],
+      "call": "review"
+    },
+    {
+      "id": "request.natural_language",
+      "description": "Plain-language request through the orchestrator",
+      "input": "text",
+      "output": "job summary",
+      "status": "verified",
+      "requires": [
+        "Claude CLI"
+      ],
+      "call": "request"
+    },
+    {
+      "id": "engine.unity",
+      "description": "Import and verify a package in a throwaway Unity project",
+      "input": "package path",
+      "output": "engine report",
+      "status": "verified",
+      "requires": [
+        "Unity"
+      ],
+      "call": "export"
+    },
+    {
+      "id": "engine.unreal",
+      "description": "Import and verify a package in a throwaway Unreal project",
+      "input": "package path",
+      "output": "engine report",
+      "status": "partial",
+      "requires": [
+        "Unreal Engine"
+      ],
+      "call": "export"
+    },
+    {
+      "id": "asset3d.ai",
+      "description": "Text or image to 3D through Meshy or Tripo",
+      "input": "asset_spec",
+      "output": "asset_record",
+      "status": "untested",
+      "requires": [
+        "paid API key",
+        "--allow-paid",
+        "limits.max_api_cost_usd"
+      ],
+      "call": "generate"
+    },
+    {
+      "id": "reference.comfyui",
+      "description": "Reference images from a local ComfyUI",
+      "input": "prompt",
+      "output": "PNG",
+      "status": "untested",
+      "requires": [
+        "ComfyUI"
+      ],
+      "call": null
+    }
+  ]
+}

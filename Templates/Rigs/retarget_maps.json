@@ -1,0 +1,39 @@
+{
+  "note": "Target bone -> source candidates, best first. {s} is the side token. Names are compared without case, dots, spaces, '_' and '-'. 'prefix' is a regex removed from source names; bones without it are ignored when any bone has it.",
+  "maps": {
+    "artstudio": {"identity": true},
+    "mixamo": {
+      "prefix": "^mixamorig\\d*[:_]?", "sides": ["Left", "Right"],
+      "bones": {
+        "Hips": ["Hips"], "Spine": ["Spine"], "Chest": ["Spine2", "Spine1", "Chest"], "Neck": ["Neck"], "Head": ["Head"],
+        "Shoulder": ["{s}Shoulder"], "UpperArm": ["{s}Arm"], "LowerArm": ["{s}ForeArm"], "Hand": ["{s}Hand"],
+        "UpperLeg": ["{s}UpLeg"], "LowerLeg": ["{s}Leg"], "Foot": ["{s}Foot"], "Toes": ["{s}ToeBase"]
+      }
+    },
+    "rigify": {
+      "prefix": "^(ORG|DEF)-", "sides": [".L", ".R"],
+      "bones": {
+        "Hips": ["spine", "hips"], "Spine": ["spine.001"], "Chest": ["spine.003", "spine.002", "chest"], "Neck": ["spine.004", "neck"], "Head": ["spine.006", "spine.005", "head"],
+        "Shoulder": ["shoulder{s}"], "UpperArm": ["upper_arm{s}"], "LowerArm": ["forearm{s}", "lower_arm{s}"], "Hand": ["hand{s}"],
+        "UpperLeg": ["thigh{s}", "upper_leg{s}"], "LowerLeg": ["shin{s}", "lower_leg{s}"], "Foot": ["foot{s}"], "Toes": ["toe{s}", "toes{s}"]
+      }
+    },
+    "unreal": {
+      "sides": ["_l", "_r"],
+      "bones": {
+        "Root": ["root"], "Hips": ["pelvis"], "Spine": ["spine_01"], "Chest": ["spine_05", "spine_04", "spine_03", "spine_02"], "Neck": ["neck_01"], "Head": ["head"],
+        "Shoulder": ["clavicle{s}"], "UpperArm": ["upperarm{s}"], "LowerArm": ["lowerarm{s}"], "Hand": ["hand{s}"],
+        "UpperLeg": ["thigh{s}"], "LowerLeg": ["calf{s}"], "Foot": ["foot{s}"], "Toes": ["ball{s}"]
+      }
+    },
+    "quaternius": {
+      "sides": [".L", ".R"],
+      "bones": {
+        "Hips": ["Hips", "Body", "Pelvis"], "Spine": ["Abdomen", "Spine"], "Chest": ["Torso", "Chest", "Spine2", "Spine1"], "Neck": ["Neck"], "Head": ["Head"],
+        "Shoulder": ["Shoulder{s}"], "UpperArm": ["UpperArm{s}", "Arm{s}"], "LowerArm": ["LowerArm{s}", "ForeArm{s}"], "Hand": ["Palm{s}", "Hand{s}", "Wrist{s}", "Fist{s}"],
+        "UpperLeg": ["UpperLeg{s}", "UpLeg{s}"], "LowerLeg": ["LowerLeg{s}", "Leg{s}"], "Foot": ["Foot{s}"], "Toes": ["Toes{s}", "Toe{s}"]
+      }
+    }
+  },
+  "loop_words": ["idle", "walk", "run", "jog", "sprint", "loop", "cycle", "strafe", "fly", "hover"]
+}

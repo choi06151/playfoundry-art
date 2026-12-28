@@ -1,0 +1,27 @@
+{
+ "frames": 16,
+ "loop": true,
+ "gait": {
+  "stride": 1.02,
+  "duty": 0.32,
+  "lift": 0.3,
+  "phase": {"HL_foot": 0, "HR_foot": 0.9, "FL_foot": 0.55, "FR_foot": 0.43},
+  "toe_off": 34,
+  "toe_up": 0,
+  "offset_y": {"HL_foot": -0.1, "HR_foot": -0.1, "FL_foot": -0.02, "FR_foot": -0.02},
+  "waves": {
+   "hips": {"base": [0, 0, -0.13], "a1": [0, 0, 0.06], "p1": -0.62},
+   "rot.Hips": {"base": [1, 0, 0], "a1": [8, 0, 0], "p1": -0.38},
+   "rot.Spine": {"base": [1, 0, 0], "a1": [8, 0, 0], "p1": -0.62},
+   "rot.Chest": {"a1": [5, 0, 0], "p1": -0.6},
+   "rot.LeftFrontShoulder": {"a1": [12, 0, 0], "p1": -0.5},
+   "rot.RightFrontShoulder": {"a1": [12, 0, 0], "p1": -0.62},
+   "rot.Neck": {"base": [7, 0, 0], "a1": [-10, 0, 0], "p1": -0.52},
+   "rot.Head": {"base": [-2, 0, 0], "a1": [-6, 0, 0], "p1": -0.48},
+   "rot.Jaw": {"base": [20, 0, 0], "a1": [6, 0, 0], "p1": -0.3},
+   "rot.Tail1": {"base": [4, 0, 0], "a1": [-10, 0, 0], "p1": -0.45},
+   "rot.Tail2": {"base": [-2, 0, 0], "a1": [-10, 0, 0], "p1": -0.6},
+   "rot.Tail3": {"base": [6, 0, 0], "a1": [-10, 0, 0], "p1": -0.75}
+  }
+ }
+}

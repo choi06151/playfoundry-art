@@ -1,0 +1,8 @@
+{
+  "asset_name": "Voxel_Forest",
+  "asset_type": "environment",
+  "pipeline": "3D",
+  "art_style": "Voxel",
+  "description": "Modular voxel forest: six tree species, rocks, grass, flowers, terrain tiles, fences, a bridge and stairs with variants",
+  "seed": 7
+}

@@ -1,0 +1,40 @@
+{
+  "verdict": "PASS",
+  "issues": [],
+  "metrics": {
+    "validate_sprites": {
+      "1Direction": {
+        "frames": 24,
+        "colors": 12,
+        "outline": {
+          "color": "#14121c",
+          "coverage": 1.0
+        },
+        "clips": {
+          "Idle": {
+            "foot_row_range": 0,
+            "loop_close_ratio": 1.0,
+            "largest_step_px": 409,
+            "height_px": {
+              "E": 48
+            }
+          },
+          "Walk": {
+            "foot_row_range": 0,
+            "loop_close_ratio": 0.81,
+            "largest_step_px": 867
+          },
+          "Attack": {
+            "foot_row_range": 0,
+            "loop_close_ratio": 0.0,
+            "largest_step_px": 1196
+          }
+        }
+      }
+    }
+  },
+  "repairs": [],
+  "export_roundtrip": [],
+  "job_id": "20261224-150437-Ember_Knight-53b6",
+  "created": "2026-12-24T06:04:40+00:00"
+}

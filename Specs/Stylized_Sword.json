@@ -1,0 +1,6 @@
+{
+  "asset_name": "Stylized_Sword", "asset_type": "weapon", "pipeline": "3D", "art_style": "stylized fantasy",
+  "description": "A stylized longsword with a gem in the guard and a leather grip",
+  "model": {"polygon_budget": 1500, "texture_resolution": 512, "lod_count": 1},
+  "export_formats": ["FBX", "GLB"]
+}

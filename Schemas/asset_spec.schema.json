@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/asset_spec",
+  "title": "Asset Specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["asset_name", "asset_type", "pipeline"],
+  "properties": {
+    "asset_name": {"type": "string", "pattern": "^[A-Z][A-Za-z0-9]*(_[A-Za-z0-9]+)*$", "description": "Pascal_Snake, ASCII. Used for folders, files and engine assets."},
+    "asset_type": {"enum": ["character", "creature", "weapon", "prop", "environment", "pixel_character"]},
+    "pipeline": {"enum": ["3D", "2D", "3D+2D"], "description": "3D = Asset3D, 2D = Pixel2D (direct pixel art), 3D+2D = Asset3D then ModelToSprite."},
+    "target_engine": {"enum": ["Unity", "Unreal", "Generic"]},
+    "target_platform": {"enum": ["PC", "Console", "Mobile", "Web"]},
+    "art_style": {"type": "string"},
+    "style_profile": {"type": "string", "description": "File stem in StyleProfiles/."},
+    "description": {"type": "string"},
+    "references": {"type": "array", "items": {"type": "string"}},
+    "seed": {"type": "integer"},
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "description": "Where geometry or pixels come from.",
+      "properties": {
+        "method": {"enum": ["blueprint", "voxel", "import", "ai3d", "pixel_blueprint", "image"]},
+        "blueprint": {"type": "string", "description": "Project-relative path to a blueprint JSON."},
+        "input": {"type": "string", "description": "Existing .blend/.fbx/.glb/.obj/.png for import or image."},
+        "provider": {"enum": ["meshy", "tripo"], "description": "ai3d only. Costs money: needs --allow-paid."}
+      }
+    },
+    "model": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "polygon_budget": {"type": "integer", "minimum": 12, "description": "Triangles in LOD0."},
+        "texture_resolution": {"enum": [64, 128, 256, 512, 1024, 2048, 4096]},
+        "lod_count": {"type": "integer", "minimum": 0, "maximum": 4, "description": "Extra LODs after LOD0."},
+        "height": {"type": "number", "exclusiveMinimum": 0, "description": "Metres."}
+      }
+    },
+    "rig": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["none", "humanoid", "quadruped", "floating", "mechanical", "simple"]},
+        "ik_enabled": {"type": "boolean"},
+        "max_influences": {"type": "integer", "minimum": 1, "maximum": 8}
+      }
+    },
+    "animations": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "animation": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "fps": {"type": "integer", "minimum": 1, "maximum": 120},
+        "preset": {"type": "string", "description": "Folder in Templates/Animations/."},
+        "root_motion": {"type": "array", "items": {"type": "string"}, "description": "Clips that keep root translation."}
+      }
+    },
+    "pixel_art": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "resolution": {"type": "array", "items": {"type": "integer", "minimum": 8, "maximum": 1024}, "minItems": 2, "maxItems": 2},
+        "directions": {"oneOf": [{"type": "integer", "minimum": 1, "maximum": 32}, {"type": "array", "items": {"type": "integer"}, "minItems": 1}], "description": "A count, or several counts such as [4, 8]."},
+        "view": {"enum": ["side", "quarter", "isometric", "topdown"]},
+        "palette_limit": {"type": "integer", "minimum": 2, "maximum": 256},
+        "outline_width": {"type": "integer", "minimum": 0, "maximum": 4},
+        "anti_aliasing": {"type": "boolean"},
+        "frames_per_clip": {"type": "integer", "minimum": 1, "maximum": 64},
+        "pixels_per_unit": {"type": "integer", "minimum": 1}
+      }
+    },
+    "export_formats": {"type": "array", "items": {"enum": ["FBX", "GLB", "PNG", "ASEPRITE"]}, "uniqueItems": true},
+    "decisions": {"type": "array", "description": "Defaults the studio chose, filled in automatically.", "items": {"type": "object"}}
+  }
+}

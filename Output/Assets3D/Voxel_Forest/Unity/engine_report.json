@@ -1,0 +1,841 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Voxel_Forest",
+  "project_folder": "Assets/ArtStudio/Voxel_Forest",
+  "notes": [
+    "the front is not measurable without a humanoid skeleton; look at the preview"
+  ],
+  "preview": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Output\\Assets3D\\Voxel_Forest\\Unity\\unity_view.png",
+  "preview_order": [
+    "Bridge_Wood_A",
+    "Bush_Round_A",
+    "Bush_Round_B",
+    "Bush_Round_C",
+    "Fence_Wood_A",
+    "Fence_Wood_B",
+    "Flower_Meadow_A",
+    "Flower_Meadow_B",
+    "Flower_Meadow_C",
+    "Flower_Meadow_D",
+    "Grass_Tuft_A",
+    "Grass_Tuft_B",
+    "Grass_Tuft_C",
+    "Log_Fallen_A",
+    "Log_Stump_A",
+    "Mushroom_Toadstool_A",
+    "Mushroom_Toadstool_B",
+    "Rock_Boulder_A",
+    "Rock_Boulder_B",
+    "Rock_Pillar_A",
+    "Rock_Small_A",
+    "Rock_Small_B",
+    "Stairs_Stone_A",
+    "Tile_Cliff_Corner_A",
+    "Tile_Cliff_Edge_A",
+    "Tile_Cliff_Inner_A",
+    "Tile_Grass_A",
+    "Tile_Grass_B",
+    "Tile_Path_Bend_A",
+    "Tile_Path_End_A",
+    "Tile_Path_Straight_A",
+    "Tile_Path_Tee_A",
+    "Tile_Rock_A",
+    "Tile_Slope_A",
+    "Tile_Slope_B",
+    "Tile_Water_Bend_A",
+    "Tile_Water_End_A",
+    "Tile_Water_Straight_A",
+    "Tree_Birch_A",
+    "Tree_Birch_B",
+    "Tree_Cherry_A",
+    "Tree_Dead_A",
+    "Tree_Dead_B",
+    "Tree_Maple_A",
+    "Tree_Maple_B",
+    "Tree_Oak_A",
+    "Tree_Oak_B",
+    "Tree_Oak_C",
+    "Tree_Pine_A",
+    "Tree_Pine_B",
+    "Tree_Pine_C"
+  ],
+  "checks": [
+    {
+      "name": "prefab Bridge_Wood_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Bridge_Wood_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Bridge_Wood_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Bridge_Wood_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Bush_Round_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Bush_Round_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Bush_Round_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Bush_Round_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Bush_Round_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Bush_Round_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Bush_Round_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Bush_Round_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Bush_Round_C",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Bush_Round_C.prefab instantiates"
+    },
+    {
+      "name": "lod_group Bush_Round_C",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Bush_Round_C",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Fence_Wood_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Fence_Wood_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Fence_Wood_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Fence_Wood_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Fence_Wood_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Fence_Wood_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Fence_Wood_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Fence_Wood_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Flower_Meadow_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Flower_Meadow_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Flower_Meadow_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Flower_Meadow_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Flower_Meadow_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Flower_Meadow_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Flower_Meadow_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Flower_Meadow_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Flower_Meadow_C",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Flower_Meadow_C.prefab instantiates"
+    },
+    {
+      "name": "lod_group Flower_Meadow_C",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Flower_Meadow_C",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Flower_Meadow_D",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Flower_Meadow_D.prefab instantiates"
+    },
+    {
+      "name": "lod_group Flower_Meadow_D",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Flower_Meadow_D",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Grass_Tuft_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Grass_Tuft_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Grass_Tuft_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Grass_Tuft_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Grass_Tuft_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Grass_Tuft_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Grass_Tuft_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Grass_Tuft_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Grass_Tuft_C",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Grass_Tuft_C.prefab instantiates"
+    },
+    {
+      "name": "lod_group Grass_Tuft_C",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Grass_Tuft_C",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Log_Fallen_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Log_Fallen_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Log_Fallen_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Log_Fallen_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Log_Stump_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Log_Stump_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Log_Stump_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Log_Stump_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Mushroom_Toadstool_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Mushroom_Toadstool_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Mushroom_Toadstool_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Mushroom_Toadstool_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Mushroom_Toadstool_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Mushroom_Toadstool_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Mushroom_Toadstool_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Mushroom_Toadstool_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Rock_Boulder_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Rock_Boulder_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Rock_Boulder_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Rock_Boulder_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Rock_Boulder_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Rock_Boulder_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Rock_Boulder_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Rock_Boulder_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Rock_Pillar_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Rock_Pillar_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Rock_Pillar_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Rock_Pillar_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Rock_Small_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Rock_Small_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Rock_Small_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Rock_Small_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Rock_Small_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Rock_Small_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Rock_Small_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Rock_Small_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Stairs_Stone_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Stairs_Stone_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Stairs_Stone_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Stairs_Stone_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Cliff_Corner_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Cliff_Corner_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Cliff_Corner_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Cliff_Corner_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Cliff_Edge_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Cliff_Edge_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Cliff_Edge_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Cliff_Edge_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Cliff_Inner_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Cliff_Inner_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Cliff_Inner_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Cliff_Inner_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Grass_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Grass_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Grass_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Grass_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Grass_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Grass_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Grass_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Grass_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Path_Bend_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Path_Bend_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Path_Bend_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Path_Bend_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Path_End_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Path_End_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Path_End_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Path_End_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Path_Straight_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Path_Straight_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Path_Straight_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Path_Straight_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Path_Tee_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Path_Tee_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Path_Tee_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Path_Tee_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Rock_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Rock_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Rock_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Rock_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Slope_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Slope_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Slope_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Slope_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Slope_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Slope_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Slope_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Slope_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Water_Bend_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Water_Bend_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Water_Bend_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Water_Bend_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Water_End_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Water_End_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Water_End_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Water_End_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tile_Water_Straight_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tile_Water_Straight_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tile_Water_Straight_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tile_Water_Straight_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Birch_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Birch_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Birch_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Birch_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Birch_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Birch_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Birch_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Birch_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Cherry_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Cherry_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Cherry_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Cherry_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Dead_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Dead_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Dead_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Dead_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Dead_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Dead_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Dead_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Dead_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Maple_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Maple_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Maple_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Maple_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Maple_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Maple_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Maple_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Maple_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Oak_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Oak_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Oak_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Oak_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Oak_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Oak_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Oak_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Oak_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Oak_C",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Oak_C.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Oak_C",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Oak_C",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Pine_A",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Pine_A.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Pine_A",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Pine_A",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Pine_B",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Pine_B.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Pine_B",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Pine_B",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "prefab Tree_Pine_C",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Voxel_Forest/Prefabs/Tree_Pine_C.prefab instantiates"
+    },
+    {
+      "name": "lod_group Tree_Pine_C",
+      "ok": true,
+      "detail": "single LOD, no LODGroup needed"
+    },
+    {
+      "name": "materials Tree_Pine_C",
+      "ok": true,
+      "detail": "Voxel_Forest (Standard); _MainTex=Voxel_Forest_basecolor 64x64"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "4.300 m in Unity, 4.300 m in the manifest"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 13.8,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Voxel_Forest.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Voxel_Forest.report.json"
+}

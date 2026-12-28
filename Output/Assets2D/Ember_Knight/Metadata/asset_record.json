@@ -1,0 +1,217 @@
+{
+  "schema": "artstudio/asset_record@1",
+  "asset_id": "f89bbe69-1f36-48d2-9177-6cf7480b3993",
+  "asset_name": "Ember_Knight",
+  "version": 4,
+  "job_id": "20261224-150437-Ember_Knight-53b6",
+  "created": "2026-12-24T06:04:40+00:00",
+  "studio": {
+    "name": "AI Game Art Studio",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "blender": "Blender 5.2"
+  },
+  "spec": {
+    "asset_name": "Ember_Knight",
+    "asset_type": "pixel_character",
+    "pipeline": "2D",
+    "art_style": "16-bit fantasy pixel art",
+    "description": "An armoured knight with a flame-crested helm, a scarf and a longsword",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Attack"
+    ],
+    "pixel_art": {
+      "resolution": [
+        64,
+        64
+      ],
+      "directions": 1,
+      "view": "side",
+      "palette_limit": 12,
+      "outline_width": 1,
+      "pixels_per_unit": 32,
+      "enabled": true,
+      "anti_aliasing": false,
+      "frames_per_clip": 8
+    },
+    "decisions": [
+      {
+        "field": "target_engine",
+        "value": "Unity",
+        "reason": "default"
+      },
+      {
+        "field": "target_platform",
+        "value": "PC",
+        "reason": "default"
+      },
+      {
+        "field": "style_profile",
+        "value": "default_3tone",
+        "reason": "default"
+      },
+      {
+        "field": "references",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "seed",
+        "value": 1,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.enabled",
+        "value": true,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.anti_aliasing",
+        "value": false,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.frames_per_clip",
+        "value": 8,
+        "reason": "default"
+      },
+      {
+        "field": "export_formats",
+        "value": [
+          "PNG",
+          "ASEPRITE"
+        ],
+        "reason": "default"
+      },
+      {
+        "field": "source.method",
+        "value": "pixel_blueprint",
+        "reason": "default for pixel_character/2D"
+      },
+      {
+        "field": "source.blueprint",
+        "value": "Templates/PixelCharacters/Ember_Knight.json",
+        "reason": "matched by asset name"
+      }
+    ],
+    "target_engine": "Unity",
+    "target_platform": "PC",
+    "style_profile": "default_3tone",
+    "references": [],
+    "seed": 1,
+    "export_formats": [
+      "PNG",
+      "ASEPRITE"
+    ],
+    "source": {
+      "method": "pixel_blueprint",
+      "blueprint": "Templates/PixelCharacters/Ember_Knight.json"
+    }
+  },
+  "spec_hash": "2cdc25c98ef7a4c5",
+  "files": [
+    {
+      "path": "asset_spec.json",
+      "sha256": "7fd660c49fc53790533cd48989ffa6a436bcb144c8228dcdf2240a72f1f4c9ce",
+      "bytes": 2023
+    },
+    {
+      "path": "Metadata/import.json",
+      "sha256": "377c15dfd4bf08684517e9fac19b040d317b428a6d2030f9f8011d73289189e7",
+      "bytes": 209
+    },
+    {
+      "path": "Preview/sprites/1Direction/Attack_E.gif",
+      "sha256": "833d53b6db25c5599533305ddb0982b61c3f52157322aa7c5810b27aa341cc83",
+      "bytes": 19458
+    },
+    {
+      "path": "Preview/sprites/1Direction/Idle_E.gif",
+      "sha256": "2d964b63e5546bf2da46452839ed36975f5c6cd54e0cd242d3474b8920a2c3a6",
+      "bytes": 19489
+    },
+    {
+      "path": "Preview/sprites/1Direction/sprite_sheet.png",
+      "sha256": "ae1e180c872db98c597063cb9ab09e8b7b379c072fcc4e55d6c2310eba959045",
+      "bytes": 19942
+    },
+    {
+      "path": "Preview/sprites/1Direction/Walk_E.gif",
+      "sha256": "8c957f90f44436754998fc2445c997c1ff6fa1e2fbd729c091e669b760a47610",
+      "bytes": 18441
+    },
+    {
+      "path": "QA/technical_report.json",
+      "sha256": "0835e1599a4857e7f3d8c2e50edf99381c72a85e6991e06af059310cf7fb9a8d",
+      "bytes": 897
+    },
+    {
+      "path": "README.md",
+      "sha256": "b74faaa2136394d49b5c0524e36d37f9b37f2ba3b9093e1b8173b12902ae053e",
+      "bytes": 583
+    },
+    {
+      "path": "Source/blueprint.json",
+      "sha256": "1a6bfef2431b23d7a72b7573e72a05bd95a00eb41dd7cf71ba7729dbadf81774",
+      "bytes": 15878
+    },
+    {
+      "path": "Source/Ember_Knight.aseprite",
+      "sha256": "c3b194b56ba880d760acd68b2d0fbe216fd9b52c967548e93145bd9a00c5cc6e",
+      "bytes": 12659
+    },
+    {
+      "path": "Sprites/1Direction/Ember_Knight_atlas.png",
+      "sha256": "0567525f732e4ae7e0f0c9c01b493199f41b424740b1f7d7c2e70cbeb5ca818d",
+      "bytes": 14696
+    },
+    {
+      "path": "Sprites/1Direction/Ember_Knight_Attack.png",
+      "sha256": "2cd8c5d48fde05f0c2409820078dff6b1445dbdf0c8e3fc82a7a4f62452bf9bc",
+      "bytes": 5546
+    },
+    {
+      "path": "Sprites/1Direction/Ember_Knight_Idle.png",
+      "sha256": "9537c4da04a99d9919c1ff3445a8db91382255359ff4c4802f8c3e7cf67b7d78",
+      "bytes": 3282
+    },
+    {
+      "path": "Sprites/1Direction/Ember_Knight_Walk.png",
+      "sha256": "b986eae9954632ee636fba0b6d8061c4cc924d2c60cf4519bbf7fadeea5023ad",
+      "bytes": 4567
+    },
+    {
+      "path": "Sprites/1Direction/sprites.json",
+      "sha256": "2b7ab6d997cde6a86e42598b6b4a5e724ea28f712b379cfb26c54c0f9819acb2",
+      "bytes": 9723
+    },
+    {
+      "path": "QA/visual_report.md",
+      "sha256": "e7611cafeb52eafea879bc2e6aae240bcc2b83623acbfed4016dda7d71b1765f",
+      "bytes": 799
+    },
+    {
+      "path": "QA/visual_verdict.json",
+      "sha256": "da85348b08f7f6eff294a9ada29365773a7d00dfe75e3c3ace04fcdcf3a6790d",
+      "bytes": 853
+    }
+  ],
+  "qa": {
+    "technical": "PASS",
+    "visual": "PASS",
+    "visual_by": "visual-qa agent",
+    "warnings": []
+  },
+  "state": "Completed",
+  "cost": {
+    "api_usd": 0.0,
+    "agent_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "license": "Generated by this studio from its own templates; no third-party assets",
+  "seconds": 3.2
+}

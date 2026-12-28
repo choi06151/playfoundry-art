@@ -1,0 +1,11 @@
+{
+  "asset_name": "Grim_Reaper", "asset_type": "character", "pipeline": "3D+2D", "target_engine": "Unity",
+  "art_style": "stylized dark fantasy", "style_profile": "dark_fantasy",
+  "description": "A faceless reaper in a gray hood and cloak, carrying a scythe",
+  "model": {"polygon_budget": 10000, "texture_resolution": 1024, "lod_count": 2, "height": 1.9},
+  "rig": {"type": "humanoid", "ik_enabled": true},
+  "animations": ["Idle", "Walk", "Run", "Attack", "Dash", "Death"],
+  "animation": {"preset": "humanoid_polearm", "fps": 30, "root_motion": ["Dash"]},
+  "pixel_art": {"resolution": [64, 64], "directions": [4, 8], "view": "quarter", "palette_limit": 12, "outline_width": 1, "frames_per_clip": 8},
+  "export_formats": ["FBX", "GLB", "PNG"]
+}

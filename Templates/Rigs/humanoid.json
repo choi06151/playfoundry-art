@@ -1,0 +1,28 @@
+{
+  "type": "humanoid", "height": 1.8, "unity_humanoid": true,
+  "bones": [
+    {"name": "Root", "parent": null, "head": [0, 0, 0], "tail": [0, 0.2, 0], "deform": false},
+    {"name": "Hips", "parent": "Root", "head": [0, 0, 0.95], "tail": [0, 0, 1.07]},
+    {"name": "Spine", "parent": "Hips", "head": [0, 0, 1.07], "tail": [0, 0, 1.22]},
+    {"name": "Chest", "parent": "Spine", "head": [0, 0, 1.22], "tail": [0, 0, 1.47]},
+    {"name": "Neck", "parent": "Chest", "head": [0, 0, 1.47], "tail": [0, 0, 1.55]},
+    {"name": "Head", "parent": "Neck", "head": [0, 0, 1.55], "tail": [0, 0, 1.80]},
+    {"name": "LeftShoulder", "parent": "Chest", "head": [0.03, 0, 1.43], "tail": [0.16, 0, 1.43], "mirror": true},
+    {"name": "LeftUpperArm", "parent": "LeftShoulder", "head": [0.16, 0, 1.43], "tail": [0.43, 0, 1.43], "mirror": true},
+    {"name": "LeftLowerArm", "parent": "LeftUpperArm", "head": [0.43, 0, 1.43], "tail": [0.68, 0, 1.43], "mirror": true},
+    {"name": "LeftHand", "parent": "LeftLowerArm", "head": [0.68, 0, 1.43], "tail": [0.80, 0, 1.43], "mirror": true},
+    {"name": "RightWeapon", "parent": "RightHand", "head": [-0.76, 0, 1.40], "tail": [-0.76, -0.2, 1.40]},
+    {"name": "LeftUpperLeg", "parent": "Hips", "head": [0.10, 0, 0.92], "tail": [0.10, -0.01, 0.50], "mirror": true},
+    {"name": "LeftLowerLeg", "parent": "LeftUpperLeg", "head": [0.10, -0.01, 0.50], "tail": [0.10, 0.01, 0.09], "mirror": true},
+    {"name": "LeftFoot", "parent": "LeftLowerLeg", "head": [0.10, 0.01, 0.09], "tail": [0.10, -0.12, 0.02], "mirror": true},
+    {"name": "LeftToes", "parent": "LeftFoot", "head": [0.10, -0.12, 0.02], "tail": [0.10, -0.20, 0.02], "mirror": true}
+  ],
+  "limbs": [
+    {"name": "L_foot", "kind": "foot", "upper": "LeftUpperLeg", "lower": "LeftLowerLeg", "end": "LeftFoot", "pole": [0, -1, 0]},
+    {"name": "R_foot", "kind": "foot", "upper": "RightUpperLeg", "lower": "RightLowerLeg", "end": "RightFoot", "pole": [0, -1, 0]},
+    {"name": "L_hand", "kind": "hand", "upper": "LeftUpperArm", "lower": "LeftLowerArm", "end": "LeftHand", "pole": [0.5, 0.6, -0.7]},
+    {"name": "R_hand", "kind": "hand", "upper": "RightUpperArm", "lower": "RightLowerArm", "end": "RightHand", "pole": [-0.5, 0.6, -0.7]}
+  ],
+  "body": "Hips", "weapon": {"bone": "RightWeapon", "hand": "R_hand", "axis": [0, -1, 0], "edge": [0, 0, -1]},
+  "joint_limits": {"LowerArm": 150, "LowerLeg": 155, "Head": 80, "Chest": 70, "Spine": 70}
+}

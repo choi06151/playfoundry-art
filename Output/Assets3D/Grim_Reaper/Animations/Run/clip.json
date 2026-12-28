@@ -1,0 +1,10 @@
+{
+  "clip": "Run",
+  "frames": 20,
+  "seconds": 0.667,
+  "loop": true,
+  "speed": 3.229,
+  "root_motion": false,
+  "ground_lift": 0.0,
+  "events": []
+}

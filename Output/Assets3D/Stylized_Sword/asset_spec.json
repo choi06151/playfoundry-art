@@ -1,0 +1,78 @@
+{
+  "asset_name": "Stylized_Sword",
+  "asset_type": "weapon",
+  "pipeline": "3D",
+  "art_style": "stylized fantasy",
+  "description": "A stylized longsword with a gem in the guard and a leather grip",
+  "model": {
+    "polygon_budget": 1500,
+    "texture_resolution": 512,
+    "lod_count": 1
+  },
+  "export_formats": [
+    "FBX",
+    "GLB"
+  ],
+  "decisions": [
+    {
+      "field": "target_engine",
+      "value": "Unity",
+      "reason": "default"
+    },
+    {
+      "field": "target_platform",
+      "value": "PC",
+      "reason": "default"
+    },
+    {
+      "field": "style_profile",
+      "value": "default_3tone",
+      "reason": "default"
+    },
+    {
+      "field": "references",
+      "value": [],
+      "reason": "default"
+    },
+    {
+      "field": "seed",
+      "value": 1,
+      "reason": "default"
+    },
+    {
+      "field": "rig",
+      "value": {
+        "type": "none"
+      },
+      "reason": "default"
+    },
+    {
+      "field": "animations",
+      "value": [],
+      "reason": "default"
+    },
+    {
+      "field": "source.method",
+      "value": "blueprint",
+      "reason": "default for weapon/3D"
+    },
+    {
+      "field": "source.blueprint",
+      "value": "Templates/Weapons/Stylized_Sword.json",
+      "reason": "matched by asset name"
+    }
+  ],
+  "target_engine": "Unity",
+  "target_platform": "PC",
+  "style_profile": "default_3tone",
+  "references": [],
+  "seed": 1,
+  "rig": {
+    "type": "none"
+  },
+  "animations": [],
+  "source": {
+    "method": "blueprint",
+    "blueprint": "Templates/Weapons/Stylized_Sword.json"
+  }
+}

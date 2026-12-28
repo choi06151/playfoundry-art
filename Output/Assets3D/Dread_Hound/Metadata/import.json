@@ -1,0 +1,105 @@
+{
+  "schema": "artstudio/import@1",
+  "asset": "Dread_Hound",
+  "asset_type": "creature",
+  "model": {
+    "files": [
+      "Models/Dread_Hound.fbx",
+      "Models/Dread_Hound.glb"
+    ],
+    "humanoid": false,
+    "lod_count": 2,
+    "height": 1.595,
+    "root_bone": "Root"
+  },
+  "textures": {
+    "basecolor": "Textures/Dread_Hound_basecolor.png",
+    "orm": "Textures/Dread_Hound_orm.png",
+    "metallic_smoothness": "Textures/Dread_Hound_metallic_smoothness.png",
+    "emission": "Textures/Dread_Hound_emission.png"
+  },
+  "emission_strength": 2.0,
+  "texture_point_filter": false,
+  "clips": [
+    {
+      "name": "Idle",
+      "take": "Dread_Hound_Rig|Idle",
+      "frames": 72,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": []
+    },
+    {
+      "name": "Walk",
+      "take": "Dread_Hound_Rig|Walk",
+      "frames": 34,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 0.764,
+      "events": []
+    },
+    {
+      "name": "Run",
+      "take": "Dread_Hound_Rig|Run",
+      "frames": 16,
+      "fps": 30,
+      "loop": true,
+      "root_motion": false,
+      "speed": 4.377,
+      "events": []
+    },
+    {
+      "name": "Attack",
+      "take": "Dread_Hound_Rig|Attack",
+      "frames": 42,
+      "fps": 30,
+      "loop": false,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": [
+        {
+          "time": 0.84,
+          "name": "bite"
+        }
+      ]
+    },
+    {
+      "name": "Hit",
+      "take": "Dread_Hound_Rig|Hit",
+      "frames": 18,
+      "fps": 30,
+      "loop": false,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": []
+    },
+    {
+      "name": "Death",
+      "take": "Dread_Hound_Rig|Death",
+      "frames": 48,
+      "fps": 30,
+      "loop": false,
+      "root_motion": false,
+      "speed": 0.0,
+      "events": [
+        {
+          "time": 0.928,
+          "name": "fall"
+        }
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "set": "4Direction",
+      "metadata": "Sprites/4Direction/sprites.json"
+    },
+    {
+      "set": "8Direction",
+      "metadata": "Sprites/8Direction/sprites.json"
+    }
+  ]
+}

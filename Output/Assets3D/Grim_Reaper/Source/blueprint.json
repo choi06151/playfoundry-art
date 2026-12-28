@@ -1,0 +1,87 @@
+{
+  "height": 1.92,
+  "materials": {
+    "cloak": {"color": "#767c8a", "roughness": 0.92},
+    "robe":  {"color": "#3a3d4a", "roughness": 0.95},
+    "void":  {"color": "#0d0e15", "roughness": 1.0},
+    "bone":  {"color": "#d3c7a6", "roughness": 0.7},
+    "steel": {"color": "#a9bccf", "roughness": 0.35, "metallic": 0.85},
+    "wood":  {"color": "#5a3d2e", "roughness": 0.85}
+  },
+  "rig_overrides": {
+    "Hips": {"head": [0, 0, 0.80], "tail": [0, 0, 0.92]}, "Spine": {"head": [0, 0, 0.92], "tail": [0, 0, 1.06]},
+    "Chest": {"head": [0, 0, 1.06], "tail": [0, 0, 1.30]}, "Neck": {"head": [0, 0, 1.30], "tail": [0, 0, 1.38]},
+    "Head": {"head": [0, 0, 1.38], "tail": [0, 0, 1.76]},
+    "LeftShoulder": {"head": [0.04, 0, 1.25], "tail": [0.16, 0, 1.25]}, "LeftUpperArm": {"head": [0.16, 0, 1.25], "tail": [0.41, 0, 1.25]},
+    "LeftLowerArm": {"head": [0.41, 0, 1.25], "tail": [0.65, 0, 1.25]}, "LeftHand": {"head": [0.65, 0, 1.25], "tail": [0.79, 0, 1.25]},
+    "RightWeapon": {"head": [-0.735, 0, 1.215], "tail": [-0.735, -0.2, 1.215]},
+    "LeftUpperLeg": {"head": [0.11, 0, 0.78], "tail": [0.11, -0.012, 0.43]}, "LeftLowerLeg": {"head": [0.11, -0.012, 0.43], "tail": [0.11, 0.01, 0.10]},
+    "LeftFoot": {"head": [0.11, 0.01, 0.10], "tail": [0.11, -0.14, 0.02]}, "LeftToes": {"head": [0.11, -0.14, 0.02], "tail": [0.11, -0.22, 0.02]}
+  },
+  "extra_bones": [
+    {"name": "Cloak1", "parent": "Chest", "head": [0, 0.17, 1.22], "tail": [0, 0.24, 0.90], "secondary": {"stiffness": 110, "damping": 13, "gain": 0.9, "gravity": 0.6, "collide": 0.01}},
+    {"name": "Cloak2", "parent": "Cloak1", "head": [0, 0.24, 0.90], "tail": [0, 0.31, 0.56], "secondary": {"stiffness": 80, "damping": 10, "gain": 1.0, "gravity": 0.6, "collide": -0.01}},
+    {"name": "Cloak3", "parent": "Cloak2", "head": [0, 0.31, 0.56], "tail": [0, 0.39, 0.18], "secondary": {"stiffness": 60, "damping": 8, "gain": 1.1, "gravity": 0.6, "collide": -0.05}},
+    {"name": "LeftCloak1", "parent": "Chest", "head": [0.18, 0.08, 1.22], "tail": [0.27, 0.09, 0.9], "mirror": true, "secondary": {"stiffness": 110, "damping": 13, "gain": 0.9, "gravity": 0.6, "collide": 0.01}},
+    {"name": "LeftCloak2", "parent": "LeftCloak1", "head": [0.27, 0.09, 0.9], "tail": [0.335, 0.1, 0.56], "mirror": true, "secondary": {"stiffness": 80, "damping": 10, "gain": 1.0, "gravity": 0.6, "collide": -0.01}},
+    {"name": "LeftCloak3", "parent": "LeftCloak2", "head": [0.335, 0.1, 0.56], "tail": [0.39, 0.11, 0.18], "mirror": true, "secondary": {"stiffness": 60, "damping": 8, "gain": 1.1, "gravity": 0.6, "collide": -0.05}},
+    {"name": "LeftSkirt", "parent": "Hips", "head": [0.11, -0.03, 0.80], "tail": [0.14, -0.27, 0.28], "mirror": true, "secondary": {"follow": {"bone": "LeftUpperLeg", "forward": 1.0, "back": 0.1, "other": 0.75}}}
+  ],
+  "weapon_grip2": -0.42,
+  "parts": [
+    {"name": "boots", "type": "loft", "material": "void", "mirror": true, "segments": 6, "bones": ["LeftUpperLeg", "LeftLowerLeg"], "rings": [
+      [0.11, 0, 0.76, 0.070, 0.070], [0.11, -0.01, 0.45, 0.050, 0.052], [0.11, 0, 0.26, 0.058, 0.064], [0.11, 0.01, 0.06, 0.05, 0.055]]},
+    {"name": "feet", "type": "loft", "material": "void", "mirror": true, "segments": 6, "bones": ["LeftFoot", "LeftToes"], "falloff": 6, "rings": [
+      [0.11, 0.07, 0.05, 0.045, 0.048], [0.11, 0.0, 0.055, 0.058, 0.055], [0.11, -0.12, 0.042, 0.062, 0.04], [0.11, -0.23, 0.028, 0.035, 0.024]]},
+    {"name": "torso", "type": "loft", "material": "robe", "segments": 10, "bones": ["Hips", "Spine", "Chest"], "shade": [0.85, 1.05], "rings": [
+      [0, 0, 0.78, 0.18, 0.145], [0, 0, 0.92, 0.17, 0.135], [0, 0, 1.08, 0.195, 0.15], [0, 0, 1.22, 0.20, 0.145], [0, 0, 1.33, 0.10, 0.10]]},
+    {"name": "skirt", "type": "loft", "material": "robe", "segments": 18, "frame": "world", "thickness": 0.014, "shade": [1.08, 0.72],
+      "bones": ["Hips", "LeftUpperLeg", "RightUpperLeg", "LeftSkirt", "RightSkirt"], "falloff": 4,
+      "folds": {"count": 6, "amp": 0.085, "curve": 1.2}, "jagged": {"amp": 0.075, "count": 6}, "rings": [
+      [0, 0, 0.94, 0.178, 0.143], [0, 0, 0.80, 0.215, 0.18], [0, 0, 0.60, 0.250, 0.215], [0, 0, 0.42, 0.278, 0.245], [0, 0.005, 0.26, 0.300, 0.270]]},
+    {"name": "belt", "type": "loft", "material": "wood", "segments": 10, "frame": "world", "thickness": 0.03, "bones": ["Hips"], "rings": [
+      [0, 0, 0.965, 0.196, 0.162], [0, 0, 0.895, 0.204, 0.170]]},
+    {"name": "buckle", "type": "ellipsoid", "material": "bone", "center": [0, -0.172, 0.93], "radius": [0.052, 0.03, 0.055], "segments": 6, "rows": 4, "bones": ["Hips"]},
+    {"name": "upper_sleeve", "type": "loft", "material": "robe", "mirror": true, "segments": 8, "bones": ["LeftShoulder", "LeftUpperArm", "LeftLowerArm"], "rings": [
+      [0.10, 0, 1.24, 0.085, 0.095], [0.20, 0, 1.25, 0.082, 0.085], [0.36, 0, 1.25, 0.068, 0.072], [0.45, 0, 1.25, 0.066, 0.072]]},
+    {"name": "bell_sleeve", "type": "loft", "material": "robe", "mirror": true, "segments": 10, "thickness": 0.012, "shade": [1.0, 0.8],
+      "bones": ["LeftUpperArm", "LeftLowerArm"], "falloff": 5, "jagged": {"amp": 0.03, "count": 5}, "rings": [
+      [0.37, 0, 1.25, 0.074, 0.080], [0.48, 0, 1.24, 0.085, 0.098], [0.58, 0, 1.225, 0.098, 0.125], [0.665, 0, 1.205, 0.108, 0.150]]},
+    {"name": "wrist", "type": "loft", "material": "bone", "mirror": true, "segments": 6, "bones": ["LeftLowerArm", "LeftHand"], "rings": [
+      [0.50, 0, 1.25, 0.026, 0.026], [0.64, 0, 1.25, 0.022, 0.022], [0.69, 0, 1.25, 0.036, 0.024]]},
+    {"name": "palm", "type": "box", "material": "bone", "mirror": true, "center": [0.72, 0, 1.25], "size": [0.085, 0.085, 0.034], "chamfer": 0.012, "bones": ["LeftHand"]},
+    {"name": "finger_a", "type": "loft", "material": "bone", "mirror": true, "segments": 5, "bones": ["LeftHand"], "rings": [
+      [0.750, -0.032, 1.25, 0.013, 0.013], [0.795, -0.034, 1.243, 0.012, 0.012], [0.808, -0.034, 1.205, 0.011, 0.011], [0.780, -0.032, 1.175, 0.006, 0.006]]},
+    {"name": "finger_b", "type": "loft", "material": "bone", "mirror": true, "segments": 5, "bones": ["LeftHand"], "rings": [
+      [0.750, 0, 1.25, 0.013, 0.013], [0.803, 0, 1.243, 0.012, 0.012], [0.816, 0, 1.203, 0.011, 0.011], [0.786, 0, 1.172, 0.006, 0.006]]},
+    {"name": "finger_c", "type": "loft", "material": "bone", "mirror": true, "segments": 5, "bones": ["LeftHand"], "rings": [
+      [0.750, 0.032, 1.25, 0.013, 0.013], [0.792, 0.034, 1.243, 0.012, 0.012], [0.805, 0.034, 1.207, 0.011, 0.011], [0.778, 0.032, 1.177, 0.006, 0.006]]},
+    {"name": "thumb", "type": "loft", "material": "bone", "mirror": true, "segments": 5, "bones": ["LeftHand"], "rings": [
+      [0.695, -0.030, 1.245, 0.013, 0.013], [0.712, -0.062, 1.225, 0.012, 0.012], [0.738, -0.055, 1.190, 0.006, 0.006]]},
+    {"name": "cape", "type": "loft", "material": "cloak", "segments": 18, "frame": "world", "thickness": 0.014, "shade": [1.12, 0.62],
+      "bones": ["Chest", "Cloak1", "Cloak2", "Cloak3", "LeftCloak1", "LeftCloak2", "LeftCloak3", "RightCloak1", "RightCloak2", "RightCloak3"], "falloff": 3, "gap": [120, 136, 150, 158, 165, 168, 170, 171, 172],
+      "folds": {"count": 8, "amp": 0.075, "curve": 1.0}, "jagged": {"amp": 0.10, "count": 7, "phase": 1.0}, "rings": [
+      [0, 0.01, 1.32, 0.17, 0.155], [0, 0.015, 1.22, 0.215, 0.187], [0, 0.02, 1.12, 0.255, 0.215], [0, 0.028, 0.97, 0.287, 0.247], [0, 0.035, 0.82, 0.315, 0.275],
+      [0, 0.045, 0.66, 0.343, 0.306], [0, 0.055, 0.50, 0.370, 0.335], [0, 0.065, 0.36, 0.393, 0.361], [0, 0.075, 0.22, 0.415, 0.385]]},
+    {"name": "mantle", "type": "loft", "material": "cloak", "segments": 14, "frame": "world", "thickness": 0.018, "shade": [1.05, 0.88],
+      "bones": ["Chest", "LeftShoulder", "RightShoulder", "LeftUpperArm", "RightUpperArm"], "falloff": 3, "jagged": {"amp": 0.05, "count": 7}, "rings": [
+      [0, 0.005, 1.385, 0.120, 0.125], [0, 0.005, 1.325, 0.205, 0.175], [0, 0, 1.24, 0.275, 0.205], [0, -0.005, 1.135, 0.305, 0.225]]},
+    {"name": "face_void", "type": "ellipsoid", "material": "void", "center": [0, 0.045, 1.545], "radius": [0.150, 0.125, 0.195], "segments": 10, "rows": 6, "bones": ["Head"]},
+    {"name": "hood", "type": "loft", "material": "cloak", "segments": 18, "frame": "world", "thickness": 0.016, "shade": [0.85, 1.12], "bones": ["Head", "Neck"], "falloff": 5,
+      "gap": [20, 84, 104, 102, 88, 64, 34, 0.3, 0.3, 0.3, 0.3], "rings": [
+      [0, -0.001, 1.335, 0.15, 0.141], [0, 0.009, 1.43, 0.178, 0.171], [0, 0.013, 1.53, 0.19, 0.193], [0, 0.009, 1.61, 0.186, 0.207], [0, 0.002, 1.68, 0.17, 0.212],
+      [0, 0.005, 1.735, 0.146, 0.203], [0, 0.017, 1.78, 0.118, 0.185], [0, 0.035, 1.82, 0.088, 0.161], [0, 0.063, 1.858, 0.06, 0.129], [0, 0.1, 1.892, 0.034, 0.09], [0, 0.178, 1.925, 0, 0]]},
+    {"name": "shaft", "type": "loft", "material": "wood", "segments": 6, "bones": ["RightWeapon"], "rings": [
+      [-0.735, 0.74, 1.235, 0.012, 0.012], [-0.735, 0.70, 1.232, 0.022, 0.022], [-0.735, 0.35, 1.200, 0.019, 0.019], [-0.735, 0.0, 1.215, 0.020, 0.020],
+      [-0.735, -0.45, 1.235, 0.019, 0.019], [-0.735, -0.92, 1.215, 0.023, 0.023], [-0.735, -1.02, 1.205, 0.014, 0.014]]},
+    {"name": "scythe_collar", "type": "loft", "material": "bone", "segments": 6, "bones": ["RightWeapon"], "rings": [
+      [-0.735, -0.80, 1.22, 0.026, 0.026], [-0.735, -0.84, 1.22, 0.040, 0.040], [-0.735, -0.94, 1.215, 0.040, 0.040], [-0.735, -0.98, 1.21, 0.026, 0.026]]},
+    {"name": "scythe_blade", "type": "blade", "material": "steel", "normal": [1, 0, 0], "bones": ["RightWeapon"], "shade": [0.85, 1.1], "stations": [
+      {"p": [-0.735, -0.89, 1.23], "a": [0, 0.055, 0.0], "b": [0, -0.055, 0.0], "t": 0.020},
+      {"p": [-0.735, -0.95, 1.10], "a": [0, 0.075, 0.018], "b": [0, -0.060, -0.010], "t": 0.018},
+      {"p": [-0.735, -0.975, 0.94], "a": [0, 0.082, 0.005], "b": [0, -0.050, 0.0], "t": 0.016},
+      {"p": [-0.735, -0.94, 0.77], "a": [0, 0.070, 0.022], "b": [0, -0.040, -0.014], "t": 0.013},
+      {"p": [-0.735, -0.85, 0.62], "a": [0, 0.042, 0.030], "b": [0, -0.026, -0.018], "t": 0.009},
+      {"p": [-0.735, -0.70, 0.52]}]}
+  ]
+}

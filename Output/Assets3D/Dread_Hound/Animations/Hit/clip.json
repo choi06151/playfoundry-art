@@ -1,0 +1,10 @@
+{
+  "clip": "Hit",
+  "frames": 18,
+  "seconds": 0.6,
+  "loop": false,
+  "speed": 0.0,
+  "root_motion": false,
+  "ground_lift": 0.0,
+  "events": []
+}

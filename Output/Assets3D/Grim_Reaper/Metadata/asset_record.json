@@ -1,0 +1,814 @@
+{
+  "schema": "artstudio/asset_record@1",
+  "asset_id": "0ca3ea43-98bd-4d66-a91d-00ad3a1bbd1f",
+  "asset_name": "Grim_Reaper",
+  "version": 4,
+  "job_id": "20261228-094519-Grim_Reaper-2fab",
+  "created": "2026-12-28T00:51:12+00:00",
+  "studio": {
+    "name": "AI Game Art Studio",
+    "version": "0.1.0"
+  },
+  "tools": {
+    "blender": "Blender 5.2"
+  },
+  "spec": {
+    "asset_name": "Grim_Reaper",
+    "asset_type": "character",
+    "pipeline": "3D+2D",
+    "target_engine": "Unity",
+    "art_style": "stylized dark fantasy",
+    "style_profile": "dark_fantasy",
+    "description": "A faceless reaper in a gray hood and cloak, carrying a scythe",
+    "model": {
+      "polygon_budget": 10000,
+      "texture_resolution": 1024,
+      "lod_count": 2,
+      "height": 1.9
+    },
+    "rig": {
+      "type": "humanoid",
+      "ik_enabled": true,
+      "max_influences": 4
+    },
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Attack",
+      "Dash",
+      "Death"
+    ],
+    "animation": {
+      "preset": "humanoid_polearm",
+      "fps": 30,
+      "root_motion": [
+        "Dash"
+      ]
+    },
+    "pixel_art": {
+      "resolution": [
+        64,
+        64
+      ],
+      "directions": [
+        4,
+        8
+      ],
+      "view": "quarter",
+      "palette_limit": 12,
+      "outline_width": 1,
+      "frames_per_clip": 8,
+      "enabled": true,
+      "anti_aliasing": false,
+      "pixels_per_unit": 32
+    },
+    "export_formats": [
+      "FBX",
+      "GLB",
+      "PNG"
+    ],
+    "decisions": [
+      {
+        "field": "target_platform",
+        "value": "PC",
+        "reason": "default"
+      },
+      {
+        "field": "references",
+        "value": [],
+        "reason": "default"
+      },
+      {
+        "field": "seed",
+        "value": 1,
+        "reason": "default"
+      },
+      {
+        "field": "rig.max_influences",
+        "value": 4,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.enabled",
+        "value": true,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.anti_aliasing",
+        "value": false,
+        "reason": "default"
+      },
+      {
+        "field": "pixel_art.pixels_per_unit",
+        "value": 32,
+        "reason": "default"
+      },
+      {
+        "field": "source.method",
+        "value": "blueprint",
+        "reason": "default for character/3D+2D"
+      },
+      {
+        "field": "source.blueprint",
+        "value": "Templates/Characters/Grim_Reaper.json",
+        "reason": "matched by asset name"
+      }
+    ],
+    "target_platform": "PC",
+    "references": [],
+    "seed": 1,
+    "source": {
+      "method": "blueprint",
+      "blueprint": "Templates/Characters/Grim_Reaper.json"
+    }
+  },
+  "spec_hash": "5484c4080c41cb75",
+  "files": [
+    {
+      "path": "Animations/Attack/clip.json",
+      "sha256": "a9cbb80f29fb825f7c25ed201a0c056c23e18f718a00e6aad20f193731ba225e",
+      "bytes": 255
+    },
+    {
+      "path": "Animations/Attack/Grim_Reaper@Attack.fbx",
+      "sha256": "1c5de0c0bc0c3b4e8e2ceb4a94d667a33b90391770f9915d3954e23638337fc0",
+      "bytes": 307660
+    },
+    {
+      "path": "Animations/Attack/preview.gif",
+      "sha256": "4f33b9d658bc4e8d0a6a7b975e8aa58c2d98a112a5d5bf4c166af2f26119eca5",
+      "bytes": 99340
+    },
+    {
+      "path": "Animations/Dash/clip.json",
+      "sha256": "b8ae7a032a10b41f751da70d4e4cb1833aa3b28f6ec56ccd51de31c618973406",
+      "bytes": 263
+    },
+    {
+      "path": "Animations/Dash/Grim_Reaper@Dash.fbx",
+      "sha256": "4bd7ca213b2c0d0f73867922fa18333148063e2ce2bb258ca5c97c509bb34e2e",
+      "bytes": 280476
+    },
+    {
+      "path": "Animations/Dash/preview.gif",
+      "sha256": "24e5ef11c4db7f71188db77259f840414126b7bd3872673407789ef861f0edb9",
+      "bytes": 51148
+    },
+    {
+      "path": "Animations/Death/clip.json",
+      "sha256": "5ddbc54876fa1321af7e85ebf181e69d1ccf299fb7ce1ca59c759eab1e600e28",
+      "bytes": 258
+    },
+    {
+      "path": "Animations/Death/Grim_Reaper@Death.fbx",
+      "sha256": "c57b36410e141d0f20db252fdaef1fe2cf442e64c05d93662cd10a58c0415661",
+      "bytes": 351772
+    },
+    {
+      "path": "Animations/Death/preview.gif",
+      "sha256": "5092ade5c5c45a54d6304f931630f936a83e5bb8bc9aaeb3e41108db7f6247b8",
+      "bytes": 72819
+    },
+    {
+      "path": "Animations/Idle/clip.json",
+      "sha256": "21a36265e1778177e38ecdd4b812f5dc0daa8eb1b42c0a6355c7d11637ee3e25",
+      "bytes": 148
+    },
+    {
+      "path": "Animations/Idle/Grim_Reaper@Idle.fbx",
+      "sha256": "e58af3706ee98bd3239684b6486f7724e7a9e17c9d1a74c9250a2f640afdc8da",
+      "bytes": 359020
+    },
+    {
+      "path": "Animations/Idle/preview.gif",
+      "sha256": "60add566d5e92ae1d1dfadd0dd43a4f8bf20db17eba591887b92693a6319af61",
+      "bytes": 121824
+    },
+    {
+      "path": "Animations/Run/clip.json",
+      "sha256": "cd2795d1cd7c39d90f368a86803940ef2f1c47101b905aefd95f417488f344f0",
+      "bytes": 151
+    },
+    {
+      "path": "Animations/Run/Grim_Reaper@Run.fbx",
+      "sha256": "a416cda7cdc51aa3ba62e69e9e6f7b387d696a7e4ab1cef5f255979f53228cc1",
+      "bytes": 274188
+    },
+    {
+      "path": "Animations/Run/preview.gif",
+      "sha256": "dfc347aa2c8902c0c4cbfaa59cc2fe36481fa677a5702affeacc2f612665332b",
+      "bytes": 99695
+    },
+    {
+      "path": "Animations/Walk/clip.json",
+      "sha256": "a6f99b28f60c81a99918a1d718d96b288cf86240f05b8fbf5d1a4e728f224dbf",
+      "bytes": 152
+    },
+    {
+      "path": "Animations/Walk/Grim_Reaper@Walk.fbx",
+      "sha256": "d072b623989012363a84028f50def1902e6f29ce33137d8eb6872511df5df304",
+      "bytes": 296044
+    },
+    {
+      "path": "Animations/Walk/preview.gif",
+      "sha256": "c30db533bef3461b1d2c9d9207d665044fb9ee51ced05888725c591db33474e7",
+      "bytes": 127190
+    },
+    {
+      "path": "asset_spec.json",
+      "sha256": "95c010ece5f9cdae6533d34f012748739dfb10a187f25d0fb59c898054813557",
+      "bytes": 2129
+    },
+    {
+      "path": "Metadata/import.json",
+      "sha256": "12fa70eb94247c0ecc87186c95523f4ccbd682a860fbc08a6c9e68598c8fb401",
+      "bytes": 3119
+    },
+    {
+      "path": "Models/Grim_Reaper.fbx",
+      "sha256": "3bb923c31e39f20f5a0e6f7470a2aa73011ae7269fc116a005f23cea980412f9",
+      "bytes": 2732636
+    },
+    {
+      "path": "Models/Grim_Reaper.glb",
+      "sha256": "58599d3b44e5ad005ba3b75f7e380511155d5ec236528bd58c2707004ba55a27",
+      "bytes": 2082356
+    },
+    {
+      "path": "Preview/animation/Attack.gif",
+      "sha256": "4f33b9d658bc4e8d0a6a7b975e8aa58c2d98a112a5d5bf4c166af2f26119eca5",
+      "bytes": 99340
+    },
+    {
+      "path": "Preview/animation/Dash.gif",
+      "sha256": "24e5ef11c4db7f71188db77259f840414126b7bd3872673407789ef861f0edb9",
+      "bytes": 51148
+    },
+    {
+      "path": "Preview/animation/Death.gif",
+      "sha256": "5092ade5c5c45a54d6304f931630f936a83e5bb8bc9aaeb3e41108db7f6247b8",
+      "bytes": 72819
+    },
+    {
+      "path": "Preview/animation/Idle.gif",
+      "sha256": "60add566d5e92ae1d1dfadd0dd43a4f8bf20db17eba591887b92693a6319af61",
+      "bytes": 121824
+    },
+    {
+      "path": "Preview/animation/Run.gif",
+      "sha256": "dfc347aa2c8902c0c4cbfaa59cc2fe36481fa677a5702affeacc2f612665332b",
+      "bytes": 99695
+    },
+    {
+      "path": "Preview/animation/Walk.gif",
+      "sha256": "c30db533bef3461b1d2c9d9207d665044fb9ee51ced05888725c591db33474e7",
+      "bytes": 127190
+    },
+    {
+      "path": "Preview/animation_sheet.png",
+      "sha256": "953d2ea4dfaf317a396f00d5ccf6ed30beaf09346b6c07596466c939ca11a0b7",
+      "bytes": 1028922
+    },
+    {
+      "path": "Preview/model_sheet.png",
+      "sha256": "59352ef1a53f372698260d989d963ae7ddcc195e6425a045d52c3f614708a4cb",
+      "bytes": 300889
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_E.gif",
+      "sha256": "5a46d4f3856b3fb1a881dbe88981bc5abbf44fc0ec860d9d0e5d613baf90d6be",
+      "bytes": 10077
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_N.gif",
+      "sha256": "0a5ecce5bece062bc0583caed4aeec010a8f3b88c4a52d85312554441f9558f5",
+      "bytes": 9974
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_S.gif",
+      "sha256": "fb1bc0dbf464389f0190db83f105107dcf1c229e415222541eab7a5e58f8489f",
+      "bytes": 10370
+    },
+    {
+      "path": "Preview/sprites/4Direction/Attack_W.gif",
+      "sha256": "e6b60c34d49f81b7c89f6575659798b27cd2c2a3941dccf1ccdfe79720085051",
+      "bytes": 10594
+    },
+    {
+      "path": "Preview/sprites/4Direction/Dash_E.gif",
+      "sha256": "63ce2eb4470e27b10755d57634eaa3848e701e1b7ce5266d7aed0b98fbed365e",
+      "bytes": 10748
+    },
+    {
+      "path": "Preview/sprites/4Direction/Dash_N.gif",
+      "sha256": "79374d898905c38e939fe64009abb6b1ef01137222b8c997afe9794a666fd26b",
+      "bytes": 10595
+    },
+    {
+      "path": "Preview/sprites/4Direction/Dash_S.gif",
+      "sha256": "fb09f63c0254ad458005f260ebb02f9689980b863a2d074e565cf72bccdf2d24",
+      "bytes": 10703
+    },
+    {
+      "path": "Preview/sprites/4Direction/Dash_W.gif",
+      "sha256": "cbfd1a12b8ce38214b2cc512b7a6bd28ce4d6408155f0f6cda356fca02a11160",
+      "bytes": 10683
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_E.gif",
+      "sha256": "06db7eec23726143d829644014e7f7f9bcdba44b9dba2554800b6d33b84836ed",
+      "bytes": 9820
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_N.gif",
+      "sha256": "32782c38b797ebcf9a7b1fa6697d66fb9e79e579b5390fcf7c8cd4f40ed8165d",
+      "bytes": 10154
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_S.gif",
+      "sha256": "8b257cf607458d5a4987b07cc47d37abe5751000239df5f0b1ec65a6203b18d9",
+      "bytes": 10044
+    },
+    {
+      "path": "Preview/sprites/4Direction/Death_W.gif",
+      "sha256": "c20c16f7b790c378fc4f729b20fca9c480c0f193329312d406d6f0c05879f149",
+      "bytes": 9796
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_E.gif",
+      "sha256": "429f2bac9434566e1249df86beca583aac79c12846856d9686cdd27389f0bddd",
+      "bytes": 10900
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_N.gif",
+      "sha256": "09886ec0df7675c59d71edb9bb84fa1bf1a3d61461b90709037fb2b42761cc4d",
+      "bytes": 10437
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_S.gif",
+      "sha256": "4d70468417e307eff5a652c5f6343d49d669e83f39bd16dddb40876942a1ae85",
+      "bytes": 10825
+    },
+    {
+      "path": "Preview/sprites/4Direction/Idle_W.gif",
+      "sha256": "a88892d659e8d7a936f8b6f44272cbdbbf1e73135ff659301a4fd68ece351f98",
+      "bytes": 11207
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_E.gif",
+      "sha256": "07615f698765be04bd9bf1219bfe9030d5e57b2c568c9c9c622b7c59095931ea",
+      "bytes": 10959
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_N.gif",
+      "sha256": "b566771d06e781f50c69749e1aebf9420f63d834fb55068d953c63da79b9a52d",
+      "bytes": 10401
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_S.gif",
+      "sha256": "bfad2514de6b59a3e88e43a3b62b157f56edc2ca41ab7a442bb7dda89841e110",
+      "bytes": 10894
+    },
+    {
+      "path": "Preview/sprites/4Direction/Run_W.gif",
+      "sha256": "cccd6e57a1c4659f9aa95072a6b61d5400aae537d85aa2ea7d4ac9d389be4d6c",
+      "bytes": 11280
+    },
+    {
+      "path": "Preview/sprites/4Direction/sprite_sheet.png",
+      "sha256": "573809c58afc1ec4f147d577d8abc351a407a166f0d63fbe5c0489c1ede18949",
+      "bytes": 108446
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_E.gif",
+      "sha256": "a4b97b30065e2d743a533bfc0f60401ddb1e5a4d1c758d0976d7fa2685884386",
+      "bytes": 10817
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_N.gif",
+      "sha256": "611dbb8b1ffa17d651cb96c6850ff3955a432572057343691b6bf16d72cb8292",
+      "bytes": 10189
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_S.gif",
+      "sha256": "ff2e022b4a7c8131c3c762c95f4d7993f5ce25fd73388bb34648c5c3e3098463",
+      "bytes": 10892
+    },
+    {
+      "path": "Preview/sprites/4Direction/Walk_W.gif",
+      "sha256": "68d159a783b0cbeb7fa15e86ff10461219858628ce9acc9b82e2c430d195e01b",
+      "bytes": 11363
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_E.gif",
+      "sha256": "5a46d4f3856b3fb1a881dbe88981bc5abbf44fc0ec860d9d0e5d613baf90d6be",
+      "bytes": 10077
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_N.gif",
+      "sha256": "0a5ecce5bece062bc0583caed4aeec010a8f3b88c4a52d85312554441f9558f5",
+      "bytes": 9974
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_NE.gif",
+      "sha256": "0c0ad00ecb7ec42778a5ba1e682d730b91cfc85d8e6fd35fa5c3abd2630f9a7b",
+      "bytes": 9837
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_NW.gif",
+      "sha256": "324eb94df4e312d0c6799cc31a289bba4f1cc93118aca5ae55efe87e3f29c880",
+      "bytes": 10090
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_S.gif",
+      "sha256": "fb1bc0dbf464389f0190db83f105107dcf1c229e415222541eab7a5e58f8489f",
+      "bytes": 10370
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_SE.gif",
+      "sha256": "e676e2b42b3b34649f3f4a111faefa96314ecbf8a61b326118f6a2e81f973a08",
+      "bytes": 10028
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_SW.gif",
+      "sha256": "5342c511779b3d78e21b9996b757caf50d6ad089ce5fd99a56c09b94f3ebe2fe",
+      "bytes": 10663
+    },
+    {
+      "path": "Preview/sprites/8Direction/Attack_W.gif",
+      "sha256": "e6b60c34d49f81b7c89f6575659798b27cd2c2a3941dccf1ccdfe79720085051",
+      "bytes": 10594
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_E.gif",
+      "sha256": "63ce2eb4470e27b10755d57634eaa3848e701e1b7ce5266d7aed0b98fbed365e",
+      "bytes": 10748
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_N.gif",
+      "sha256": "79374d898905c38e939fe64009abb6b1ef01137222b8c997afe9794a666fd26b",
+      "bytes": 10595
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_NE.gif",
+      "sha256": "e50c77d795a99b5dcb480e85354eb0eb2d1d2f7aad519ac5bb0665b01dd90607",
+      "bytes": 11092
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_NW.gif",
+      "sha256": "3e585ccde0acf89582e7a496aad9df572839d95e0a01d3f2a9f06b27aa7d4860",
+      "bytes": 9691
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_S.gif",
+      "sha256": "fb09f63c0254ad458005f260ebb02f9689980b863a2d074e565cf72bccdf2d24",
+      "bytes": 10703
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_SE.gif",
+      "sha256": "6aab144657dbf876f8d9d97124a1c0e6a1dd21d7023c9c7230f711c8adeaafad",
+      "bytes": 9550
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_SW.gif",
+      "sha256": "b0418203b1661cfa33a7e6199380dfbb4bd707897fceb06489b74116a72e2050",
+      "bytes": 11852
+    },
+    {
+      "path": "Preview/sprites/8Direction/Dash_W.gif",
+      "sha256": "cbfd1a12b8ce38214b2cc512b7a6bd28ce4d6408155f0f6cda356fca02a11160",
+      "bytes": 10683
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_E.gif",
+      "sha256": "06db7eec23726143d829644014e7f7f9bcdba44b9dba2554800b6d33b84836ed",
+      "bytes": 9820
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_N.gif",
+      "sha256": "32782c38b797ebcf9a7b1fa6697d66fb9e79e579b5390fcf7c8cd4f40ed8165d",
+      "bytes": 10154
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_NE.gif",
+      "sha256": "24fefecee6f8899a77a88df2d7621019429c831c2a676baf47697181d6278f04",
+      "bytes": 10350
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_NW.gif",
+      "sha256": "d54e50e16f7f4e25f73d94a0a24e76dba5e45b75d3a5d69c3266448b019a462d",
+      "bytes": 9181
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_S.gif",
+      "sha256": "8b257cf607458d5a4987b07cc47d37abe5751000239df5f0b1ec65a6203b18d9",
+      "bytes": 10044
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_SE.gif",
+      "sha256": "452472fbd23a04d97792a293b8021f452007fe945752e8c1c6986d2ecbb2ac09",
+      "bytes": 9169
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_SW.gif",
+      "sha256": "3e39a34a3757333469cc85d3f87a3480e38f393f6c9ed7bb0be1abbad744e990",
+      "bytes": 10404
+    },
+    {
+      "path": "Preview/sprites/8Direction/Death_W.gif",
+      "sha256": "c20c16f7b790c378fc4f729b20fca9c480c0f193329312d406d6f0c05879f149",
+      "bytes": 9796
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_E.gif",
+      "sha256": "429f2bac9434566e1249df86beca583aac79c12846856d9686cdd27389f0bddd",
+      "bytes": 10900
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_N.gif",
+      "sha256": "09886ec0df7675c59d71edb9bb84fa1bf1a3d61461b90709037fb2b42761cc4d",
+      "bytes": 10437
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_NE.gif",
+      "sha256": "1420d9d0b1e8a87f9b9b16e4ab0da1d58bc0c0e9410b53f92bd998c9c4db11ee",
+      "bytes": 10987
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_NW.gif",
+      "sha256": "075ea50c199d5ea0299e43ad91c4ef87f96b0cdbd459d892ef4bc71f8c1bac5d",
+      "bytes": 9298
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_S.gif",
+      "sha256": "4d70468417e307eff5a652c5f6343d49d669e83f39bd16dddb40876942a1ae85",
+      "bytes": 10825
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_SE.gif",
+      "sha256": "1dec1d223b504d03428ca8f36568eb3b66bb18bcc66120d9cf257797a2682af0",
+      "bytes": 10027
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_SW.gif",
+      "sha256": "4cfffadecb18d1ce7090e2dbe5256ba1e03ea82e7a67fc3f37e3a9c48bf7ed97",
+      "bytes": 11743
+    },
+    {
+      "path": "Preview/sprites/8Direction/Idle_W.gif",
+      "sha256": "a88892d659e8d7a936f8b6f44272cbdbbf1e73135ff659301a4fd68ece351f98",
+      "bytes": 11207
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_E.gif",
+      "sha256": "07615f698765be04bd9bf1219bfe9030d5e57b2c568c9c9c622b7c59095931ea",
+      "bytes": 10959
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_N.gif",
+      "sha256": "b566771d06e781f50c69749e1aebf9420f63d834fb55068d953c63da79b9a52d",
+      "bytes": 10401
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_NE.gif",
+      "sha256": "f89c64879e4db6d7763f0b5a579d2b9008c9014cb827c79716ad4d11c0d1366c",
+      "bytes": 11116
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_NW.gif",
+      "sha256": "20ed020dd88d3c418dfb7fb39dfaecd6d3b23361e7d15d8ed7f0bc61969581dd",
+      "bytes": 9458
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_S.gif",
+      "sha256": "bfad2514de6b59a3e88e43a3b62b157f56edc2ca41ab7a442bb7dda89841e110",
+      "bytes": 10894
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_SE.gif",
+      "sha256": "28804d29ca34a7f65787f5bc25c87f0c541124452bc758a44a7bf53c106f6b7f",
+      "bytes": 9467
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_SW.gif",
+      "sha256": "37c8df5f42c14046e926623042052a6d54a20f5421da65863856e9d82d3456fe",
+      "bytes": 11952
+    },
+    {
+      "path": "Preview/sprites/8Direction/Run_W.gif",
+      "sha256": "cccd6e57a1c4659f9aa95072a6b61d5400aae537d85aa2ea7d4ac9d389be4d6c",
+      "bytes": 11280
+    },
+    {
+      "path": "Preview/sprites/8Direction/sprite_sheet.png",
+      "sha256": "184ecd7dbb15e6cdfa7511fad7f9c00c74eaaf0d8dab19e277a9f028699de993",
+      "bytes": 215435
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_E.gif",
+      "sha256": "a4b97b30065e2d743a533bfc0f60401ddb1e5a4d1c758d0976d7fa2685884386",
+      "bytes": 10817
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_N.gif",
+      "sha256": "611dbb8b1ffa17d651cb96c6850ff3955a432572057343691b6bf16d72cb8292",
+      "bytes": 10189
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_NE.gif",
+      "sha256": "4ea532ce17e58c22b10366552a36035355bbf3225b7e441e7549228f6a6d3636",
+      "bytes": 11071
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_NW.gif",
+      "sha256": "109cabf4b6dc4cd4ee4def716d6a468763bbcfb7b519915c99ef3fc73d320983",
+      "bytes": 9411
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_S.gif",
+      "sha256": "ff2e022b4a7c8131c3c762c95f4d7993f5ce25fd73388bb34648c5c3e3098463",
+      "bytes": 10892
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_SE.gif",
+      "sha256": "40aed65a413bb6e82fdc174ed89ce2e0c5862805c94711091b8124cea8590bd3",
+      "bytes": 10032
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_SW.gif",
+      "sha256": "166f11a03bbda6c32b5e678895256c9832cfa4021bbee5173bf4b17983191056",
+      "bytes": 11797
+    },
+    {
+      "path": "Preview/sprites/8Direction/Walk_W.gif",
+      "sha256": "68d159a783b0cbeb7fa15e86ff10461219858628ce9acc9b82e2c430d195e01b",
+      "bytes": 11363
+    },
+    {
+      "path": "Preview/views/back.png",
+      "sha256": "f74c264bd6d3022177e4684a7263a1a36bbfa4ffe56b511fe40db8db09eb124b",
+      "bytes": 160574
+    },
+    {
+      "path": "Preview/views/front.png",
+      "sha256": "91d21108090ff86d1b01eceebfa8d979a266aca69f67700d519f021fee9f8748",
+      "bytes": 168145
+    },
+    {
+      "path": "Preview/views/rig.png",
+      "sha256": "b4b4c89ce70b1f368596327fb4a445cb886f2e1fce2acd97eebf7f8e46097c7d",
+      "bytes": 116473
+    },
+    {
+      "path": "Preview/views/side.png",
+      "sha256": "c2788b9b09eab46340cf51d5d7f084ff80b5926de5332c01f67696deeebd48a4",
+      "bytes": 157259
+    },
+    {
+      "path": "Preview/views/three_quarter.png",
+      "sha256": "5e7e67cd7bfe575f6e7175e150bde3a0efb71f9a7b0afbcc13803209b5e0ea6c",
+      "bytes": 172116
+    },
+    {
+      "path": "Preview/views/wireframe.png",
+      "sha256": "a9af719459b30217eeb423ba35de759535819e2ac894a99ede9fe55d0796b01d",
+      "bytes": 204091
+    },
+    {
+      "path": "QA/technical_report.json",
+      "sha256": "f73ece6d4ef01a27224ca51db38179ab95b8539b7ef7597e578946d499db6bca",
+      "bytes": 5685
+    },
+    {
+      "path": "README.md",
+      "sha256": "d61e097d28ee8a4a88be95308a95324c8479975dbc3b5fe32dc3eb4e71c28bef",
+      "bytes": 749
+    },
+    {
+      "path": "Source/blueprint.json",
+      "sha256": "c914069aa6dd64a74b20ba362e56e9535f17649f37936a501aeaa4c3dbff0147",
+      "bytes": 10041
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_atlas.png",
+      "sha256": "4e68250ac74a4cff7785f01816a74918ddc68c39fd6d5f47045718b995be6f37",
+      "bytes": 57235
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Attack.png",
+      "sha256": "24c25d4a7be95be6fff6ffdda847184c5b855fc38784d887b91734db9fa06368",
+      "bytes": 12091
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Dash.png",
+      "sha256": "2f440efa4e51da4ddbdde68a042c5235c4e0094e930e217373a70205f8d5dfcd",
+      "bytes": 11181
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Death.png",
+      "sha256": "7b73c3f4f7987ddc8be98d95120dee60bb8d8934c804bd6bd862a260c9a02027",
+      "bytes": 12797
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Idle.png",
+      "sha256": "e72691583787f413344d7a23cf94da4beb65ebda07233c413e5558b5a1c95fac",
+      "bytes": 10052
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Run.png",
+      "sha256": "1526d31106c4f702d7ed898f0c5496dd04bf6a695da567c3d3d032eb0a071669",
+      "bytes": 11184
+    },
+    {
+      "path": "Sprites/4Direction/Grim_Reaper_Walk.png",
+      "sha256": "62de301755818130a41268205aa9b7b6ac4843564d07f9456e486f8ca6b234d3",
+      "bytes": 9995
+    },
+    {
+      "path": "Sprites/4Direction/sprites.json",
+      "sha256": "f6619283945fdf1b479929ff7ccc86350cd880acc2c7066aa7702760dbdb6b0d",
+      "bytes": 69378
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_atlas.png",
+      "sha256": "467949160816c01223a0fce67337bc102f7dd288f246602f80d9be824d456f2c",
+      "bytes": 107591
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Attack.png",
+      "sha256": "8f8f568040ccf80332d71ba5cae9282822f120b001c1352bb0fffe0f9a43c5f0",
+      "bytes": 24005
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Dash.png",
+      "sha256": "38507d1bc8ef36fe6af5c35d77a3740d40259df445b10d64090e2ac5763eba8c",
+      "bytes": 22179
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Death.png",
+      "sha256": "678ee54b8a0d2261a503433e32c9d0efceb64fd99e66c23ccc64a87c6cbc0228",
+      "bytes": 25409
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Idle.png",
+      "sha256": "0a84bd0d5ccaf78f7ad6212d7690c997d1d780508ff73b9290eb64f33c10a75f",
+      "bytes": 19625
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Run.png",
+      "sha256": "96bd43c64866598d1c66dce2483b7820720d4761e7421454659777784ed163db",
+      "bytes": 22240
+    },
+    {
+      "path": "Sprites/8Direction/Grim_Reaper_Walk.png",
+      "sha256": "491f18a10c00e37d3852b515012c333ee11bf9099330a180b27c6e1136654dbb",
+      "bytes": 19722
+    },
+    {
+      "path": "Sprites/8Direction/sprites.json",
+      "sha256": "a1559e936d9d604b3f7ee523c3b4a39e3719af86105cd91848fb8544f398b4d9",
+      "bytes": 137710
+    },
+    {
+      "path": "Textures/Grim_Reaper_basecolor.png",
+      "sha256": "f25863e1c285c0c920e8d53d377ac1fefbd28ade2c2e0d8a1eeded48ea09ea87",
+      "bytes": 707709
+    },
+    {
+      "path": "Textures/Grim_Reaper_metallic_smoothness.png",
+      "sha256": "b8797e5899196d35743d3cafa662f14916526a18fe32d7f85981967ba2bc8538",
+      "bytes": 75300
+    },
+    {
+      "path": "Textures/Grim_Reaper_orm.png",
+      "sha256": "4ad28839d892d680f9c85f79c9d687ca8516843ac51b9385de2c9c1459ab9729",
+      "bytes": 115716
+    },
+    {
+      "path": "QA/visual_report.md",
+      "sha256": "d2a7420f28040304eacabe69c5d0ff2d612243f2c0d8759259c5dc42224f3fab",
+      "bytes": 1998
+    },
+    {
+      "path": "QA/visual_verdict.json",
+      "sha256": "c7385d023c62cac840fc40d9c3638da7d46242831c0847afccaced37ec3b44cd",
+      "bytes": 2241
+    }
+  ],
+  "qa": {
+    "technical": "PASS",
+    "visual": "WARNING",
+    "visual_by": "visual-qa agent",
+    "warnings": []
+  },
+  "state": "Completed",
+  "cost": {
+    "api_usd": 0.0,
+    "agent_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "license": "Generated by this studio from its own templates; no third-party assets",
+  "seconds": 318.5
+}

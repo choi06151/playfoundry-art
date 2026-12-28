@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/sprites",
+  "title": "Sprite set metadata (sprites.json)",
+  "description": "Paths are relative to the folder holding this file. Rects are pixels with a top-left origin. pivot is normalised with a bottom-left origin.",
+  "type": "object",
+  "required": [
+    "schema",
+    "asset",
+    "size",
+    "pixels_per_unit",
+    "pivot",
+    "pivot_px",
+    "directions",
+    "palette",
+    "sheets",
+    "frames"
+  ],
+  "properties": {
+    "schema": {
+      "const": "artstudio/sprites@1"
+    },
+    "asset": {
+      "type": "string"
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "pixels_per_unit": {
+      "type": "integer"
+    },
+    "pivot": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "pivot_px": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "filter": {
+      "const": "point"
+    },
+    "directions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "palette": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9a-f]{6}$"
+      }
+    },
+    "pixels_per_metre": {
+      "type": "number"
+    },
+    "sheets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "clip",
+          "image",
+          "fps",
+          "loop",
+          "columns",
+          "rows"
+        ],
+        "properties": {
+          "clip": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          },
+          "fps": {
+            "type": "number"
+          },
+          "loop": {
+            "type": "boolean"
+          },
+          "columns": {
+            "type": "integer"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "frame",
+                "name"
+              ],
+              "properties": {
+                "frame": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "clip",
+          "direction",
+          "index",
+          "rect",
+          "duration_ms"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "clip": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string"
+          },
+          "index": {
+            "type": "integer"
+          },
+          "rect": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "duration_ms": {
+            "type": "number"
+          },
+          "fx_colors": {
+            "description": "Colours of effects drawn without an outline in this frame",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^#[0-9a-f]{6}$"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "atlas": {
+      "type": "object",
+      "required": [
+        "image",
+        "frames"
+      ],
+      "properties": {
+        "image": {
+          "type": "string"
+        },
+        "frames": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "rect",
+              "trim",
+              "source_size"
+            ],
+            "properties": {
+              "rect": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "trim": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "source_size": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

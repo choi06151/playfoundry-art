@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "artstudio": {
+      "command": "uv",
+      "args": [
+        "run",
+        "artstudio",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "clip": "Walk",
+  "frames": 34,
+  "seconds": 1.133,
+  "loop": true,
+  "speed": 0.764,
+  "root_motion": false,
+  "ground_lift": 0.0,
+  "events": []
+}

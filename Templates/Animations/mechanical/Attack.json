@@ -1,0 +1,21 @@
+{
+ "frames": 20,
+ "loop": false,
+ "events": [
+  {"t": 0.1, "name": "fire"}
+ ],
+ "keys": [
+  {
+   "t": 0,
+   "rot": {"Barrel": [0, 0, 0]}
+  },
+  {
+   "t": 0.15,
+   "rot": {"Barrel": [-14, 0, 0]}
+  },
+  {
+   "t": 1,
+   "rot": {"Barrel": [0, 0, 0]}
+  }
+ ]
+}

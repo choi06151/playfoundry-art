@@ -1,0 +1,175 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Dread_Hound",
+  "project_folder": "Assets/ArtStudio/Dread_Hound",
+  "notes": [
+    "the front is not measurable without a humanoid skeleton; look at the preview"
+  ],
+  "clips": [
+    {
+      "name": "Idle",
+      "length": 2.4,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Walk",
+      "length": 1.13333,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Run",
+      "length": 0.53333,
+      "loop": true,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Attack",
+      "length": 1.4,
+      "loop": false,
+      "root_motion": false,
+      "events": [
+        "bite@0.84"
+      ]
+    },
+    {
+      "name": "Hit",
+      "length": 0.6,
+      "loop": false,
+      "root_motion": false,
+      "events": []
+    },
+    {
+      "name": "Death",
+      "length": 1.6,
+      "loop": false,
+      "root_motion": false,
+      "events": [
+        "fall@0.93"
+      ]
+    }
+  ],
+  "preview": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Output\\Assets3D\\Dread_Hound\\Unity\\unity_view.png",
+  "preview_order": [
+    "Dread_Hound",
+    "Attack",
+    "Death",
+    "Hit",
+    "Idle",
+    "Run",
+    "Walk"
+  ],
+  "checks": [
+    {
+      "name": "avatar",
+      "ok": true,
+      "detail": "isValid=True, isHuman=False, expected humanoid=False"
+    },
+    {
+      "name": "prefab",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Dread_Hound/Prefabs/Dread_Hound.prefab instantiates"
+    },
+    {
+      "name": "lod_group",
+      "ok": true,
+      "detail": "3 levels (manifest: LOD0 + 2), triangles 5046 > 2518 > 1209"
+    },
+    {
+      "name": "materials",
+      "ok": true,
+      "detail": "Dread_Hound (Standard); _MainTex=Dread_Hound_basecolor 1024x1024; _MetallicGlossMap=Dread_Hound_metallic_smoothness 1024x1024; _EmissionMap=Dread_Hound_emission 1024x1024"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "1.595 m in Unity, 1.595 m in the manifest"
+    },
+    {
+      "name": "clips",
+      "ok": true,
+      "detail": "Idle 2.40s loop, Walk 1.13s loop, Run 0.53s loop, Attack 1.40s, Hit 0.60s, Death 1.60s"
+    },
+    {
+      "name": "clip_motion",
+      "ok": true,
+      "detail": "largest bone travel: Idle 0.12m, Walk 0.52m, Run 0.72m, Attack 0.51m, Hit 0.51m, Death 1.14m"
+    },
+    {
+      "name": "controller",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Hit > Idle > Death > Death"
+    },
+    {
+      "name": "sprites 4Direction",
+      "ok": true,
+      "detail": "192 sprites, pivot (32.00, 13.00) px, 32 pixels per unit"
+    },
+    {
+      "name": "sprite_textures 4Direction",
+      "ok": true,
+      "detail": "6 sheets: Point, RGBA32, no mipmaps, original size"
+    },
+    {
+      "name": "sprite_clips 4Direction",
+      "ok": true,
+      "detail": "24 clips"
+    },
+    {
+      "name": "atlas 4Direction",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Dread_Hound/Sprites/4Direction/Dread_Hound_4Direction.spriteatlasv2 packs 192 of 192 sprites (packer mode SpriteAtlasV2)"
+    },
+    {
+      "name": "sprite_controller 4Direction",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Hit > Idle > Death > Death"
+    },
+    {
+      "name": "sprite_directions 4Direction",
+      "ok": true,
+      "detail": "MoveX/MoveY shows the right sprite for S, W, N, E"
+    },
+    {
+      "name": "sprites 8Direction",
+      "ok": true,
+      "detail": "384 sprites, pivot (32.00, 13.00) px, 32 pixels per unit"
+    },
+    {
+      "name": "sprite_textures 8Direction",
+      "ok": true,
+      "detail": "6 sheets: Point, RGBA32, no mipmaps, original size"
+    },
+    {
+      "name": "sprite_clips 8Direction",
+      "ok": true,
+      "detail": "48 clips"
+    },
+    {
+      "name": "atlas 8Direction",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Dread_Hound/Sprites/8Direction/Dread_Hound_8Direction.spriteatlasv2 packs 384 of 384 sprites (packer mode SpriteAtlasV2)"
+    },
+    {
+      "name": "sprite_controller 8Direction",
+      "ok": true,
+      "detail": "6 states, played Idle > Walk > Run > Idle > Attack > Idle > Hit > Idle > Death > Death"
+    },
+    {
+      "name": "sprite_directions 8Direction",
+      "ok": true,
+      "detail": "MoveX/MoveY shows the right sprite for S, SW, W, NW, N, NE, E, SE"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 21.7,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Dread_Hound.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Dread_Hound.report.json"
+}

@@ -1,0 +1,5728 @@
+{
+ "schema": "artstudio/sprites@1",
+ "asset": "Grim_Reaper",
+ "size": [
+  64,
+  64
+ ],
+ "pixels_per_unit": 32,
+ "pivot": [
+  0.5,
+  0.265625
+ ],
+ "pivot_px": [
+  32.0,
+  17.0
+ ],
+ "filter": "point",
+ "directions": [
+  "S",
+  "W",
+  "N",
+  "E"
+ ],
+ "palette": [
+  "#0c0a14",
+  "#0d0e15",
+  "#181c2e",
+  "#341d17",
+  "#4e576b",
+  "#5a5b62",
+  "#7c5b44",
+  "#7e93ae",
+  "#9a9da5",
+  "#a69e88",
+  "#cfe0ec",
+  "#faebc1"
+ ],
+ "sheets": [
+  {
+   "clip": "Idle",
+   "image": "Grim_Reaper_Idle.png",
+   "fps": 4.0,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Walk",
+   "image": "Grim_Reaper_Walk.png",
+   "fps": 7.5,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Run",
+   "image": "Grim_Reaper_Run.png",
+   "fps": 12.0,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Attack",
+   "image": "Grim_Reaper_Attack.png",
+   "fps": 6.667,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": [
+    {
+     "frame": 3,
+     "name": "swing"
+    },
+    {
+     "frame": 4,
+     "name": "hit"
+    }
+   ]
+  },
+  {
+   "clip": "Dash",
+   "image": "Grim_Reaper_Dash.png",
+   "fps": 10.909,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": [
+    {
+     "frame": 1,
+     "name": "dash_start"
+    },
+    {
+     "frame": 6,
+     "name": "dash_end"
+    }
+   ]
+  },
+  {
+   "clip": "Death",
+   "image": "Grim_Reaper_Death.png",
+   "fps": 4.444,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "W",
+    "N",
+    "E"
+   ],
+   "events": [
+    {
+     "frame": 3,
+     "name": "knees"
+    },
+    {
+     "frame": 5,
+     "name": "fall"
+    }
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "name": "Grim_Reaper_Idle_S_00",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_01",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_02",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_03",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_04",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_05",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_06",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_S_07",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_00",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_01",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_02",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_03",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_04",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_05",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_06",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_W_07",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_00",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_01",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_02",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_03",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_04",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_05",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_06",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_N_07",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_00",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_01",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_02",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_03",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_04",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_05",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_06",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Idle_E_07",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 250.0
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_00",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_01",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_02",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_03",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_04",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_05",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_06",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_S_07",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_00",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_01",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_02",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_03",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_04",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_05",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_06",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_W_07",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_00",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_01",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_02",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_03",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_04",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_05",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_06",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_N_07",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_00",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_01",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_02",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_03",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_04",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_05",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_06",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Walk_E_07",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 133.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_00",
+   "clip": "Run",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_01",
+   "clip": "Run",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_02",
+   "clip": "Run",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_03",
+   "clip": "Run",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_04",
+   "clip": "Run",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_05",
+   "clip": "Run",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_06",
+   "clip": "Run",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_S_07",
+   "clip": "Run",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_00",
+   "clip": "Run",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_01",
+   "clip": "Run",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_02",
+   "clip": "Run",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_03",
+   "clip": "Run",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_04",
+   "clip": "Run",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_05",
+   "clip": "Run",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_06",
+   "clip": "Run",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_W_07",
+   "clip": "Run",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_00",
+   "clip": "Run",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_01",
+   "clip": "Run",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_02",
+   "clip": "Run",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_03",
+   "clip": "Run",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_04",
+   "clip": "Run",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_05",
+   "clip": "Run",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_06",
+   "clip": "Run",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_N_07",
+   "clip": "Run",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_00",
+   "clip": "Run",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_01",
+   "clip": "Run",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_02",
+   "clip": "Run",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_03",
+   "clip": "Run",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_04",
+   "clip": "Run",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_05",
+   "clip": "Run",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_06",
+   "clip": "Run",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Run_E_07",
+   "clip": "Run",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 83.3
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_00",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_01",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_02",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_03",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_04",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_05",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_06",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_S_07",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_00",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_01",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_02",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_03",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_04",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_05",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_06",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_W_07",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_00",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_01",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_02",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_03",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_04",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_05",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_06",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_N_07",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_00",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_01",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_02",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_03",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_04",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_05",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_06",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Attack_E_07",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 150.0
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_00",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_01",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_02",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_03",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_04",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_05",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_06",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_S_07",
+   "clip": "Dash",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_00",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_01",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_02",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_03",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_04",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_05",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_06",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_W_07",
+   "clip": "Dash",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_00",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_01",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_02",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_03",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_04",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_05",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_06",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_N_07",
+   "clip": "Dash",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_00",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_01",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_02",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_03",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_04",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_05",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_06",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Dash_E_07",
+   "clip": "Dash",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 91.7
+  },
+  {
+   "name": "Grim_Reaper_Death_S_00",
+   "clip": "Death",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_01",
+   "clip": "Death",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_02",
+   "clip": "Death",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_03",
+   "clip": "Death",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_04",
+   "clip": "Death",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_05",
+   "clip": "Death",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_06",
+   "clip": "Death",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_S_07",
+   "clip": "Death",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_00",
+   "clip": "Death",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_01",
+   "clip": "Death",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_02",
+   "clip": "Death",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_03",
+   "clip": "Death",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_04",
+   "clip": "Death",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_05",
+   "clip": "Death",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_06",
+   "clip": "Death",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_W_07",
+   "clip": "Death",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_00",
+   "clip": "Death",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_01",
+   "clip": "Death",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_02",
+   "clip": "Death",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_03",
+   "clip": "Death",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_04",
+   "clip": "Death",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_05",
+   "clip": "Death",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_06",
+   "clip": "Death",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_N_07",
+   "clip": "Death",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_00",
+   "clip": "Death",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_01",
+   "clip": "Death",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_02",
+   "clip": "Death",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_03",
+   "clip": "Death",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_04",
+   "clip": "Death",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_05",
+   "clip": "Death",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_06",
+   "clip": "Death",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  },
+  {
+   "name": "Grim_Reaper_Death_E_07",
+   "clip": "Death",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 225.0
+  }
+ ],
+ "atlas": {
+  "image": "Grim_Reaper_atlas.png",
+  "frames": {
+   "Grim_Reaper_Idle_S_00": {
+    "rect": [
+     307,
+     235,
+     26,
+     32
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_01": {
+    "rect": [
+     334,
+     235,
+     26,
+     32
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_02": {
+    "rect": [
+     1,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_03": {
+    "rect": [
+     65,
+     332,
+     27,
+     30
+    ],
+    "trim": [
+     14,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_04": {
+    "rect": [
+     179,
+     363,
+     26,
+     28
+    ],
+    "trim": [
+     14,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_05": {
+    "rect": [
+     93,
+     332,
+     27,
+     30
+    ],
+    "trim": [
+     14,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_06": {
+    "rect": [
+     452,
+     268,
+     27,
+     31
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_S_07": {
+    "rect": [
+     251,
+     235,
+     27,
+     32
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_00": {
+    "rect": [
+     61,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_01": {
+    "rect": [
+     89,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_02": {
+    "rect": [
+     291,
+     85,
+     29,
+     38
+    ],
+    "trim": [
+     15,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_03": {
+    "rect": [
+     133,
+     85,
+     31,
+     38
+    ],
+    "trim": [
+     15,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_04": {
+    "rect": [
+     296,
+     124,
+     33,
+     37
+    ],
+    "trim": [
+     14,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_05": {
+    "rect": [
+     456,
+     45,
+     33,
+     38
+    ],
+    "trim": [
+     15,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_06": {
+    "rect": [
+     1,
+     85,
+     32,
+     38
+    ],
+    "trim": [
+     15,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_W_07": {
+    "rect": [
+     139,
+     1,
+     29,
+     40
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_00": {
+    "rect": [
+     79,
+     1,
+     27,
+     41
+    ],
+    "trim": [
+     22,
+     10
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_01": {
+    "rect": [
+     225,
+     1,
+     26,
+     40
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_02": {
+    "rect": [
+     229,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_03": {
+    "rect": [
+     117,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_04": {
+    "rect": [
+     32,
+     162,
+     26,
+     37
+    ],
+    "trim": [
+     24,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_05": {
+    "rect": [
+     321,
+     85,
+     27,
+     38
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_06": {
+    "rect": [
+     145,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     22,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_N_07": {
+    "rect": [
+     169,
+     1,
+     27,
+     40
+    ],
+    "trim": [
+     22,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_00": {
+    "rect": [
+     238,
+     200,
+     28,
+     33
+    ],
+    "trim": [
+     20,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_01": {
+    "rect": [
+     267,
+     200,
+     27,
+     33
+    ],
+    "trim": [
+     21,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_02": {
+    "rect": [
+     161,
+     235,
+     29,
+     32
+    ],
+    "trim": [
+     20,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_03": {
+    "rect": [
+     34,
+     235,
+     31,
+     32
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_04": {
+    "rect": [
+     36,
+     268,
+     33,
+     31
+    ],
+    "trim": [
+     17,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_05": {
+    "rect": [
+     70,
+     268,
+     33,
+     31
+    ],
+    "trim": [
+     16,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_06": {
+    "rect": [
+     1,
+     235,
+     32,
+     32
+    ],
+    "trim": [
+     17,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Idle_E_07": {
+    "rect": [
+     191,
+     235,
+     29,
+     32
+    ],
+    "trim": [
+     19,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_00": {
+    "rect": [
+     323,
+     200,
+     26,
+     33
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_01": {
+    "rect": [
+     361,
+     235,
+     26,
+     32
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_02": {
+    "rect": [
+     28,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_03": {
+    "rect": [
+     121,
+     332,
+     26,
+     30
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_04": {
+    "rect": [
+     350,
+     200,
+     26,
+     33
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_05": {
+    "rect": [
+     279,
+     235,
+     27,
+     32
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_06": {
+    "rect": [
+     480,
+     268,
+     27,
+     31
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_S_07": {
+    "rect": [
+     148,
+     332,
+     26,
+     30
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_00": {
+    "rect": [
+     229,
+     85,
+     30,
+     38
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_01": {
+    "rect": [
+     260,
+     85,
+     30,
+     38
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_02": {
+    "rect": [
+     330,
+     124,
+     31,
+     37
+    ],
+    "trim": [
+     15,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_03": {
+    "rect": [
+     34,
+     85,
+     32,
+     38
+    ],
+    "trim": [
+     14,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_04": {
+    "rect": [
+     67,
+     85,
+     32,
+     38
+    ],
+    "trim": [
+     14,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_05": {
+    "rect": [
+     368,
+     1,
+     32,
+     39
+    ],
+    "trim": [
+     14,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_06": {
+    "rect": [
+     401,
+     1,
+     31,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_W_07": {
+    "rect": [
+     433,
+     1,
+     30,
+     39
+    ],
+    "trim": [
+     16,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_00": {
+    "rect": [
+     256,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_01": {
+    "rect": [
+     283,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_02": {
+    "rect": [
+     310,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_03": {
+    "rect": [
+     337,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_04": {
+    "rect": [
+     364,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_05": {
+    "rect": [
+     173,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_06": {
+    "rect": [
+     197,
+     1,
+     27,
+     40
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_N_07": {
+    "rect": [
+     391,
+     45,
+     26,
+     39
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_00": {
+    "rect": [
+     299,
+     268,
+     30,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_01": {
+    "rect": [
+     330,
+     268,
+     30,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_02": {
+    "rect": [
+     459,
+     300,
+     31,
+     30
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_03": {
+    "rect": [
+     426,
+     300,
+     32,
+     30
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_04": {
+    "rect": [
+     104,
+     268,
+     32,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_05": {
+    "rect": [
+     137,
+     268,
+     32,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_06": {
+    "rect": [
+     203,
+     268,
+     31,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Walk_E_07": {
+    "rect": [
+     361,
+     268,
+     30,
+     31
+    ],
+    "trim": [
+     18,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_00": {
+    "rect": [
+     66,
+     235,
+     31,
+     32
+    ],
+    "trim": [
+     10,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_01": {
+    "rect": [
+     1,
+     332,
+     31,
+     30
+    ],
+    "trim": [
+     10,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_02": {
+    "rect": [
+     361,
+     363,
+     31,
+     27
+    ],
+    "trim": [
+     10,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_03": {
+    "rect": [
+     235,
+     268,
+     31,
+     31
+    ],
+    "trim": [
+     10,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_04": {
+    "rect": [
+     130,
+     235,
+     30,
+     32
+    ],
+    "trim": [
+     10,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_05": {
+    "rect": [
+     33,
+     332,
+     31,
+     30
+    ],
+    "trim": [
+     9,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_06": {
+    "rect": [
+     393,
+     363,
+     30,
+     27
+    ],
+    "trim": [
+     10,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_S_07": {
+    "rect": [
+     267,
+     268,
+     31,
+     31
+    ],
+    "trim": [
+     10,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_00": {
+    "rect": [
+     330,
+     1,
+     37,
+     39
+    ],
+    "trim": [
+     12,
+     10
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_01": {
+    "rect": [
+     418,
+     45,
+     37,
+     38
+    ],
+    "trim": [
+     12,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_02": {
+    "rect": [
+     1,
+     124,
+     38,
+     37
+    ],
+    "trim": [
+     11,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_03": {
+    "rect": [
+     40,
+     124,
+     38,
+     37
+    ],
+    "trim": [
+     10,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_04": {
+    "rect": [
+     59,
+     162,
+     38,
+     36
+    ],
+    "trim": [
+     10,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_05": {
+    "rect": [
+     446,
+     85,
+     39,
+     37
+    ],
+    "trim": [
+     10,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_06": {
+    "rect": [
+     98,
+     162,
+     38,
+     36
+    ],
+    "trim": [
+     11,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_W_07": {
+    "rect": [
+     79,
+     124,
+     37,
+     37
+    ],
+    "trim": [
+     12,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_00": {
+    "rect": [
+     362,
+     124,
+     31,
+     37
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_01": {
+    "rect": [
+     444,
+     162,
+     31,
+     35
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_02": {
+    "rect": [
+     394,
+     124,
+     31,
+     37
+    ],
+    "trim": [
+     23,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_03": {
+    "rect": [
+     165,
+     85,
+     31,
+     38
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_04": {
+    "rect": [
+     279,
+     162,
+     30,
+     36
+    ],
+    "trim": [
+     24,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_05": {
+    "rect": [
+     476,
+     162,
+     31,
+     35
+    ],
+    "trim": [
+     24,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_06": {
+    "rect": [
+     426,
+     124,
+     30,
+     37
+    ],
+    "trim": [
+     24,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_N_07": {
+    "rect": [
+     197,
+     85,
+     31,
+     38
+    ],
+    "trim": [
+     23,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_00": {
+    "rect": [
+     318,
+     300,
+     37,
+     30
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_01": {
+    "rect": [
+     279,
+     300,
+     38,
+     30
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_02": {
+    "rect": [
+     1,
+     363,
+     38,
+     28
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_03": {
+    "rect": [
+     175,
+     332,
+     39,
+     29
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_04": {
+    "rect": [
+     159,
+     300,
+     39,
+     30
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_05": {
+    "rect": [
+     199,
+     300,
+     39,
+     30
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_06": {
+    "rect": [
+     239,
+     300,
+     39,
+     30
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Run_E_07": {
+    "rect": [
+     464,
+     235,
+     37,
+     31
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_00": {
+    "rect": [
+     55,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_01": {
+    "rect": [
+     77,
+     200,
+     33,
+     34
+    ],
+    "trim": [
+     7,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_02": {
+    "rect": [
+     107,
+     1,
+     31,
+     40
+    ],
+    "trim": [
+     10,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_03": {
+    "rect": [
+     1,
+     268,
+     34,
+     31
+    ],
+    "trim": [
+     7,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_04": {
+    "rect": [
+     365,
+     332,
+     32,
+     29
+    ],
+    "trim": [
+     20,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_05": {
+    "rect": [
+     331,
+     332,
+     33,
+     29
+    ],
+    "trim": [
+     21,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_06": {
+    "rect": [
+     482,
+     332,
+     18,
+     29
+    ],
+    "trim": [
+     23,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_S_07": {
+    "rect": [
+     82,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_00": {
+    "rect": [
+     1,
+     45,
+     29,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_01": {
+    "rect": [
+     27,
+     1,
+     22,
+     42
+    ],
+    "trim": [
+     22,
+     8
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_02": {
+    "rect": [
+     50,
+     1,
+     28,
+     41
+    ],
+    "trim": [
+     22,
+     9
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_03": {
+    "rect": [
+     403,
+     85,
+     23,
+     38
+    ],
+    "trim": [
+     20,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_04": {
+    "rect": [
+     326,
+     363,
+     34,
+     27
+    ],
+    "trim": [
+     8,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_05": {
+    "rect": [
+     216,
+     392,
+     24,
+     25
+    ],
+    "trim": [
+     17,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_06": {
+    "rect": [
+     215,
+     332,
+     39,
+     29
+    ],
+    "trim": [
+     2,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_W_07": {
+    "rect": [
+     201,
+     45,
+     27,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_00": {
+    "rect": [
+     252,
+     1,
+     26,
+     40
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_01": {
+    "rect": [
+     111,
+     200,
+     32,
+     34
+    ],
+    "trim": [
+     24,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_02": {
+    "rect": [
+     98,
+     235,
+     31,
+     32
+    ],
+    "trim": [
+     23,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_03": {
+    "rect": [
+     418,
+     200,
+     34,
+     32
+    ],
+    "trim": [
+     23,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_04": {
+    "rect": [
+     170,
+     268,
+     32,
+     31
+    ],
+    "trim": [
+     12,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_05": {
+    "rect": [
+     392,
+     300,
+     33,
+     30
+    ],
+    "trim": [
+     10,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_06": {
+    "rect": [
+     427,
+     85,
+     18,
+     38
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_N_07": {
+    "rect": [
+     349,
+     85,
+     26,
+     38
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_00": {
+    "rect": [
+     208,
+     200,
+     29,
+     33
+    ],
+    "trim": [
+     20,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_01": {
+    "rect": [
+     136,
+     300,
+     22,
+     31
+    ],
+    "trim": [
+     20,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_02": {
+    "rect": [
+     423,
+     268,
+     28,
+     31
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_03": {
+    "rect": [
+     458,
+     332,
+     23,
+     29
+    ],
+    "trim": [
+     22,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_04": {
+    "rect": [
+     453,
+     200,
+     34,
+     32
+    ],
+    "trim": [
+     22,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_05": {
+    "rect": [
+     415,
+     235,
+     24,
+     32
+    ],
+    "trim": [
+     23,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_06": {
+    "rect": [
+     377,
+     200,
+     40,
+     32
+    ],
+    "trim": [
+     22,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Attack_E_07": {
+    "rect": [
+     295,
+     200,
+     27,
+     33
+    ],
+    "trim": [
+     22,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_00": {
+    "rect": [
+     55,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_01": {
+    "rect": [
+     424,
+     363,
+     30,
+     27
+    ],
+    "trim": [
+     12,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_02": {
+    "rect": [
+     110,
+     392,
+     32,
+     26
+    ],
+    "trim": [
+     10,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_03": {
+    "rect": [
+     76,
+     392,
+     33,
+     26
+    ],
+    "trim": [
+     9,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_04": {
+    "rect": [
+     41,
+     392,
+     34,
+     26
+    ],
+    "trim": [
+     8,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_05": {
+    "rect": [
+     115,
+     363,
+     33,
+     28
+    ],
+    "trim": [
+     9,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_06": {
+    "rect": [
+     392,
+     268,
+     30,
+     31
+    ],
+    "trim": [
+     12,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_S_07": {
+    "rect": [
+     109,
+     300,
+     26,
+     31
+    ],
+    "trim": [
+     15,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_00": {
+    "rect": [
+     1,
+     45,
+     29,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_01": {
+    "rect": [
+     100,
+     85,
+     32,
+     38
+    ],
+    "trim": [
+     11,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_02": {
+    "rect": [
+     338,
+     162,
+     37,
+     35
+    ],
+    "trim": [
+     11,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_03": {
+    "rect": [
+     137,
+     162,
+     37,
+     36
+    ],
+    "trim": [
+     11,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_04": {
+    "rect": [
+     175,
+     162,
+     36,
+     36
+    ],
+    "trim": [
+     11,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_05": {
+    "rect": [
+     117,
+     124,
+     36,
+     37
+    ],
+    "trim": [
+     12,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_06": {
+    "rect": [
+     191,
+     124,
+     34,
+     37
+    ],
+    "trim": [
+     15,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_W_07": {
+    "rect": [
+     464,
+     1,
+     30,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_00": {
+    "rect": [
+     252,
+     1,
+     26,
+     40
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_01": {
+    "rect": [
+     457,
+     124,
+     30,
+     37
+    ],
+    "trim": [
+     22,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_02": {
+    "rect": [
+     411,
+     162,
+     32,
+     35
+    ],
+    "trim": [
+     22,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_03": {
+    "rect": [
+     226,
+     124,
+     34,
+     37
+    ],
+    "trim": [
+     22,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_04": {
+    "rect": [
+     261,
+     124,
+     34,
+     37
+    ],
+    "trim": [
+     22,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_05": {
+    "rect": [
+     212,
+     162,
+     33,
+     36
+    ],
+    "trim": [
+     22,
+     13
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_06": {
+    "rect": [
+     144,
+     200,
+     31,
+     34
+    ],
+    "trim": [
+     21,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_N_07": {
+    "rect": [
+     376,
+     85,
+     26,
+     38
+    ],
+    "trim": [
+     23,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_00": {
+    "rect": [
+     208,
+     200,
+     29,
+     33
+    ],
+    "trim": [
+     20,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_01": {
+    "rect": [
+     398,
+     332,
+     32,
+     29
+    ],
+    "trim": [
+     20,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_02": {
+    "rect": [
+     255,
+     332,
+     37,
+     29
+    ],
+    "trim": [
+     16,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_03": {
+    "rect": [
+     40,
+     363,
+     37,
+     28
+    ],
+    "trim": [
+     16,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_04": {
+    "rect": [
+     78,
+     363,
+     36,
+     28
+    ],
+    "trim": [
+     17,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_05": {
+    "rect": [
+     293,
+     332,
+     37,
+     29
+    ],
+    "trim": [
+     15,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_06": {
+    "rect": [
+     356,
+     300,
+     35,
+     30
+    ],
+    "trim": [
+     14,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Dash_E_07": {
+    "rect": [
+     176,
+     200,
+     31,
+     33
+    ],
+    "trim": [
+     18,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_00": {
+    "rect": [
+     388,
+     235,
+     26,
+     32
+    ],
+    "trim": [
+     15,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_01": {
+    "rect": [
+     40,
+     200,
+     36,
+     34
+    ],
+    "trim": [
+     8,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_02": {
+    "rect": [
+     149,
+     363,
+     29,
+     28
+    ],
+    "trim": [
+     12,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_03": {
+    "rect": [
+     406,
+     392,
+     27,
+     22
+    ],
+    "trim": [
+     13,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_04": {
+    "rect": [
+     476,
+     392,
+     34,
+     21
+    ],
+    "trim": [
+     9,
+     30
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_05": {
+    "rect": [
+     326,
+     392,
+     39,
+     23
+    ],
+    "trim": [
+     6,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_06": {
+    "rect": [
+     206,
+     363,
+     39,
+     27
+    ],
+    "trim": [
+     6,
+     32
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_S_07": {
+    "rect": [
+     246,
+     363,
+     39,
+     27
+    ],
+    "trim": [
+     6,
+     33
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_00": {
+    "rect": [
+     31,
+     45,
+     29,
+     39
+    ],
+    "trim": [
+     15,
+     11
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_01": {
+    "rect": [
+     1,
+     1,
+     25,
+     43
+    ],
+    "trim": [
+     23,
+     7
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_02": {
+    "rect": [
+     306,
+     1,
+     23,
+     40
+    ],
+    "trim": [
+     16,
+     10
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_03": {
+    "rect": [
+     246,
+     162,
+     32,
+     36
+    ],
+    "trim": [
+     12,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_04": {
+    "rect": [
+     1,
+     200,
+     38,
+     34
+    ],
+    "trim": [
+     10,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_05": {
+    "rect": [
+     434,
+     392,
+     41,
+     21
+    ],
+    "trim": [
+     8,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_06": {
+    "rect": [
+     44,
+     419,
+     42,
+     18
+    ],
+    "trim": [
+     7,
+     32
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_W_07": {
+    "rect": [
+     1,
+     419,
+     42,
+     20
+    ],
+    "trim": [
+     7,
+     33
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_00": {
+    "rect": [
+     279,
+     1,
+     26,
+     40
+    ],
+    "trim": [
+     23,
+     10
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_01": {
+    "rect": [
+     154,
+     124,
+     36,
+     37
+    ],
+    "trim": [
+     20,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_02": {
+    "rect": [
+     1,
+     162,
+     30,
+     37
+    ],
+    "trim": [
+     22,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_03": {
+    "rect": [
+     310,
+     162,
+     27,
+     36
+    ],
+    "trim": [
+     24,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_04": {
+    "rect": [
+     376,
+     162,
+     34,
+     35
+    ],
+    "trim": [
+     21,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_05": {
+    "rect": [
+     286,
+     363,
+     39,
+     27
+    ],
+    "trim": [
+     19,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_06": {
+    "rect": [
+     1,
+     392,
+     39,
+     26
+    ],
+    "trim": [
+     19,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_N_07": {
+    "rect": [
+     366,
+     392,
+     39,
+     23
+    ],
+    "trim": [
+     19,
+     32
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_00": {
+    "rect": [
+     221,
+     235,
+     29,
+     32
+    ],
+    "trim": [
+     20,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_01": {
+    "rect": [
+     431,
+     332,
+     26,
+     29
+    ],
+    "trim": [
+     15,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_02": {
+    "rect": [
+     440,
+     235,
+     23,
+     32
+    ],
+    "trim": [
+     25,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_03": {
+    "rect": [
+     183,
+     392,
+     32,
+     25
+    ],
+    "trim": [
+     20,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_04": {
+    "rect": [
+     143,
+     392,
+     39,
+     25
+    ],
+    "trim": [
+     15,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_05": {
+    "rect": [
+     284,
+     392,
+     41,
+     23
+    ],
+    "trim": [
+     15,
+     34
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_06": {
+    "rect": [
+     455,
+     363,
+     42,
+     26
+    ],
+    "trim": [
+     15,
+     34
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Grim_Reaper_Death_E_07": {
+    "rect": [
+     241,
+     392,
+     42,
+     24
+    ],
+    "trim": [
+     15,
+     36
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   }
+  }
+ },
+ "source": "20261228-094519-Grim_Reaper-2fab",
+ "pixels_per_metre": 17.5878
+}

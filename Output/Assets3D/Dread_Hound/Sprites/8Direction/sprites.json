@@ -1,0 +1,11307 @@
+{
+ "schema": "artstudio/sprites@1",
+ "asset": "Dread_Hound",
+ "size": [
+  64,
+  64
+ ],
+ "pixels_per_unit": 32,
+ "pivot": [
+  0.5,
+  0.203125
+ ],
+ "pivot_px": [
+  32.0,
+  13.0
+ ],
+ "filter": "point",
+ "directions": [
+  "S",
+  "SW",
+  "W",
+  "NW",
+  "N",
+  "NE",
+  "E",
+  "SE"
+ ],
+ "palette": [
+  "#0c0a14",
+  "#140f21",
+  "#201f34",
+  "#3f415c",
+  "#544b54",
+  "#614638",
+  "#645e69",
+  "#888594",
+  "#a1977e",
+  "#af8a69",
+  "#f4e3b6",
+  "#ff7a22"
+ ],
+ "sheets": [
+  {
+   "clip": "Idle",
+   "image": "Dread_Hound_Idle.png",
+   "fps": 3.333,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Walk",
+   "image": "Dread_Hound_Walk.png",
+   "fps": 7.059,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Run",
+   "image": "Dread_Hound_Run.png",
+   "fps": 15.0,
+   "loop": true,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Attack",
+   "image": "Dread_Hound_Attack.png",
+   "fps": 5.714,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": [
+    {
+     "frame": 4,
+     "name": "bite"
+    }
+   ]
+  },
+  {
+   "clip": "Hit",
+   "image": "Dread_Hound_Hit.png",
+   "fps": 13.333,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": []
+  },
+  {
+   "clip": "Death",
+   "image": "Dread_Hound_Death.png",
+   "fps": 5.0,
+   "loop": false,
+   "columns": 8,
+   "rows": [
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE",
+    "E",
+    "SE"
+   ],
+   "events": [
+    {
+     "frame": 4,
+     "name": "fall"
+    }
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "name": "Dread_Hound_Idle_S_00",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_01",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_02",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_03",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_04",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_05",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_06",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_S_07",
+   "clip": "Idle",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_00",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_01",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_02",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_03",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_04",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_05",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_06",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SW_07",
+   "clip": "Idle",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_00",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_01",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_02",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_03",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_04",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_05",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_06",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_W_07",
+   "clip": "Idle",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_00",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_01",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_02",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_03",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_04",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_05",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_06",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NW_07",
+   "clip": "Idle",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_00",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_01",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_02",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_03",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_04",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_05",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_06",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_N_07",
+   "clip": "Idle",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_00",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_01",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_02",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_03",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_04",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_05",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_06",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_NE_07",
+   "clip": "Idle",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_00",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_01",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_02",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_03",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_04",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_05",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_06",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_E_07",
+   "clip": "Idle",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_00",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_01",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_02",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_03",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_04",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_05",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_06",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Idle_SE_07",
+   "clip": "Idle",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 300.0
+  },
+  {
+   "name": "Dread_Hound_Walk_S_00",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_01",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_02",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_03",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_04",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_05",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_06",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_S_07",
+   "clip": "Walk",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_00",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_01",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_02",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_03",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_04",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_05",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_06",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SW_07",
+   "clip": "Walk",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_00",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_01",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_02",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_03",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_04",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_05",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_06",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_W_07",
+   "clip": "Walk",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_00",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_01",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_02",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_03",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_04",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_05",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_06",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NW_07",
+   "clip": "Walk",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_00",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_01",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_02",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_03",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_04",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_05",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_06",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_N_07",
+   "clip": "Walk",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_00",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_01",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_02",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_03",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_04",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_05",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_06",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_NE_07",
+   "clip": "Walk",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_00",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_01",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_02",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_03",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_04",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_05",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_06",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_E_07",
+   "clip": "Walk",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_00",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_01",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_02",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_03",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_04",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_05",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_06",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Walk_SE_07",
+   "clip": "Walk",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 141.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_00",
+   "clip": "Run",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_01",
+   "clip": "Run",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_02",
+   "clip": "Run",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_03",
+   "clip": "Run",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_04",
+   "clip": "Run",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_05",
+   "clip": "Run",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_06",
+   "clip": "Run",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_S_07",
+   "clip": "Run",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_00",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_01",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_02",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_03",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_04",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_05",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_06",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SW_07",
+   "clip": "Run",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_00",
+   "clip": "Run",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_01",
+   "clip": "Run",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_02",
+   "clip": "Run",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_03",
+   "clip": "Run",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_04",
+   "clip": "Run",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_05",
+   "clip": "Run",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_06",
+   "clip": "Run",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_W_07",
+   "clip": "Run",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_00",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_01",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_02",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_03",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_04",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_05",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_06",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NW_07",
+   "clip": "Run",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_00",
+   "clip": "Run",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_01",
+   "clip": "Run",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_02",
+   "clip": "Run",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_03",
+   "clip": "Run",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_04",
+   "clip": "Run",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_05",
+   "clip": "Run",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_06",
+   "clip": "Run",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_N_07",
+   "clip": "Run",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_00",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_01",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_02",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_03",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_04",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_05",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_06",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_NE_07",
+   "clip": "Run",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_00",
+   "clip": "Run",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_01",
+   "clip": "Run",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_02",
+   "clip": "Run",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_03",
+   "clip": "Run",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_04",
+   "clip": "Run",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_05",
+   "clip": "Run",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_06",
+   "clip": "Run",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_E_07",
+   "clip": "Run",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_00",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_01",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_02",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_03",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_04",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_05",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_06",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Run_SE_07",
+   "clip": "Run",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 66.7
+  },
+  {
+   "name": "Dread_Hound_Attack_S_00",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_01",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_02",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_03",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_04",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_05",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_06",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_S_07",
+   "clip": "Attack",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_00",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_01",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_02",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_03",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_04",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_05",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_06",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SW_07",
+   "clip": "Attack",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_00",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_01",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_02",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_03",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_04",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_05",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_06",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_W_07",
+   "clip": "Attack",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_00",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_01",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_02",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_03",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_04",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_05",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_06",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NW_07",
+   "clip": "Attack",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_00",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_01",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_02",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_03",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_04",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_05",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_06",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_N_07",
+   "clip": "Attack",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_00",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_01",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_02",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_03",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_04",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_05",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_06",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_NE_07",
+   "clip": "Attack",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_00",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_01",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_02",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_03",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_04",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_05",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_06",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_E_07",
+   "clip": "Attack",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_00",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_01",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_02",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_03",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_04",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_05",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_06",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Attack_SE_07",
+   "clip": "Attack",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 175.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_00",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_01",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_02",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_03",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_04",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_05",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_06",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_S_07",
+   "clip": "Hit",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_00",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_01",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_02",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_03",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_04",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_05",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_06",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SW_07",
+   "clip": "Hit",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_00",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_01",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_02",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_03",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_04",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_05",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_06",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_W_07",
+   "clip": "Hit",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_00",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_01",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_02",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_03",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_04",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_05",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_06",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NW_07",
+   "clip": "Hit",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_00",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_01",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_02",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_03",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_04",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_05",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_06",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_N_07",
+   "clip": "Hit",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_00",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_01",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_02",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_03",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_04",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_05",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_06",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_NE_07",
+   "clip": "Hit",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_00",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_01",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_02",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_03",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_04",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_05",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_06",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_E_07",
+   "clip": "Hit",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_00",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_01",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_02",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_03",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_04",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_05",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_06",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Hit_SE_07",
+   "clip": "Hit",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 75.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_00",
+   "clip": "Death",
+   "direction": "S",
+   "index": 0,
+   "rect": [
+    0,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_01",
+   "clip": "Death",
+   "direction": "S",
+   "index": 1,
+   "rect": [
+    64,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_02",
+   "clip": "Death",
+   "direction": "S",
+   "index": 2,
+   "rect": [
+    128,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_03",
+   "clip": "Death",
+   "direction": "S",
+   "index": 3,
+   "rect": [
+    192,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_04",
+   "clip": "Death",
+   "direction": "S",
+   "index": 4,
+   "rect": [
+    256,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_05",
+   "clip": "Death",
+   "direction": "S",
+   "index": 5,
+   "rect": [
+    320,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_06",
+   "clip": "Death",
+   "direction": "S",
+   "index": 6,
+   "rect": [
+    384,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_S_07",
+   "clip": "Death",
+   "direction": "S",
+   "index": 7,
+   "rect": [
+    448,
+    0,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_00",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 0,
+   "rect": [
+    0,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_01",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 1,
+   "rect": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_02",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 2,
+   "rect": [
+    128,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_03",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 3,
+   "rect": [
+    192,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_04",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 4,
+   "rect": [
+    256,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_05",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 5,
+   "rect": [
+    320,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_06",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 6,
+   "rect": [
+    384,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SW_07",
+   "clip": "Death",
+   "direction": "SW",
+   "index": 7,
+   "rect": [
+    448,
+    64,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_00",
+   "clip": "Death",
+   "direction": "W",
+   "index": 0,
+   "rect": [
+    0,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_01",
+   "clip": "Death",
+   "direction": "W",
+   "index": 1,
+   "rect": [
+    64,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_02",
+   "clip": "Death",
+   "direction": "W",
+   "index": 2,
+   "rect": [
+    128,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_03",
+   "clip": "Death",
+   "direction": "W",
+   "index": 3,
+   "rect": [
+    192,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_04",
+   "clip": "Death",
+   "direction": "W",
+   "index": 4,
+   "rect": [
+    256,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_05",
+   "clip": "Death",
+   "direction": "W",
+   "index": 5,
+   "rect": [
+    320,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_06",
+   "clip": "Death",
+   "direction": "W",
+   "index": 6,
+   "rect": [
+    384,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_W_07",
+   "clip": "Death",
+   "direction": "W",
+   "index": 7,
+   "rect": [
+    448,
+    128,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_00",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 0,
+   "rect": [
+    0,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_01",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 1,
+   "rect": [
+    64,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_02",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 2,
+   "rect": [
+    128,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_03",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 3,
+   "rect": [
+    192,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_04",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 4,
+   "rect": [
+    256,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_05",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 5,
+   "rect": [
+    320,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_06",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 6,
+   "rect": [
+    384,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NW_07",
+   "clip": "Death",
+   "direction": "NW",
+   "index": 7,
+   "rect": [
+    448,
+    192,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_00",
+   "clip": "Death",
+   "direction": "N",
+   "index": 0,
+   "rect": [
+    0,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_01",
+   "clip": "Death",
+   "direction": "N",
+   "index": 1,
+   "rect": [
+    64,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_02",
+   "clip": "Death",
+   "direction": "N",
+   "index": 2,
+   "rect": [
+    128,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_03",
+   "clip": "Death",
+   "direction": "N",
+   "index": 3,
+   "rect": [
+    192,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_04",
+   "clip": "Death",
+   "direction": "N",
+   "index": 4,
+   "rect": [
+    256,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_05",
+   "clip": "Death",
+   "direction": "N",
+   "index": 5,
+   "rect": [
+    320,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_06",
+   "clip": "Death",
+   "direction": "N",
+   "index": 6,
+   "rect": [
+    384,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_N_07",
+   "clip": "Death",
+   "direction": "N",
+   "index": 7,
+   "rect": [
+    448,
+    256,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_00",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 0,
+   "rect": [
+    0,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_01",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 1,
+   "rect": [
+    64,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_02",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 2,
+   "rect": [
+    128,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_03",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 3,
+   "rect": [
+    192,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_04",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 4,
+   "rect": [
+    256,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_05",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 5,
+   "rect": [
+    320,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_06",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 6,
+   "rect": [
+    384,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_NE_07",
+   "clip": "Death",
+   "direction": "NE",
+   "index": 7,
+   "rect": [
+    448,
+    320,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_00",
+   "clip": "Death",
+   "direction": "E",
+   "index": 0,
+   "rect": [
+    0,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_01",
+   "clip": "Death",
+   "direction": "E",
+   "index": 1,
+   "rect": [
+    64,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_02",
+   "clip": "Death",
+   "direction": "E",
+   "index": 2,
+   "rect": [
+    128,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_03",
+   "clip": "Death",
+   "direction": "E",
+   "index": 3,
+   "rect": [
+    192,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_04",
+   "clip": "Death",
+   "direction": "E",
+   "index": 4,
+   "rect": [
+    256,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_05",
+   "clip": "Death",
+   "direction": "E",
+   "index": 5,
+   "rect": [
+    320,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_06",
+   "clip": "Death",
+   "direction": "E",
+   "index": 6,
+   "rect": [
+    384,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_E_07",
+   "clip": "Death",
+   "direction": "E",
+   "index": 7,
+   "rect": [
+    448,
+    384,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_00",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 0,
+   "rect": [
+    0,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_01",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 1,
+   "rect": [
+    64,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_02",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 2,
+   "rect": [
+    128,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_03",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 3,
+   "rect": [
+    192,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_04",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 4,
+   "rect": [
+    256,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_05",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 5,
+   "rect": [
+    320,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_06",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 6,
+   "rect": [
+    384,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  },
+  {
+   "name": "Dread_Hound_Death_SE_07",
+   "clip": "Death",
+   "direction": "SE",
+   "index": 7,
+   "rect": [
+    448,
+    448,
+    64,
+    64
+   ],
+   "duration_ms": 200.0
+  }
+ ],
+ "atlas": {
+  "image": "Dread_Hound_atlas.png",
+  "frames": {
+   "Dread_Hound_Idle_S_00": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_01": {
+    "rect": [
+     161,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_02": {
+    "rect": [
+     308,
+     393,
+     19,
+     32
+    ],
+    "trim": [
+     23,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_03": {
+    "rect": [
+     328,
+     393,
+     19,
+     32
+    ],
+    "trim": [
+     23,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_04": {
+    "rect": [
+     182,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     23,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_05": {
+    "rect": [
+     203,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_06": {
+    "rect": [
+     361,
+     426,
+     20,
+     31
+    ],
+    "trim": [
+     22,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_S_07": {
+    "rect": [
+     224,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_00": {
+    "rect": [
+     684,
+     288,
+     39,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_01": {
+    "rect": [
+     721,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     14,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_02": {
+    "rect": [
+     838,
+     359,
+     37,
+     32
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_03": {
+    "rect": [
+     38,
+     393,
+     34,
+     32
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_04": {
+    "rect": [
+     73,
+     393,
+     33,
+     32
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_05": {
+    "rect": [
+     296,
+     359,
+     33,
+     33
+    ],
+    "trim": [
+     14,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_06": {
+    "rect": [
+     1,
+     359,
+     37,
+     33
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SW_07": {
+    "rect": [
+     804,
+     288,
+     38,
+     34
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_00": {
+    "rect": [
+     451,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_01": {
+    "rect": [
+     307,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_02": {
+    "rect": [
+     574,
+     176,
+     51,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_03": {
+    "rect": [
+     730,
+     176,
+     50,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_04": {
+    "rect": [
+     357,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_05": {
+    "rect": [
+     781,
+     176,
+     50,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_06": {
+    "rect": [
+     832,
+     176,
+     50,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_W_07": {
+    "rect": [
+     883,
+     176,
+     50,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_00": {
+    "rect": [
+     150,
+     51,
+     35,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_01": {
+    "rect": [
+     39,
+     51,
+     36,
+     42
+    ],
+    "trim": [
+     13,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_02": {
+    "rect": [
+     448,
+     1,
+     40,
+     42
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_03": {
+    "rect": [
+     364,
+     1,
+     41,
+     42
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_04": {
+    "rect": [
+     321,
+     1,
+     42,
+     42
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_05": {
+    "rect": [
+     406,
+     1,
+     41,
+     42
+    ],
+    "trim": [
+     13,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_06": {
+    "rect": [
+     485,
+     51,
+     38,
+     41
+    ],
+    "trim": [
+     14,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NW_07": {
+    "rect": [
+     76,
+     51,
+     36,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_00": {
+    "rect": [
+     885,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_01": {
+    "rect": [
+     906,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_02": {
+    "rect": [
+     106,
+     94,
+     19,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_03": {
+    "rect": [
+     383,
+     51,
+     19,
+     42
+    ],
+    "trim": [
+     22,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_04": {
+    "rect": [
+     257,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     21,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_05": {
+    "rect": [
+     927,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_06": {
+    "rect": [
+     464,
+     94,
+     20,
+     40
+    ],
+    "trim": [
+     22,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_N_07": {
+    "rect": [
+     948,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_00": {
+    "rect": [
+     571,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     11,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_01": {
+    "rect": [
+     445,
+     51,
+     39,
+     41
+    ],
+    "trim": [
+     11,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_02": {
+    "rect": [
+     286,
+     94,
+     36,
+     40
+    ],
+    "trim": [
+     14,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_03": {
+    "rect": [
+     360,
+     94,
+     35,
+     40
+    ],
+    "trim": [
+     15,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_04": {
+    "rect": [
+     713,
+     51,
+     33,
+     41
+    ],
+    "trim": [
+     17,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_05": {
+    "rect": [
+     747,
+     51,
+     33,
+     41
+    ],
+    "trim": [
+     17,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_06": {
+    "rect": [
+     965,
+     1,
+     37,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_NE_07": {
+    "rect": [
+     731,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     13,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_00": {
+    "rect": [
+     503,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     6,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_01": {
+    "rect": [
+     934,
+     176,
+     50,
+     36
+    ],
+    "trim": [
+     6,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_02": {
+    "rect": [
+     626,
+     176,
+     51,
+     36
+    ],
+    "trim": [
+     5,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_03": {
+    "rect": [
+     1,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     6,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_04": {
+    "rect": [
+     969,
+     136,
+     49,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_05": {
+    "rect": [
+     1,
+     176,
+     49,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_06": {
+    "rect": [
+     52,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     6,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_E_07": {
+    "rect": [
+     103,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     6,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_00": {
+    "rect": [
+     112,
+     324,
+     35,
+     34
+    ],
+    "trim": [
+     15,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_01": {
+    "rect": [
+     1,
+     324,
+     36,
+     34
+    ],
+    "trim": [
+     15,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_02": {
+    "rect": [
+     643,
+     288,
+     40,
+     34
+    ],
+    "trim": [
+     12,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_03": {
+    "rect": [
+     599,
+     324,
+     41,
+     33
+    ],
+    "trim": [
+     11,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_04": {
+    "rect": [
+     517,
+     288,
+     41,
+     34
+    ],
+    "trim": [
+     11,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_05": {
+    "rect": [
+     559,
+     288,
+     41,
+     34
+    ],
+    "trim": [
+     10,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_06": {
+    "rect": [
+     760,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     12,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Idle_SE_07": {
+    "rect": [
+     39,
+     359,
+     37,
+     33
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_00": {
+    "rect": [
+     471,
+     359,
+     19,
+     33
+    ],
+    "trim": [
+     24,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_01": {
+    "rect": [
+     387,
+     359,
+     20,
+     33
+    ],
+    "trim": [
+     23,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_02": {
+    "rect": [
+     181,
+     251,
+     20,
+     36
+    ],
+    "trim": [
+     22,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_03": {
+    "rect": [
+     393,
+     324,
+     20,
+     34
+    ],
+    "trim": [
+     21,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_04": {
+    "rect": [
+     491,
+     359,
+     19,
+     33
+    ],
+    "trim": [
+     21,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_05": {
+    "rect": [
+     408,
+     359,
+     20,
+     33
+    ],
+    "trim": [
+     21,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_06": {
+    "rect": [
+     202,
+     251,
+     20,
+     36
+    ],
+    "trim": [
+     22,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_S_07": {
+    "rect": [
+     414,
+     324,
+     20,
+     34
+    ],
+    "trim": [
+     23,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_00": {
+    "rect": [
+     905,
+     458,
+     38,
+     28
+    ],
+    "trim": [
+     15,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_01": {
+    "rect": [
+     161,
+     458,
+     36,
+     30
+    ],
+    "trim": [
+     15,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_02": {
+    "rect": [
+     148,
+     324,
+     35,
+     34
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_03": {
+    "rect": [
+     325,
+     324,
+     33,
+     34
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_04": {
+    "rect": [
+     153,
+     359,
+     35,
+     33
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_05": {
+    "rect": [
+     1,
+     426,
+     37,
+     31
+    ],
+    "trim": [
+     13,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_06": {
+    "rect": [
+     916,
+     426,
+     40,
+     30
+    ],
+    "trim": [
+     14,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SW_07": {
+    "rect": [
+     957,
+     426,
+     40,
+     30
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_00": {
+    "rect": [
+     323,
+     288,
+     49,
+     34
+    ],
+    "trim": [
+     8,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_01": {
+    "rect": [
+     432,
+     251,
+     50,
+     35
+    ],
+    "trim": [
+     8,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_02": {
+    "rect": [
+     276,
+     251,
+     51,
+     35
+    ],
+    "trim": [
+     8,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_03": {
+    "rect": [
+     407,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_04": {
+    "rect": [
+     457,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_05": {
+    "rect": [
+     154,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_06": {
+    "rect": [
+     483,
+     251,
+     50,
+     35
+    ],
+    "trim": [
+     8,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_W_07": {
+    "rect": [
+     534,
+     251,
+     49,
+     35
+    ],
+    "trim": [
+     8,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_00": {
+    "rect": [
+     823,
+     94,
+     34,
+     39
+    ],
+    "trim": [
+     13,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_01": {
+    "rect": [
+     747,
+     94,
+     37,
+     39
+    ],
+    "trim": [
+     13,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_02": {
+    "rect": [
+     524,
+     51,
+     38,
+     41
+    ],
+    "trim": [
+     14,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_03": {
+    "rect": [
+     489,
+     1,
+     40,
+     42
+    ],
+    "trim": [
+     14,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_04": {
+    "rect": [
+     770,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     15,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_05": {
+    "rect": [
+     132,
+     1,
+     37,
+     43
+    ],
+    "trim": [
+     15,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_06": {
+    "rect": [
+     396,
+     94,
+     35,
+     40
+    ],
+    "trim": [
+     13,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NW_07": {
+    "rect": [
+     893,
+     94,
+     33,
+     39
+    ],
+    "trim": [
+     13,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_00": {
+    "rect": [
+     281,
+     1,
+     19,
+     43
+    ],
+    "trim": [
+     21,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_01": {
+    "rect": [
+     278,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     21,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_02": {
+    "rect": [
+     969,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_03": {
+    "rect": [
+     299,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     23,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_04": {
+    "rect": [
+     301,
+     1,
+     19,
+     43
+    ],
+    "trim": [
+     24,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_05": {
+    "rect": [
+     320,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     23,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_06": {
+    "rect": [
+     990,
+     51,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_N_07": {
+    "rect": [
+     341,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     21,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_00": {
+    "rect": [
+     809,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     11,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_01": {
+    "rect": [
+     170,
+     1,
+     37,
+     43
+    ],
+    "trim": [
+     12,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_02": {
+    "rect": [
+     641,
+     51,
+     35,
+     41
+    ],
+    "trim": [
+     15,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_03": {
+    "rect": [
+     927,
+     94,
+     33,
+     39
+    ],
+    "trim": [
+     18,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_04": {
+    "rect": [
+     858,
+     94,
+     34,
+     39
+    ],
+    "trim": [
+     17,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_05": {
+    "rect": [
+     785,
+     94,
+     37,
+     39
+    ],
+    "trim": [
+     14,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_06": {
+    "rect": [
+     168,
+     94,
+     40,
+     40
+    ],
+    "trim": [
+     10,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_NE_07": {
+    "rect": [
+     530,
+     1,
+     40,
+     42
+    ],
+    "trim": [
+     10,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_00": {
+    "rect": [
+     507,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     7,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_01": {
+    "rect": [
+     205,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     6,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_02": {
+    "rect": [
+     328,
+     251,
+     51,
+     35
+    ],
+    "trim": [
+     5,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_03": {
+    "rect": [
+     584,
+     251,
+     49,
+     35
+    ],
+    "trim": [
+     7,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_04": {
+    "rect": [
+     373,
+     288,
+     49,
+     34
+    ],
+    "trim": [
+     7,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_05": {
+    "rect": [
+     170,
+     288,
+     50,
+     34
+    ],
+    "trim": [
+     6,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_06": {
+    "rect": [
+     221,
+     288,
+     50,
+     34
+    ],
+    "trim": [
+     6,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_E_07": {
+    "rect": [
+     557,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     7,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_00": {
+    "rect": [
+     189,
+     359,
+     35,
+     33
+    ],
+    "trim": [
+     16,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_01": {
+    "rect": [
+     39,
+     426,
+     37,
+     31
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_02": {
+    "rect": [
+     810,
+     393,
+     39,
+     31
+    ],
+    "trim": [
+     11,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_03": {
+    "rect": [
+     1,
+     458,
+     40,
+     30
+    ],
+    "trim": [
+     10,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_04": {
+    "rect": [
+     944,
+     458,
+     38,
+     28
+    ],
+    "trim": [
+     11,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_05": {
+    "rect": [
+     198,
+     458,
+     36,
+     30
+    ],
+    "trim": [
+     13,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_06": {
+    "rect": [
+     220,
+     324,
+     34,
+     34
+    ],
+    "trim": [
+     16,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Walk_SE_07": {
+    "rect": [
+     359,
+     324,
+     33,
+     34
+    ],
+    "trim": [
+     18,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_00": {
+    "rect": [
+     683,
+     458,
+     20,
+     29
+    ],
+    "trim": [
+     22,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_01": {
+    "rect": [
+     341,
+     458,
+     20,
+     30
+    ],
+    "trim": [
+     22,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_02": {
+    "rect": [
+     429,
+     359,
+     20,
+     33
+    ],
+    "trim": [
+     22,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_03": {
+    "rect": [
+     388,
+     136,
+     20,
+     38
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_04": {
+    "rect": [
+     409,
+     136,
+     20,
+     38
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_05": {
+    "rect": [
+     430,
+     136,
+     20,
+     38
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_06": {
+    "rect": [
+     1,
+     288,
+     20,
+     35
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_S_07": {
+    "rect": [
+     382,
+     426,
+     20,
+     31
+    ],
+    "trim": [
+     22,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_00": {
+    "rect": [
+     452,
+     458,
+     38,
+     29
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_01": {
+    "rect": [
+     77,
+     426,
+     37,
+     31
+    ],
+    "trim": [
+     14,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_02": {
+    "rect": [
+     799,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     14,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_03": {
+    "rect": [
+     822,
+     251,
+     38,
+     35
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_04": {
+    "rect": [
+     887,
+     214,
+     38,
+     36
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_05": {
+    "rect": [
+     882,
+     288,
+     37,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_06": {
+    "rect": [
+     123,
+     458,
+     37,
+     30
+    ],
+    "trim": [
+     14,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SW_07": {
+    "rect": [
+     569,
+     458,
+     37,
+     29
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_00": {
+    "rect": [
+     223,
+     251,
+     52,
+     35
+    ],
+    "trim": [
+     7,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_01": {
+    "rect": [
+     555,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     8,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_02": {
+    "rect": [
+     22,
+     136,
+     52,
+     38
+    ],
+    "trim": [
+     8,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_03": {
+    "rect": [
+     380,
+     251,
+     51,
+     35
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_04": {
+    "rect": [
+     64,
+     288,
+     52,
+     34
+    ],
+    "trim": [
+     7,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_05": {
+    "rect": [
+     511,
+     359,
+     52,
+     32
+    ],
+    "trim": [
+     7,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_06": {
+    "rect": [
+     348,
+     393,
+     52,
+     31
+    ],
+    "trim": [
+     7,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_W_07": {
+    "rect": [
+     401,
+     393,
+     52,
+     31
+    ],
+    "trim": [
+     7,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_00": {
+    "rect": [
+     216,
+     136,
+     38,
+     38
+    ],
+    "trim": [
+     14,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_01": {
+    "rect": [
+     563,
+     51,
+     38,
+     41
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_02": {
+    "rect": [
+     93,
+     1,
+     38,
+     44
+    ],
+    "trim": [
+     14,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_03": {
+    "rect": [
+     611,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     13,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_04": {
+    "rect": [
+     312,
+     176,
+     37,
+     37
+    ],
+    "trim": [
+     14,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_05": {
+    "rect": [
+     77,
+     359,
+     37,
+     33
+    ],
+    "trim": [
+     14,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_06": {
+    "rect": [
+     876,
+     359,
+     37,
+     32
+    ],
+    "trim": [
+     14,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NW_07": {
+    "rect": [
+     838,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_00": {
+    "rect": [
+     22,
+     288,
+     20,
+     35
+    ],
+    "trim": [
+     22,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_01": {
+    "rect": [
+     485,
+     94,
+     20,
+     40
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_02": {
+    "rect": [
+     239,
+     1,
+     20,
+     43
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_03": {
+    "rect": [
+     362,
+     51,
+     20,
+     42
+    ],
+    "trim": [
+     22,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_04": {
+    "rect": [
+     1,
+     136,
+     20,
+     39
+    ],
+    "trim": [
+     22,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_05": {
+    "rect": [
+     435,
+     324,
+     20,
+     34
+    ],
+    "trim": [
+     22,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_06": {
+    "rect": [
+     362,
+     458,
+     20,
+     30
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_N_07": {
+    "rect": [
+     403,
+     426,
+     20,
+     31
+    ],
+    "trim": [
+     22,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_00": {
+    "rect": [
+     234,
+     176,
+     38,
+     37
+    ],
+    "trim": [
+     12,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_01": {
+    "rect": [
+     708,
+     94,
+     38,
+     39
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_02": {
+    "rect": [
+     848,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     12,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_03": {
+    "rect": [
+     887,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     12,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_04": {
+    "rect": [
+     209,
+     94,
+     38,
+     40
+    ],
+    "trim": [
+     13,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_05": {
+    "rect": [
+     900,
+     251,
+     37,
+     35
+    ],
+    "trim": [
+     13,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_06": {
+    "rect": [
+     914,
+     359,
+     37,
+     32
+    ],
+    "trim": [
+     13,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_NE_07": {
+    "rect": [
+     843,
+     288,
+     38,
+     34
+    ],
+    "trim": [
+     12,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_00": {
+    "rect": [
+     117,
+     288,
+     52,
+     34
+    ],
+    "trim": [
+     5,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_01": {
+    "rect": [
+     607,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     5,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_02": {
+    "rect": [
+     75,
+     136,
+     52,
+     38
+    ],
+    "trim": [
+     4,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_03": {
+    "rect": [
+     678,
+     176,
+     51,
+     36
+    ],
+    "trim": [
+     5,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_04": {
+    "rect": [
+     498,
+     324,
+     52,
+     33
+    ],
+    "trim": [
+     5,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_05": {
+    "rect": [
+     564,
+     359,
+     52,
+     32
+    ],
+    "trim": [
+     5,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_06": {
+    "rect": [
+     454,
+     393,
+     52,
+     31
+    ],
+    "trim": [
+     5,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_E_07": {
+    "rect": [
+     617,
+     359,
+     52,
+     32
+    ],
+    "trim": [
+     5,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_00": {
+    "rect": [
+     491,
+     458,
+     38,
+     29
+    ],
+    "trim": [
+     12,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_01": {
+    "rect": [
+     115,
+     426,
+     37,
+     31
+    ],
+    "trim": [
+     13,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_02": {
+    "rect": [
+     850,
+     393,
+     38,
+     31
+    ],
+    "trim": [
+     12,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_03": {
+    "rect": [
+     641,
+     324,
+     39,
+     33
+    ],
+    "trim": [
+     12,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_04": {
+    "rect": [
+     926,
+     214,
+     37,
+     36
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_05": {
+    "rect": [
+     964,
+     214,
+     37,
+     36
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_06": {
+    "rect": [
+     952,
+     359,
+     37,
+     32
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Run_SE_07": {
+    "rect": [
+     607,
+     458,
+     37,
+     29
+    ],
+    "trim": [
+     13,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_00": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_01": {
+    "rect": [
+     245,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_02": {
+    "rect": [
+     383,
+     458,
+     20,
+     30
+    ],
+    "trim": [
+     22,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_03": {
+    "rect": [
+     424,
+     426,
+     20,
+     31
+    ],
+    "trim": [
+     22,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_04": {
+    "rect": [
+     450,
+     359,
+     20,
+     33
+    ],
+    "trim": [
+     22,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_05": {
+    "rect": [
+     136,
+     251,
+     22,
+     36
+    ],
+    "trim": [
+     22,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_06": {
+    "rect": [
+     456,
+     324,
+     20,
+     34
+    ],
+    "trim": [
+     22,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_S_07": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_00": {
+    "rect": [
+     724,
+     288,
+     39,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_01": {
+    "rect": [
+     42,
+     458,
+     40,
+     30
+    ],
+    "trim": [
+     15,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_02": {
+    "rect": [
+     530,
+     458,
+     38,
+     29
+    ],
+    "trim": [
+     15,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_03": {
+    "rect": [
+     386,
+     176,
+     34,
+     37
+    ],
+    "trim": [
+     12,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_04": {
+    "rect": [
+     889,
+     393,
+     38,
+     31
+    ],
+    "trim": [
+     9,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_05": {
+    "rect": [
+     920,
+     288,
+     37,
+     34
+    ],
+    "trim": [
+     10,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_06": {
+    "rect": [
+     681,
+     324,
+     39,
+     33
+    ],
+    "trim": [
+     11,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SW_07": {
+    "rect": [
+     38,
+     324,
+     36,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_00": {
+    "rect": [
+     659,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_01": {
+    "rect": [
+     507,
+     393,
+     50,
+     31
+    ],
+    "trim": [
+     10,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_02": {
+    "rect": [
+     253,
+     489,
+     46,
+     26
+    ],
+    "trim": [
+     14,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_03": {
+    "rect": [
+     51,
+     176,
+     48,
+     37
+    ],
+    "trim": [
+     4,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_04": {
+    "rect": [
+     704,
+     458,
+     52,
+     28
+    ],
+    "trim": [
+     1,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_05": {
+    "rect": [
+     558,
+     393,
+     50,
+     31
+    ],
+    "trim": [
+     3,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_06": {
+    "rect": [
+     256,
+     214,
+     50,
+     36
+    ],
+    "trim": [
+     5,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_W_07": {
+    "rect": [
+     711,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_00": {
+    "rect": [
+     222,
+     51,
+     34,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_01": {
+    "rect": [
+     421,
+     176,
+     34,
+     37
+    ],
+    "trim": [
+     15,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_02": {
+    "rect": [
+     153,
+     426,
+     37,
+     31
+    ],
+    "trim": [
+     15,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_03": {
+    "rect": [
+     22,
+     1,
+     35,
+     45
+    ],
+    "trim": [
+     12,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_04": {
+    "rect": [
+     877,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     9,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_05": {
+    "rect": [
+     126,
+     94,
+     41,
+     40
+    ],
+    "trim": [
+     6,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_06": {
+    "rect": [
+     186,
+     51,
+     35,
+     42
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NW_07": {
+    "rect": [
+     1,
+     51,
+     37,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_00": {
+    "rect": [
+     1,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_01": {
+    "rect": [
+     43,
+     288,
+     20,
+     35
+    ],
+    "trim": [
+     22,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_02": {
+    "rect": [
+     266,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_03": {
+    "rect": [
+     1,
+     1,
+     20,
+     49
+    ],
+    "trim": [
+     22,
+     8
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_04": {
+    "rect": [
+     553,
+     176,
+     20,
+     37
+    ],
+    "trim": [
+     22,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_05": {
+    "rect": [
+     862,
+     51,
+     22,
+     41
+    ],
+    "trim": [
+     20,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_06": {
+    "rect": [
+     22,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_N_07": {
+    "rect": [
+     43,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_00": {
+    "rect": [
+     651,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     11,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_01": {
+    "rect": [
+     193,
+     176,
+     40,
+     37
+    ],
+    "trim": [
+     9,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_02": {
+    "rect": [
+     928,
+     393,
+     38,
+     31
+    ],
+    "trim": [
+     11,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_03": {
+    "rect": [
+     58,
+     1,
+     34,
+     45
+    ],
+    "trim": [
+     18,
+     12
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_04": {
+    "rect": [
+     916,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     17,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_05": {
+    "rect": [
+     255,
+     136,
+     37,
+     38
+    ],
+    "trim": [
+     17,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_06": {
+    "rect": [
+     691,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_NE_07": {
+    "rect": [
+     113,
+     51,
+     36,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_00": {
+    "rect": [
+     763,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     6,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_01": {
+    "rect": [
+     609,
+     393,
+     50,
+     31
+    ],
+    "trim": [
+     4,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_02": {
+    "rect": [
+     157,
+     489,
+     47,
+     26
+    ],
+    "trim": [
+     3,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_03": {
+    "rect": [
+     100,
+     176,
+     48,
+     37
+    ],
+    "trim": [
+     12,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_04": {
+    "rect": [
+     757,
+     458,
+     52,
+     28
+    ],
+    "trim": [
+     11,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_05": {
+    "rect": [
+     625,
+     426,
+     51,
+     30
+    ],
+    "trim": [
+     11,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_06": {
+    "rect": [
+     867,
+     136,
+     50,
+     37
+    ],
+    "trim": [
+     9,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_E_07": {
+    "rect": [
+     918,
+     136,
+     50,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_00": {
+    "rect": [
+     255,
+     324,
+     34,
+     34
+    ],
+    "trim": [
+     16,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_01": {
+    "rect": [
+     271,
+     458,
+     34,
+     30
+    ],
+    "trim": [
+     15,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_02": {
+    "rect": [
+     645,
+     458,
+     37,
+     29
+    ],
+    "trim": [
+     12,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_03": {
+    "rect": [
+     74,
+     251,
+     34,
+     36
+    ],
+    "trim": [
+     18,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_04": {
+    "rect": [
+     967,
+     393,
+     38,
+     31
+    ],
+    "trim": [
+     17,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_05": {
+    "rect": [
+     601,
+     288,
+     41,
+     34
+    ],
+    "trim": [
+     17,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_06": {
+    "rect": [
+     38,
+     251,
+     35,
+     36
+    ],
+    "trim": [
+     17,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Attack_SE_07": {
+    "rect": [
+     958,
+     288,
+     37,
+     34
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_00": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_01": {
+    "rect": [
+     362,
+     359,
+     24,
+     33
+    ],
+    "trim": [
+     15,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_02": {
+    "rect": [
+     288,
+     426,
+     24,
+     31
+    ],
+    "trim": [
+     16,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_03": {
+    "rect": [
+     313,
+     426,
+     24,
+     31
+    ],
+    "trim": [
+     16,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_04": {
+    "rect": [
+     338,
+     426,
+     22,
+     31
+    ],
+    "trim": [
+     18,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_05": {
+    "rect": [
+     445,
+     426,
+     20,
+     31
+    ],
+    "trim": [
+     20,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_06": {
+    "rect": [
+     287,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     21,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_S_07": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_00": {
+    "rect": [
+     724,
+     288,
+     39,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_01": {
+    "rect": [
+     731,
+     251,
+     45,
+     35
+    ],
+    "trim": [
+     9,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_02": {
+    "rect": [
+     801,
+     214,
+     43,
+     36
+    ],
+    "trim": [
+     9,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_03": {
+    "rect": [
+     799,
+     359,
+     38,
+     32
+    ],
+    "trim": [
+     11,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_04": {
+    "rect": [
+     1,
+     393,
+     36,
+     32
+    ],
+    "trim": [
+     12,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_05": {
+    "rect": [
+     115,
+     359,
+     37,
+     33
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_06": {
+    "rect": [
+     955,
+     324,
+     38,
+     33
+    ],
+    "trim": [
+     13,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SW_07": {
+    "rect": [
+     764,
+     288,
+     39,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_00": {
+    "rect": [
+     659,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_01": {
+    "rect": [
+     756,
+     214,
+     44,
+     36
+    ],
+    "trim": [
+     14,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_02": {
+    "rect": [
+     684,
+     251,
+     46,
+     35
+    ],
+    "trim": [
+     13,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_03": {
+    "rect": [
+     551,
+     324,
+     47,
+     33
+    ],
+    "trim": [
+     11,
+     22
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_04": {
+    "rect": [
+     423,
+     288,
+     47,
+     34
+    ],
+    "trim": [
+     10,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_05": {
+    "rect": [
+     634,
+     251,
+     49,
+     35
+    ],
+    "trim": [
+     8,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_06": {
+    "rect": [
+     607,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     8,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_W_07": {
+    "rect": [
+     451,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_00": {
+    "rect": [
+     222,
+     51,
+     34,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_01": {
+    "rect": [
+     781,
+     51,
+     30,
+     41
+    ],
+    "trim": [
+     19,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_02": {
+    "rect": [
+     432,
+     94,
+     31,
+     40
+    ],
+    "trim": [
+     19,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_03": {
+    "rect": [
+     350,
+     176,
+     35,
+     37
+    ],
+    "trim": [
+     18,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_04": {
+    "rect": [
+     330,
+     136,
+     35,
+     38
+    ],
+    "trim": [
+     17,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_05": {
+    "rect": [
+     323,
+     94,
+     36,
+     40
+    ],
+    "trim": [
+     15,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_06": {
+    "rect": [
+     677,
+     51,
+     35,
+     41
+    ],
+    "trim": [
+     15,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NW_07": {
+    "rect": [
+     222,
+     51,
+     34,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_00": {
+    "rect": [
+     1,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_01": {
+    "rect": [
+     812,
+     51,
+     24,
+     41
+    ],
+    "trim": [
+     25,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_02": {
+    "rect": [
+     837,
+     51,
+     24,
+     41
+    ],
+    "trim": [
+     24,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_03": {
+    "rect": [
+     961,
+     94,
+     24,
+     39
+    ],
+    "trim": [
+     24,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_04": {
+    "rect": [
+     986,
+     94,
+     22,
+     39
+    ],
+    "trim": [
+     24,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_05": {
+    "rect": [
+     506,
+     94,
+     20,
+     40
+    ],
+    "trim": [
+     24,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_06": {
+    "rect": [
+     64,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     23,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_N_07": {
+    "rect": [
+     85,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_00": {
+    "rect": [
+     651,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     11,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_01": {
+    "rect": [
+     527,
+     94,
+     45,
+     39
+    ],
+    "trim": [
+     10,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_02": {
+    "rect": [
+     573,
+     94,
+     44,
+     39
+    ],
+    "trim": [
+     11,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_03": {
+    "rect": [
+     273,
+     176,
+     38,
+     37
+    ],
+    "trim": [
+     15,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_04": {
+    "rect": [
+     293,
+     136,
+     36,
+     38
+    ],
+    "trim": [
+     16,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_05": {
+    "rect": [
+     248,
+     94,
+     37,
+     40
+    ],
+    "trim": [
+     14,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_06": {
+    "rect": [
+     602,
+     51,
+     38,
+     41
+    ],
+    "trim": [
+     13,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_NE_07": {
+    "rect": [
+     926,
+     1,
+     38,
+     42
+    ],
+    "trim": [
+     12,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_00": {
+    "rect": [
+     763,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     6,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_01": {
+    "rect": [
+     777,
+     251,
+     44,
+     35
+    ],
+    "trim": [
+     6,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_02": {
+    "rect": [
+     670,
+     359,
+     45,
+     32
+    ],
+    "trim": [
+     6,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_03": {
+    "rect": [
+     404,
+     458,
+     47,
+     29
+    ],
+    "trim": [
+     6,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_04": {
+    "rect": [
+     762,
+     393,
+     47,
+     31
+    ],
+    "trim": [
+     7,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_05": {
+    "rect": [
+     272,
+     288,
+     50,
+     34
+    ],
+    "trim": [
+     6,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_06": {
+    "rect": [
+     657,
+     214,
+     49,
+     36
+    ],
+    "trim": [
+     7,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_E_07": {
+    "rect": [
+     815,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     6,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_00": {
+    "rect": [
+     255,
+     324,
+     34,
+     34
+    ],
+    "trim": [
+     16,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_01": {
+    "rect": [
+     973,
+     251,
+     30,
+     35
+    ],
+    "trim": [
+     15,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_02": {
+    "rect": [
+     330,
+     359,
+     31,
+     33
+    ],
+    "trim": [
+     14,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_03": {
+    "rect": [
+     306,
+     458,
+     34,
+     30
+    ],
+    "trim": [
+     12,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_04": {
+    "rect": [
+     235,
+     458,
+     35,
+     30
+    ],
+    "trim": [
+     12,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_05": {
+    "rect": [
+     191,
+     426,
+     36,
+     31
+    ],
+    "trim": [
+     13,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_06": {
+    "rect": [
+     225,
+     359,
+     35,
+     33
+    ],
+    "trim": [
+     14,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Hit_SE_07": {
+    "rect": [
+     184,
+     324,
+     35,
+     34
+    ],
+    "trim": [
+     15,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_00": {
+    "rect": [
+     140,
+     393,
+     20,
+     32
+    ],
+    "trim": [
+     22,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_01": {
+    "rect": [
+     477,
+     324,
+     20,
+     34
+    ],
+    "trim": [
+     20,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_02": {
+    "rect": [
+     159,
+     251,
+     21,
+     36
+    ],
+    "trim": [
+     23,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_03": {
+    "rect": [
+     261,
+     426,
+     26,
+     31
+    ],
+    "trim": [
+     22,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_04": {
+    "rect": [
+     261,
+     359,
+     34,
+     33
+    ],
+    "trim": [
+     15,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_05": {
+    "rect": [
+     938,
+     251,
+     34,
+     35
+    ],
+    "trim": [
+     16,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_06": {
+    "rect": [
+     456,
+     176,
+     32,
+     37
+    ],
+    "trim": [
+     17,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_S_07": {
+    "rect": [
+     489,
+     176,
+     32,
+     37
+    ],
+    "trim": [
+     17,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_00": {
+    "rect": [
+     724,
+     288,
+     39,
+     34
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_01": {
+    "rect": [
+     845,
+     214,
+     41,
+     36
+    ],
+    "trim": [
+     13,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_02": {
+    "rect": [
+     75,
+     324,
+     36,
+     34
+    ],
+    "trim": [
+     15,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_03": {
+    "rect": [
+     440,
+     489,
+     38,
+     25
+    ],
+    "trim": [
+     15,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_04": {
+    "rect": [
+     471,
+     288,
+     45,
+     34
+    ],
+    "trim": [
+     9,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_05": {
+    "rect": [
+     149,
+     176,
+     43,
+     37
+    ],
+    "trim": [
+     8,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_06": {
+    "rect": [
+     618,
+     94,
+     44,
+     39
+    ],
+    "trim": [
+     8,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SW_07": {
+    "rect": [
+     663,
+     94,
+     44,
+     39
+    ],
+    "trim": [
+     8,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_00": {
+    "rect": [
+     659,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     7,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_01": {
+    "rect": [
+     707,
+     214,
+     48,
+     36
+    ],
+    "trim": [
+     11,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_02": {
+    "rect": [
+     660,
+     393,
+     50,
+     31
+    ],
+    "trim": [
+     9,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_03": {
+    "rect": [
+     529,
+     489,
+     51,
+     23
+    ],
+    "trim": [
+     8,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_04": {
+    "rect": [
+     677,
+     426,
+     50,
+     30
+    ],
+    "trim": [
+     8,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_05": {
+    "rect": [
+     810,
+     458,
+     49,
+     28
+    ],
+    "trim": [
+     9,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_06": {
+    "rect": [
+     728,
+     426,
+     49,
+     30
+    ],
+    "trim": [
+     10,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_W_07": {
+    "rect": [
+     778,
+     426,
+     49,
+     30
+    ],
+    "trim": [
+     10,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_00": {
+    "rect": [
+     222,
+     51,
+     34,
+     42
+    ],
+    "trim": [
+     14,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_01": {
+    "rect": [
+     208,
+     1,
+     30,
+     43
+    ],
+    "trim": [
+     19,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_02": {
+    "rect": [
+     176,
+     136,
+     39,
+     38
+    ],
+    "trim": [
+     13,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_03": {
+    "rect": [
+     83,
+     458,
+     39,
+     30
+    ],
+    "trim": [
+     10,
+     23
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_04": {
+    "rect": [
+     205,
+     489,
+     47,
+     26
+    ],
+    "trim": [
+     9,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_05": {
+    "rect": [
+     466,
+     426,
+     52,
+     30
+    ],
+    "trim": [
+     7,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_06": {
+    "rect": [
+     519,
+     426,
+     52,
+     30
+    ],
+    "trim": [
+     7,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NW_07": {
+    "rect": [
+     572,
+     426,
+     52,
+     30
+    ],
+    "trim": [
+     7,
+     25
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_00": {
+    "rect": [
+     1,
+     94,
+     20,
+     41
+    ],
+    "trim": [
+     22,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_01": {
+    "rect": [
+     260,
+     1,
+     20,
+     43
+    ],
+    "trim": [
+     24,
+     14
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_02": {
+    "rect": [
+     366,
+     136,
+     21,
+     38
+    ],
+    "trim": [
+     20,
+     19
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_03": {
+    "rect": [
+     109,
+     251,
+     26,
+     36
+    ],
+    "trim": [
+     16,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_04": {
+    "rect": [
+     983,
+     458,
+     34,
+     28
+    ],
+    "trim": [
+     15,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_05": {
+    "rect": [
+     290,
+     324,
+     34,
+     34
+    ],
+    "trim": [
+     14,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_06": {
+    "rect": [
+     228,
+     426,
+     32,
+     31
+    ],
+    "trim": [
+     15,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_N_07": {
+    "rect": [
+     107,
+     393,
+     32,
+     32
+    ],
+    "trim": [
+     15,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_00": {
+    "rect": [
+     651,
+     1,
+     39,
+     42
+    ],
+    "trim": [
+     11,
+     15
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_01": {
+    "rect": [
+     403,
+     51,
+     41,
+     41
+    ],
+    "trim": [
+     10,
+     16
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_02": {
+    "rect": [
+     1,
+     251,
+     36,
+     36
+    ],
+    "trim": [
+     13,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_03": {
+    "rect": [
+     861,
+     251,
+     38,
+     35
+    ],
+    "trim": [
+     11,
+     21
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_04": {
+    "rect": [
+     860,
+     458,
+     44,
+     28
+    ],
+    "trim": [
+     11,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_05": {
+    "rect": [
+     716,
+     359,
+     42,
+     32
+    ],
+    "trim": [
+     14,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_06": {
+    "rect": [
+     828,
+     426,
+     43,
+     30
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_NE_07": {
+    "rect": [
+     872,
+     426,
+     43,
+     30
+    ],
+    "trim": [
+     13,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_00": {
+    "rect": [
+     763,
+     136,
+     51,
+     37
+    ],
+    "trim": [
+     6,
+     18
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_01": {
+    "rect": [
+     128,
+     136,
+     47,
+     38
+    ],
+    "trim": [
+     5,
+     17
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_02": {
+    "rect": [
+     711,
+     393,
+     50,
+     31
+    ],
+    "trim": [
+     5,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_03": {
+    "rect": [
+     1,
+     489,
+     51,
+     26
+    ],
+    "trim": [
+     5,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_04": {
+    "rect": [
+     581,
+     489,
+     50,
+     23
+    ],
+    "trim": [
+     6,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_05": {
+    "rect": [
+     479,
+     489,
+     49,
+     24
+    ],
+    "trim": [
+     6,
+     27
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_06": {
+    "rect": [
+     632,
+     489,
+     49,
+     22
+    ],
+    "trim": [
+     6,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_E_07": {
+    "rect": [
+     682,
+     489,
+     48,
+     22
+    ],
+    "trim": [
+     7,
+     28
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_00": {
+    "rect": [
+     255,
+     324,
+     34,
+     34
+    ],
+    "trim": [
+     16,
+     24
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_01": {
+    "rect": [
+     522,
+     176,
+     30,
+     37
+    ],
+    "trim": [
+     15,
+     20
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_02": {
+    "rect": [
+     759,
+     359,
+     39,
+     32
+    ],
+    "trim": [
+     12,
+     26
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_03": {
+    "rect": [
+     300,
+     489,
+     39,
+     26
+    ],
+    "trim": [
+     15,
+     29
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_04": {
+    "rect": [
+     392,
+     489,
+     47,
+     25
+    ],
+    "trim": [
+     8,
+     30
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_05": {
+    "rect": [
+     340,
+     489,
+     51,
+     25
+    ],
+    "trim": [
+     6,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_06": {
+    "rect": [
+     53,
+     489,
+     51,
+     26
+    ],
+    "trim": [
+     6,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   },
+   "Dread_Hound_Death_SE_07": {
+    "rect": [
+     105,
+     489,
+     51,
+     26
+    ],
+    "trim": [
+     6,
+     31
+    ],
+    "source_size": [
+     64,
+     64
+    ]
+   }
+  }
+ },
+ "source": "20261224-160937-Dread_Hound-20ed",
+ "pixels_per_metre": 21.0418
+}

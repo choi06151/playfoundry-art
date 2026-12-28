@@ -1,0 +1,23 @@
+{
+  "schema": "artstudio/import@1",
+  "asset": "Floating_Blue_Crystal",
+  "asset_type": "prop",
+  "model": {
+    "files": [
+      "Models/Floating_Blue_Crystal.fbx",
+      "Models/Floating_Blue_Crystal.glb"
+    ],
+    "humanoid": false,
+    "lod_count": 1,
+    "height": 1.46
+  },
+  "textures": {
+    "basecolor": "Textures/Floating_Blue_Crystal_basecolor.png",
+    "orm": "Textures/Floating_Blue_Crystal_orm.png",
+    "metallic_smoothness": "Textures/Floating_Blue_Crystal_metallic_smoothness.png",
+    "emission": "Textures/Floating_Blue_Crystal_emission.png"
+  },
+  "emission_strength": 0.55,
+  "texture_point_filter": false,
+  "clips": []
+}

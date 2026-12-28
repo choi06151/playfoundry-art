@@ -1,0 +1,11 @@
+{
+  "schema": "artstudio/import@1",
+  "asset": "Ember_Knight",
+  "asset_type": "pixel_character",
+  "sprites": [
+    {
+      "set": "1Direction",
+      "metadata": "Sprites/1Direction/sprites.json"
+    }
+  ]
+}

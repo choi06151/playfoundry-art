@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "unreal_version": "5.8.4-58902052+++UE5+Release-5.8",
+  "notes": [],
+  "asset": "Voxel_Forest",
+  "project_folder": "/Game/ArtStudio/Voxel_Forest",
+  "checks": [
+    {
+      "name": "static_mesh",
+      "ok": true,
+      "detail": "triangles by LOD {'Bridge_Wood_A': [428], 'Bush_Round_A': [488], 'Bush_Round_B': [536], 'Bush_Round_C': [348], 'Fence_Wood_A': [152], 'Fence_Wood_B': [148], 'Flower_Meadow_A': [190], 'Flower_Meadow_B': [130], 'Flower_Meadow_C': [190], 'Flower_Meadow_D': [72], 'Grass_Tuft_A': [104], 'Grass_Tuft_B': [148], 'Grass_Tuft_C': [132], 'Log_Fallen_A': [384], 'Log_Stump_A': [198], 'Mushroom_Toadstool_A': [244], 'Mushroom_Toadstool_B': [212], 'Rock_Boulder_A': [380], 'Rock_Boulder_B': [396], 'Rock_Pillar_A': [366], 'Rock_Small_A': [94], 'Rock_Small_B': [82], 'Stairs_Stone_A': [346], 'Tile_Cliff_Corner_A': [506], 'Tile_Cliff_Edge_A': [470], 'Tile_Cliff_Inner_A': [500], 'Tile_Grass_A': [412], 'Tile_Grass_B': [428], 'Tile_Path_Bend_A': [502], 'Tile_Path_End_A': [486], 'Tile_Path_Straight_A': [512], 'Tile_Path_Tee_A': [464], 'Tile_Rock_A': [270], 'Tile_Slope_A': [494], 'Tile_Slope_B': [576], 'Tile_Water_Bend_A': [560], 'Tile_Water_End_A': [586], 'Tile_Water_Straight_A': [516], 'Tree_Birch_A': [1274], 'Tree_Birch_B': [1590], 'Tree_Cherry_A': [2056], 'Tree_Dead_A': [738], 'Tree_Dead_B': [796], 'Tree_Maple_A': [2106], 'Tree_Maple_B': [2080], 'Tree_Oak_A': [2054], 'Tree_Oak_B': [2436], 'Tree_Oak_C': [1428], 'Tree_Pine_A': [2254], 'Tree_Pine_B': [2482], 'Tree_Pine_C': [1298]}, manifest wants 1 levels"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "4.300 m in Unreal, 4.300 m in the manifest"
+    },
+    {
+      "name": "textures",
+      "ok": true,
+      "detail": "basecolor 64x64"
+    },
+    {
+      "name": "material",
+      "ok": true,
+      "detail": "M_Voxel_Forest on 51 of 51 slots"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 52.6,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnrealTest\\ArtStudio\\Voxel_Forest.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnrealTest\\ArtStudio\\Voxel_Forest.report.json"
+}

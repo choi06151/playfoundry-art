@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "unreal_version": "5.8.4-58902052+++UE5+Release-5.8",
+  "notes": [],
+  "asset": "Stylized_Sword",
+  "project_folder": "/Game/ArtStudio/Stylized_Sword",
+  "checks": [
+    {
+      "name": "static_mesh",
+      "ok": true,
+      "detail": "triangles by LOD {'Stylized_Sword': [1336, 582]}, manifest wants 2 levels"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "1.300 m in Unreal, 1.300 m in the manifest"
+    },
+    {
+      "name": "textures",
+      "ok": true,
+      "detail": "basecolor 512x512, orm 512x512, emission 512x512"
+    },
+    {
+      "name": "material",
+      "ok": true,
+      "detail": "M_Stylized_Sword on 1 of 1 slots"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 44.6,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnrealTest\\ArtStudio\\Stylized_Sword.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnrealTest\\ArtStudio\\Stylized_Sword.report.json"
+}

@@ -1,0 +1,92 @@
+{
+  "asset_name": "Voxel_Forest",
+  "asset_type": "environment",
+  "pipeline": "3D",
+  "art_style": "Voxel",
+  "description": "Modular voxel forest: six tree species, rocks, grass, flowers, terrain tiles, fences, a bridge and stairs with variants",
+  "seed": 7,
+  "decisions": [
+    {
+      "field": "target_engine",
+      "value": "Unity",
+      "reason": "default"
+    },
+    {
+      "field": "target_platform",
+      "value": "PC",
+      "reason": "default"
+    },
+    {
+      "field": "style_profile",
+      "value": "default_3tone",
+      "reason": "default"
+    },
+    {
+      "field": "references",
+      "value": [],
+      "reason": "default"
+    },
+    {
+      "field": "model",
+      "value": {
+        "polygon_budget": 6000,
+        "texture_resolution": 64,
+        "lod_count": 0
+      },
+      "reason": "default"
+    },
+    {
+      "field": "rig",
+      "value": {
+        "type": "none"
+      },
+      "reason": "default"
+    },
+    {
+      "field": "animations",
+      "value": [],
+      "reason": "default"
+    },
+    {
+      "field": "export_formats",
+      "value": [
+        "FBX",
+        "GLB",
+        "PNG"
+      ],
+      "reason": "default"
+    },
+    {
+      "field": "source.method",
+      "value": "voxel",
+      "reason": "default for environment/3D"
+    },
+    {
+      "field": "source.blueprint",
+      "value": "Templates/Environment/Voxel_Forest.json",
+      "reason": "matched by asset name"
+    }
+  ],
+  "target_engine": "Unity",
+  "target_platform": "PC",
+  "style_profile": "default_3tone",
+  "references": [],
+  "model": {
+    "polygon_budget": 6000,
+    "texture_resolution": 64,
+    "lod_count": 0
+  },
+  "rig": {
+    "type": "none"
+  },
+  "animations": [],
+  "export_formats": [
+    "FBX",
+    "GLB",
+    "PNG"
+  ],
+  "source": {
+    "method": "voxel",
+    "blueprint": "Templates/Environment/Voxel_Forest.json"
+  }
+}

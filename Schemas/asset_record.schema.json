@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artstudio/asset_record",
+  "title": "Asset record (Metadata/asset_record.json)",
+  "description": "Identity, provenance and QA of one generated asset version.",
+  "type": "object",
+  "required": [
+    "schema",
+    "asset_id",
+    "asset_name",
+    "version",
+    "job_id",
+    "created",
+    "studio",
+    "spec",
+    "files",
+    "qa"
+  ],
+  "properties": {
+    "schema": {
+      "const": "artstudio/asset_record@1"
+    },
+    "asset_id": {
+      "type": "string",
+      "description": "UUID that stays the same across versions of this asset."
+    },
+    "asset_name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "job_id": {
+      "type": "string"
+    },
+    "created": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "studio": {
+      "type": "object",
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tools": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "spec": {
+      "type": "object",
+      "description": "The resolved asset specification, defaults included."
+    },
+    "spec_hash": {
+      "type": "string"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "qa": {
+      "type": "object",
+      "required": [
+        "technical",
+        "visual"
+      ],
+      "properties": {
+        "technical": {
+          "enum": [
+            "PASS",
+            "WARNING",
+            "FAIL"
+          ]
+        },
+        "visual": {
+          "enum": [
+            "PASS",
+            "WARNING",
+            "FAIL",
+            "PENDING"
+          ]
+        },
+        "visual_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "state": {
+      "enum": [
+        "Completed",
+        "Needs Review",
+        "Failed"
+      ]
+    },
+    "cost": {
+      "type": "object"
+    },
+    "license": {
+      "type": "string"
+    },
+    "seconds": {
+      "type": "number"
+    }
+  },
+  "additionalProperties": false
+}

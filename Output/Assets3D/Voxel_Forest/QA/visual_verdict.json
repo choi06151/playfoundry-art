@@ -1,0 +1,48 @@
+{
+  "verdict": "PASS",
+  "summary": "All three v2 warnings are gone: the inner cliff tile has a stepped rock notch and works as a concave corner, Grass_Tuft_B is a cattail on the river bank, Grass_Tuft_C reads as a leafy clump. All requested categories are present, nothing floats or is broken, tiles join cleanly. Remaining points are minor polish.",
+  "scores": {
+    "silhouette": 4,
+    "style_match": 5,
+    "readability": 4,
+    "animation": 5
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Grass_Tuft_B: the cattail heads are oversized and off-centre on the stalks; the name no longer describes the shape.",
+      "image": "Preview/scene/category_plants.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Grass_Tuft_A, back view: reads as a small stool rather than grass blades.",
+      "image": "Preview/scene/category_plants_back.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Bush_Round_A is lumpy; Bush_Round_B has a dark slot at the lower left in the back view.",
+      "image": "Preview/scene/category_plants_back.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "Diorama: the oak crown touches the large pine, and the foot of the stone stairs is hidden.",
+      "image": "Preview/scene/diorama.png"
+    },
+    {
+      "severity": "info",
+      "owner": "art-director",
+      "message": "Bridge_Wood_A, Stairs_Stone_A and Tree_Cherry_A exist in one version only.",
+      "image": "Preview/scene/category_props.png"
+    },
+    {
+      "severity": "info",
+      "owner": "artist-3d",
+      "message": "The standard views show the whole kit as a tiny strip; judge kits from the scene sheets.",
+      "image": "Preview/views/side.png"
+    }
+  ]
+}

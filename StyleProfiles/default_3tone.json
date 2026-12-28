@@ -1,0 +1,8 @@
+{
+  "name": "default_3tone",
+  "description": "1px outline, 3 tones, light from the top left, no anti-aliasing, one palette for every frame",
+  "tones": 3, "contrast": 0.11, "hue_shift": 0.012, "light_range": [0.30, 0.82],
+  "outline_width": 1, "outline_color": "#14121c", "palette_limit": 12,
+  "coverage": 0.45, "thin_coverage": 0.24, "depth_line": 0.09, "supersample": 6,
+  "texture": {"ao": 0.45, "gradient": true}
+}

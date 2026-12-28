@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "unity_version": "6000.3.22f1",
+  "graphics": "Direct3D12",
+  "render_pipeline": "Built-in",
+  "asset": "Stylized_Sword",
+  "project_folder": "Assets/ArtStudio/Stylized_Sword",
+  "notes": [
+    "the front is not measurable without a humanoid skeleton; look at the preview"
+  ],
+  "preview": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Output\\Assets3D\\Stylized_Sword\\Unity\\unity_view.png",
+  "preview_order": [
+    "Stylized_Sword"
+  ],
+  "checks": [
+    {
+      "name": "prefab",
+      "ok": true,
+      "detail": "Assets/ArtStudio/Stylized_Sword/Prefabs/Stylized_Sword.prefab instantiates"
+    },
+    {
+      "name": "lod_group",
+      "ok": true,
+      "detail": "2 levels (manifest: LOD0 + 1), triangles 1336 > 668"
+    },
+    {
+      "name": "materials",
+      "ok": true,
+      "detail": "Stylized_Sword (Standard); _MainTex=Stylized_Sword_basecolor 512x512; _MetallicGlossMap=Stylized_Sword_metallic_smoothness 512x512; _EmissionMap=Stylized_Sword_emission 512x512"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "1.300 m in Unity, 1.300 m in the manifest"
+    }
+  ],
+  "exit_code": 0,
+  "seconds": 10.3,
+  "log": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Stylized_Sword.log",
+  "report_path": "C:\\PlayFoundry\\AI 애셋 생성 파이프라인\\Workspace\\UnityTest\\ArtStudio\\Stylized_Sword.report.json"
+}

@@ -1,0 +1,19 @@
+{
+  "clip": "Death",
+  "frames": 54,
+  "seconds": 1.8,
+  "loop": false,
+  "speed": 0.0,
+  "root_motion": false,
+  "ground_lift": 0.2827,
+  "events": [
+    {
+      "t": 0.36,
+      "name": "knees"
+    },
+    {
+      "t": 0.76,
+      "name": "fall"
+    }
+  ]
+}
